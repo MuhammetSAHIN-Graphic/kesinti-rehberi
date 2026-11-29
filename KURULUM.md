@@ -40,7 +40,7 @@ Kaynak sitesi değişirse ilgili `scripts/kaynaklar/*.mjs` dosyası ve `tests/fi
 2. Bu klasörü **GitHub**'da özel (private) bir depoya yükle.
 3. Cloudflare'de bir **API token** oluştur ("Edit Cloudflare Workers" şablonu). GitHub deposunda
    Settings → Secrets → Actions'a `CLOUDFLARE_API_TOKEN` ve `CLOUDFLARE_ACCOUNT_ID` ekle.
-4. Actions sekmesinden "Kesintileri güncelle ve yayınla" iş akışını bir kez elle çalıştır. Sonrasında 3 saatte bir kendisi çalışır.
+4. Actions sekmesinden "Kesintileri güncelle ve yayınla" iş akışını bir kez elle çalıştır. Sonrasında saatte bir kendisi çalışır (depo herkese açık; Actions dakikası sınırsız).
 5. Cloudflare'de Worker'a özel alan adını bağla, **Google Search Console**'a ekle ve `sitemap-index.xml` gönder.
 6. AdSense onayı gelince `src/config/site.js` → `adsenseKimlik` doldurulur (çerez onayı da eklenmeli).
 

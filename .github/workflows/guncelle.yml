@@ -1,10 +1,10 @@
-# Her 3 saatte bir: kesinti verisini çek -> testleri çalıştır -> siteyi derle -> Cloudflare'e yükle.
+# Her saat başı: kesinti verisini çek -> testleri çalıştır -> siteyi derle -> Cloudflare'e yükle.
 # Gerekli GitHub "Secrets": CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID
 name: Kesintileri güncelle ve yayınla
 
 on:
   schedule:
-    - cron: '17 */3 * * *' # UTC; Türkiye saatiyle 03:17, 06:17, 09:17 ...
+    - cron: '7 * * * *' # her saatin 7. dakikası (UTC; GitHub birkaç dakika geciktirebilir)
   workflow_dispatch: {}
   push:
     branches: [main]
