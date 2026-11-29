@@ -1,0 +1,46 @@
+---
+import Duzen from '../layouts/Duzen.astro';
+import { durum, iller, TUM_ILLER } from '../lib/veri.js';
+import { tarihYazi, saatYazi, slugYap } from '../lib/metin.js';
+
+const kapsanan = new Set(iller.map((i) => i.ad));
+const eksik = TUM_ILLER.filter((i) => !kapsanan.has(i));
+const kaynaklar = Object.values(durum.kaynaklar).sort((a, b) => a.ad.localeCompare(b.ad, 'tr'));
+---
+<Duzen
+  baslik="Kapsam ve Kaynaklar – Hangi İllerin Elektrik Kesintileri Var?"
+  aciklama={`Sitede ${iller.length} ilin planlı elektrik kesintileri yer alıyor. Hangi dağıtım şirketinden ne zaman veri alındığını görün.`}
+  kirinti={[{ ad: 'Kapsam', url: '/kapsam/' }]}
+>
+  <h1>Kapsam ve kaynaklar</h1>
+  <p class="giris">
+    Kesinti bilgileri, elektrik dağıtım şirketlerinin herkese açık yayımladığı planlı kesinti duyurularından otomatik derlenir.
+    Duyuruyu CAPTCHA arkasında ya da otomatik okumaya kapalı yayımlayan şirketlerin verileri alınmaz.
+  </p>
+
+  <h2>Veri alınan dağıtım şirketleri</h2>
+  <ul class="izgara" style="grid-template-columns: 1fr">
+    {kaynaklar.map((k) => (
+      <li>
+        <a href={k.site} rel="nofollow noopener" target="_blank" style="display:block">
+          <b>{k.ad}</b> — {(k.iller ?? []).join(', ')}<br />
+          <small>
+            {k.basarili ? `Son başarılı güncelleme: ${tarihYazi(k.zaman, { gun: false })} ${saatYazi(k.zaman)} (${k.sayi} kayıt)` : `Son denemede veri alınamadı (${tarihYazi(k.zaman, { gun: false })} ${saatYazi(k.zaman)}); önceki veriler gösteriliyor.`}
+          </small>
+        </a>
+      </li>
+    ))}
+  </ul>
+
+  <h2>Kapsanan iller ({iller.length})</h2>
+  <ul class="izgara kucuk">
+    {iller.map((i) => <li><a href={`/${i.slug}/`}>{i.ad}</a></li>)}
+  </ul>
+
+  <h2>Henüz eklenmeyen iller ({eksik.length})</h2>
+  <p class="giris">{eksik.join(', ')}.</p>
+  <p class="not">
+    Bu illerin kesinti duyuruları kendi dağıtım şirketlerinin sitelerinde yer alır (ör. İstanbul Avrupa Yakası: BEDAŞ,
+    Anadolu Yakası: AYEDAŞ, Ankara: Başkent EDAŞ, İzmir: Gediz Elektrik). Kesintiyi buradan öğrenebilir ya da ALO 186'yı arayabilirsiniz.
+  </p>
+</Duzen>

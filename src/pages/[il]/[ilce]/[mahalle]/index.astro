@@ -1,0 +1,79 @@
+---
+import Duzen from '../../../../layouts/Duzen.astro';
+import KesintiListesi from '../../../../components/KesintiListesi.astro';
+import { iller, mahalleKesintileri, ayir, ilKaynagi } from '../../../../lib/veri.js';
+import { tarihYazi, saatYazi, de } from '../../../../lib/metin.js';
+
+export function getStaticPaths() {
+  return iller.flatMap((il) =>
+    il.ilceler.flatMap((ilce) =>
+      ilce.mahalleler.map((mahalle) => ({ params: { il: il.slug, ilce: ilce.slug, mahalle: mahalle.slug }, props: { il, ilce, mahalle } })),
+    ),
+  );
+}
+const { il, ilce, mahalle } = Astro.props;
+const { yaklasan, gecmis } = ayir(mahalleKesintileri(il.slug, ilce.slug, mahalle.slug));
+const kaynak = ilKaynagi(il.ad);
+const ilk = yaklasan[0];
+const son = gecmis[0];
+const komsular = ilce.mahalleler.filter((m) => m.slug !== mahalle.slug).slice(0, 40);
+const yer = `${mahalle.ad}, ${ilce.ad} / ${il.ad}`;
+---
+<Duzen
+  baslik={`${mahalle.ad} Elektrik Kesintisi (${ilce.ad}, ${il.ad})`}
+  aciklama={ilk
+    ? `${yer}: ${tarihYazi(ilk.baslangic, { yil: false })} ${saatYazi(ilk.baslangic)}${ilk.bitis ? '–' + saatYazi(ilk.bitis) : ''} arası planlı elektrik kesintisi. Tüm yaklaşan ve geçmiş kesintiler.`
+    : `${yer} için şu anda duyurulmuş planlı elektrik kesintisi yok. Yaklaşan ve son 45 gündeki kesintiler, saatleriyle.`}
+  kirinti={[
+    { ad: il.ad, url: `/${il.slug}/` },
+    { ad: ilce.ad, url: `/${il.slug}/${ilce.slug}/` },
+    { ad: mahalle.ad, url: `/${il.slug}/${ilce.slug}/${mahalle.slug}/` },
+  ]}
+>
+  <h1>{mahalle.ad} elektrik kesintisi</h1>
+  <p class="giris">
+    {ilce.ad} ({il.ad}) {mahalle.ad} için
+    {ilk
+      ? <> en yakın planlı kesinti <b>{tarihYazi(ilk.baslangic)}</b> günü <b>{saatYazi(ilk.baslangic)}{ilk.bitis ? ` – ${saatYazi(ilk.bitis)}` : ''}</b> arasında.</>
+      : <> şu anda duyurulmuş planlı kesinti yok.</>}
+    {son && <> Son kesinti {tarihYazi(son.baslangic, { gun: false })} tarihindeydi.</>}
+  </p>
+
+  <h2>Yaklaşan kesintiler</h2>
+  <KesintiListesi
+    liste={yaklasan}
+    vurguMahalle={mahalle.slug}
+    bosMetin={`${mahalle.ad} için şu anda duyurulmuş planlı kesinti yok. Elektriğiniz kesildiyse bu bir arıza olabilir; ALO 186'yı arayabilirsiniz.`}
+  />
+
+  {gecmis.length > 0 && (
+    <>
+      <h2>Son 45 gündeki kesintiler</h2>
+      <KesintiListesi liste={gecmis} vurguMahalle={mahalle.slug} enFazla={20} />
+    </>
+  )}
+
+  <section class="sss">
+    <h2>Sık sorulan sorular</h2>
+    <h3>{de(mahalle.ad)} elektrik ne zaman gelecek?</h3>
+    <p>
+      {ilk && ilk.bitis
+        ? `Duyuruya göre ${tarihYazi(ilk.baslangic, { yil: false })} günkü kesintinin ${saatYazi(ilk.bitis)} civarında bitmesi planlanıyor.`
+        : 'Planlı kesintilerin bitiş saati listede yazar.'}
+      {' '}Çalışmalar bazen erken biter ya da uzar; saat geçtiyse ALO 186'yı arayın.
+    </p>
+    <h3>Bu bilgiler nereden geliyor?</h3>
+    <p>
+      {kaynak ? kaynak.ad : 'Bölgenin elektrik dağıtım şirketi'} internet sitesinde yayımlanan planlı kesinti duyurularından otomatik alınır ve gün içinde birkaç kez güncellenir.
+    </p>
+  </section>
+
+  {komsular.length > 0 && (
+    <>
+      <h2>{ilce.ad} ilçesindeki diğer mahalleler</h2>
+      <ul class="izgara kucuk">
+        {komsular.map((m) => <li><a href={`/${il.slug}/${ilce.slug}/${m.slug}/`}>{m.ad}</a></li>)}
+      </ul>
+    </>
+  )}
+</Duzen>

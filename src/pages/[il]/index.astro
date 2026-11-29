@@ -1,0 +1,54 @@
+---
+import Duzen from '../../layouts/Duzen.astro';
+import KesintiListesi from '../../components/KesintiListesi.astro';
+import Arama from '../../components/Arama.astro';
+import { iller, ilKesintileri, ayir, ilKaynagi, BUGUN } from '../../lib/veri.js';
+import { de } from '../../lib/metin.js';
+
+export function getStaticPaths() {
+  return iller.map((il) => ({ params: { il: il.slug }, props: { il } }));
+}
+const { il } = Astro.props;
+const { yaklasan, gecmis } = ayir(ilKesintileri(il.slug));
+const kaynak = ilKaynagi(il.ad);
+const ilceSayac = new Map();
+for (const k of yaklasan) ilceSayac.set(k.ilceSlug, (ilceSayac.get(k.ilceSlug) ?? 0) + 1);
+const bugun = yaklasan.filter((k) => k.baslangic.slice(0, 10) === BUGUN).length;
+---
+<Duzen
+  baslik={`${il.ad} Elektrik Kesintisi – Bugün Hangi İlçelerde Elektrik Yok?`}
+  aciklama={`${il.ad} planlı elektrik kesintileri: ${yaklasan.length} yaklaşan kesinti, ilçe ve mahalle listesi, başlangıç ve bitiş saatleri. Kaynak: ${kaynak?.ad ?? 'dağıtım şirketi'}.`}
+  kirinti={[{ ad: il.ad, url: `/${il.slug}/` }]}
+>
+  <h1>{il.ad} elektrik kesintisi</h1>
+  <p class="giris">
+    {il.ad} genelinde {bugun > 0 ? `bugün ${bugun}` : 'bugün için duyurulmuş kesinti yok;'} {bugun > 0 ? 'planlı kesinti var,' : ''} toplam {yaklasan.length} yaklaşan kesinti duyuruldu.
+    Veriler {kaynak ? <a href={kaynak.site} rel="nofollow noopener" target="_blank">{kaynak.ad}</a> : 'dağıtım şirketi'} duyurularından alınır.
+  </p>
+  <Arama yer={`${il.ad} içinde mahalle veya ilçe ara`} />
+
+  <h2>{il.ad} ilçeleri</h2>
+  <ul class="izgara">
+    {il.ilceler.map((i) => (
+      <li><a href={`/${il.slug}/${i.slug}/`}><span>{i.ad}</span>{ilceSayac.get(i.slug) ? <span class="sayi">{ilceSayac.get(i.slug)}</span> : null}</a></li>
+    ))}
+  </ul>
+
+  <h2>Yaklaşan kesintiler</h2>
+  <KesintiListesi liste={yaklasan} ilceGoster bosMetin={`${il.ad} için şu anda duyurulmuş planlı kesinti yok.`} />
+
+  {gecmis.length > 0 && (
+    <>
+      <h2>Son günlerdeki kesintiler</h2>
+      <KesintiListesi liste={gecmis} ilceGoster enFazla={20} />
+    </>
+  )}
+
+  <section class="sss">
+    <h2>Sık sorulan sorular</h2>
+    <h3>{de(il.ad)} elektrik ne zaman gelecek?</h3>
+    <p>Planlı kesintilerin bitiş saati yukarıdaki listede yazar. Saat geçtiği hâlde elektrik gelmediyse bir arıza olabilir; ALO 186'yı arayın.</p>
+    <h3>{de(il.ad)} elektrik kesintisini hangi şirket duyuruyor?</h3>
+    <p>{kaynak ? `${il.ad} ili ${kaynak.ad} bölgesindedir.` : 'İlin bağlı olduğu elektrik dağıtım şirketi.'} Planlı kesintiler mevzuat gereği en az 48 saat önceden duyurulur.</p>
+  </section>
+</Duzen>

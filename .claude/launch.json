@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "elektrik-kesintisi",
+      "runtimeExecutable": "C:\Program Files\nodejs\node.exe",
+      "runtimeArgs": ["node_modules/astro/bin/astro.mjs", "preview", "--port", "4340"],
+      "port": 4340
+    }
+  ]
+}

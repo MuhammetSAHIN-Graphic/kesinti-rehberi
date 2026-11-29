@@ -1,0 +1,139 @@
+{
+  "guncelleme": "2026-11-29T11:10",
+  "kaynaklar": {
+    "uludag": {
+      "ad": "Uludağ EDAŞ",
+      "site": "https://www.uedas.com.tr/tr/kesintiler",
+      "iller": [
+        "Balıkesir",
+        "Bursa",
+        "Çanakkale",
+        "Yalova"
+      ],
+      "basarili": true,
+      "sayi": 350,
+      "zaman": "2026-11-29T06:50"
+    },
+    "meram": {
+      "ad": "Meram EDAŞ",
+      "site": "https://www.meramedas.com.tr/tr/planli-kesintiler.html",
+      "iller": [
+        "Aksaray",
+        "Karaman",
+        "Kırşehir",
+        "Konya",
+        "Nevşehir",
+        "Niğde"
+      ],
+      "basarili": true,
+      "sayi": 1,
+      "zaman": "2026-11-29T06:50"
+    },
+    "yedas": {
+      "ad": "Yeşilırmak EDAŞ",
+      "site": "https://www.yedas.com/planli-kesinti",
+      "iller": [
+        "Amasya",
+        "Çorum",
+        "Ordu",
+        "Samsun",
+        "Sinop"
+      ],
+      "basarili": true,
+      "sayi": 423,
+      "zaman": "2026-11-29T06:50"
+    },
+    "coruh": {
+      "ad": "Çoruh EDAŞ",
+      "site": "https://www.coruhedas.com.tr/BilgiDanisma/BakimProgramiveKesintiListesi",
+      "iller": [
+        "Artvin",
+        "Giresun",
+        "Gümüşhane",
+        "Rize",
+        "Trabzon"
+      ],
+      "basarili": true,
+      "sayi": 1401,
+      "zaman": "2026-11-29T06:50"
+    },
+    "aras": {
+      "ad": "Aras EDAŞ",
+      "site": "https://arasedas.com/bilgilendirme/planli_bakim_kesintileri",
+      "iller": [
+        "Ağrı",
+        "Ardahan",
+        "Bayburt",
+        "Erzincan",
+        "Erzurum",
+        "Iğdır",
+        "Kars"
+      ],
+      "basarili": true,
+      "sayi": 300,
+      "zaman": "2026-11-29T06:50"
+    },
+    "firat": {
+      "ad": "Fırat EDAŞ",
+      "site": "https://www.firatedas.com.tr/BilgiDanisma/BakimProgramiveKesintiListesi",
+      "iller": [
+        "Bingöl",
+        "Elazığ",
+        "Malatya",
+        "Tunceli"
+      ],
+      "basarili": true,
+      "sayi": 1201,
+      "zaman": "2026-11-29T06:50"
+    },
+    "kayseri": {
+      "ad": "Kayseri ve Civarı Elektrik (KCETAŞ)",
+      "site": "https://www.kcetas.com.tr/tr/planli-kesintiler-bakimlar",
+      "iller": [
+        "Kayseri"
+      ],
+      "basarili": true,
+      "sayi": 23,
+      "zaman": "2026-11-29T06:50"
+    },
+    "sedas": {
+      "ad": "SEDAŞ",
+      "site": "https://www.sedas.com/Tr/SupplyContinuityUrl/PlannedView",
+      "iller": [
+        "Bolu",
+        "Düzce",
+        "Kocaeli",
+        "Sakarya"
+      ],
+      "basarili": true,
+      "sayi": 265,
+      "zaman": "2026-11-29T11:10"
+    },
+    "dicle": {
+      "ad": "Dicle EDAŞ",
+      "site": "https://www.dedas.com.tr/planli-kesintiler",
+      "iller": [
+        "Batman",
+        "Diyarbakır",
+        "Mardin",
+        "Siirt",
+        "Şanlıurfa",
+        "Şırnak"
+      ],
+      "basarili": true,
+      "sayi": 1200,
+      "zaman": "2026-11-29T11:05"
+    },
+    "akedas": {
+      "ad": "Akedaş",
+      "site": "https://www.akedasdagitim.com.tr/programli-kesintiler",
+      "iller": [
+        "Adıyaman",
+        "Kahramanmaraş"
+      ],
+      "basarili": true,
+      "sayi": 115,
+      "zaman": "2026-11-29T11:05"
+    }
+  }
+}

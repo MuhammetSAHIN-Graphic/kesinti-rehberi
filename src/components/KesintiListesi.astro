@@ -1,0 +1,70 @@
+---
+import { gunlereBol, bittiMi, suruyorMu, durum } from '../lib/veri.js';
+import { tarihYazi, saatYazi, slugYap } from '../lib/metin.js';
+
+interface Props {
+  liste: any[];
+  /** Kartta ilçe adını da göster (il sayfası için) */
+  ilceGoster?: boolean;
+  ilGoster?: boolean;
+  /** Bu mahallenin sayfasındaysak o mahalleyi vurgula */
+  vurguMahalle?: string;
+  bosMetin?: string;
+  enFazla?: number;
+}
+const { liste, ilceGoster = false, ilGoster = false, vurguMahalle, bosMetin = 'Şu anda planlanmış bir kesinti duyurusu yok.', enFazla } = Astro.props;
+const gosterilen = enFazla ? liste.slice(0, enFazla) : liste;
+const gunler = gunlereBol(gosterilen);
+const MAH_SINIR = 24;
+const kaynakAdi = (kod: string) => durum.kaynaklar[kod]?.ad ?? kod;
+---
+{gunler.length === 0 && <p class="bos">{bosMetin}</p>}
+{gunler.map(({ gun, liste }) => (
+  <section>
+    <h3 class="gun" data-gun={gun}>{tarihYazi(gun + 'T00:00')} <span class="rozet gun-rozet" hidden></span></h3>
+    {liste.map((k) => {
+      const durumAd = bittiMi(k) ? 'bitti' : suruyorMu(k) ? 'suruyor' : 'yaklasan';
+      const kok = `/${k.ilSlug}/${k.ilceSlug}/`;
+      const mahalleler = k.mahalleler.slice(0, MAH_SINIR);
+      return (
+        <article class="kesinti" data-bas={k.baslangic} data-bit={k.bitis ?? ''} data-durum={durumAd}>
+          <div class="bas">
+            <span class="saat">{saatYazi(k.baslangic)}{k.bitis ? ` – ${k.bitis.slice(0, 10) === k.baslangic.slice(0, 10) ? saatYazi(k.bitis) : tarihYazi(k.bitis, { yil: false, gun: false }) + ' ' + saatYazi(k.bitis)}` : ' – bitiş bildirilmedi'}</span>
+            {(ilGoster || ilceGoster) && (
+              <span class="yer">
+                {ilGoster && <>{k.il} / </>}<a href={kok}>{k.ilce}</a>
+              </span>
+            )}
+            <span class={`rozet durum-rozet ${durumAd === 'yaklasan' ? '' : durumAd}`}>
+              {durumAd === 'bitti' ? 'Bitti' : durumAd === 'suruyor' ? 'Şu an sürüyor' : 'Planlandı'}
+            </span>
+            {k.tur === 'plansiz' && <span class="rozet ariza">Arıza</span>}
+          </div>
+          {mahalleler.length > 0 && (
+            <p class="mahalleler">
+              {mahalleler.map((m: string, i: number) => (
+                <>
+                  {i > 0 && ', '}
+                  {slugYap(m) === vurguMahalle ? <b>{m}</b> : <a href={`${kok}${slugYap(m)}/`}>{m}</a>}
+                </>
+              ))}
+              {k.mahalleler.length > MAH_SINIR && <> ve {k.mahalleler.length - MAH_SINIR} yer daha</>}
+            </p>
+          )}
+          <div class="alt">
+            {k.neden && <span>Neden: {k.neden}</span>}
+            {k.etkilenenAbone && <span>Etkilenen abone: {k.etkilenenAbone}</span>}
+            <span>Kaynak: {kaynakAdi(k.kaynak)}</span>
+          </div>
+          {k.detay && (
+            <details class="detay">
+              <summary>Sokak ve bölge ayrıntısı</summary>
+              <p>{k.detay}</p>
+            </details>
+          )}
+        </article>
+      );
+    })}
+  </section>
+))}
+{enFazla && liste.length > enFazla && <p class="not">Burada ilk {enFazla} kesinti gösteriliyor. Tamamı için ilçe sayfalarına bakın.</p>}

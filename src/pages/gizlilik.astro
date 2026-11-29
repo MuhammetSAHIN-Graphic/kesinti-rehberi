@@ -1,0 +1,16 @@
+---
+import Duzen from '../layouts/Duzen.astro';
+import { SITE } from '../config/site.js';
+---
+<Duzen baslik="Gizlilik Politikası" aciklama={`${SITE.ad} gizlilik politikası ve çerez kullanımı.`} kirinti={[{ ad: 'Gizlilik', url: '/gizlilik/' }]}>
+  <h1>Gizlilik politikası</h1>
+  <p>
+    Bu site üyelik istemez ve ziyaretçilerden kişisel veri toplamaz. Arama kutusuna yazdıklarınız yalnızca tarayıcınızda işlenir,
+    sunucuya gönderilmez.
+  </p>
+  <p>
+    Sitede ileride Google AdSense reklamları gösterilebilir. Bu durumda Google ve iş ortakları, reklam göstermek ve ölçmek için
+    çerez kullanabilir. Kişiselleştirilmiş reklamları <a href="https://adssettings.google.com" rel="nofollow noopener">Google Reklam Ayarları</a>
+    sayfasından kapatabilirsiniz. Reklamlar etkinleştirildiğinde bu sayfa ve çerez onay penceresi güncellenecektir.
+  </p>
+</Duzen>

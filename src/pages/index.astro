@@ -1,0 +1,47 @@
+---
+import Duzen from '../layouts/Duzen.astro';
+import Arama from '../components/Arama.astro';
+import KesintiListesi from '../components/KesintiListesi.astro';
+import { iller, tumKesintiler, ayir, BUGUN, suruyorMu } from '../lib/veri.js';
+import { tarihYazi } from '../lib/metin.js';
+import { SITE } from '../config/site.js';
+
+const { yaklasan } = ayir(tumKesintiler);
+const bugunku = yaklasan.filter((k) => k.baslangic.slice(0, 10) === BUGUN);
+const suren = yaklasan.filter(suruyorMu);
+const ilSayac = new Map();
+for (const k of yaklasan) ilSayac.set(k.ilSlug, (ilSayac.get(k.ilSlug) ?? 0) + 1);
+const mahalleSayisi = iller.reduce((t, il) => t + il.ilceler.reduce((s, i) => s + i.mahalleler.length, 0), 0);
+---
+<Duzen
+  baslik={`Elektrik Kesintisi Sorgulama – Bugün ve Yarın Planlı Kesintiler | ${SITE.ad}`}
+  aciklama={`Mahallenizde elektrik ne zaman kesilecek? ${iller.length} ilde planlı elektrik kesintileri il, ilçe ve mahalle bazında, saatleriyle. Gün içinde birkaç kez güncellenir.`}
+>
+  <h1>Elektrik kesintisi sorgulama</h1>
+  <p class="giris">
+    Mahallenizi yazın; planlı elektrik kesintilerini tarih ve saatiyle görün. Veriler dağıtım şirketlerinin resmi
+    duyurularından gün içinde birkaç kez otomatik güncellenir.
+  </p>
+  <Arama />
+
+  <div class="ozet">
+    <div><b>{bugunku.length}</b><small>bugünkü kesinti ({tarihYazi(BUGUN + 'T00:00', { yil: false })})</small></div>
+    <div><b>{suren.length}</b><small>şu an sürüyor</small></div>
+    <div><b>{yaklasan.length}</b><small>yaklaşan planlı kesinti</small></div>
+    <div><b>{mahalleSayisi.toLocaleString('tr-TR')}</b><small>mahalle ve köy sayfası</small></div>
+  </div>
+
+  <h2>İllere göre elektrik kesintileri</h2>
+  <ul class="izgara">
+    {iller.map((il) => (
+      <li><a href={`/${il.slug}/`}><span>{il.ad}</span>{ilSayac.get(il.slug) ? <span class="sayi">{ilSayac.get(il.slug)}</span> : null}</a></li>
+    ))}
+  </ul>
+  <p class="not">
+    Şu an {iller.length} il kapsanıyor. İstanbul, Ankara, İzmir ve Antalya gibi illerin dağıtım şirketleri verilerini
+    otomatik okunabilir biçimde yayımlamadığı için henüz listede değil. <a href="/kapsam/">Kapsam ve kaynaklar</a>
+  </p>
+
+  <h2>Bugün ve yarın en yakın kesintiler</h2>
+  <KesintiListesi liste={yaklasan} ilGoster enFazla={25} />
+</Duzen>

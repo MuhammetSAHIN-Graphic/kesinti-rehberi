@@ -1,0 +1,22 @@
+---
+import Duzen from '../layouts/Duzen.astro';
+import { SITE } from '../config/site.js';
+---
+<Duzen baslik="Hakkında" aciklama={`${SITE.ad} nedir, veriler nasıl toplanır?`} kirinti={[{ ad: 'Hakkında', url: '/hakkinda/' }]}>
+  <h1>Hakkında</h1>
+  <p>
+    {SITE.ad}, planlı elektrik kesintilerini mahalle mahalle tek yerde göstermek için hazırlanmış bağımsız bir sitedir.
+    Resmi bir kurum ya da dağıtım şirketi sitesi değildir.
+  </p>
+  <h2>Veriler nasıl toplanır?</h2>
+  <p>
+    Elektrik dağıtım şirketleri planlı kesintileri mevzuat gereği önceden internet sitelerinde duyurur. Sitemiz bu herkese açık
+    duyuruları gün içinde birkaç kez okur, il, ilçe ve mahalle bazında düzenler. Her kesintinin altında hangi şirketin
+    duyurusundan alındığı yazar. CAPTCHA ya da güvenlik duvarı arkasındaki veriler alınmaz.
+  </p>
+  <h2>Bilgiler ne kadar güvenilir?</h2>
+  <p>
+    Bilgiler kaynaktaki duyuruyla aynıdır, ama şirketler çalışmaları iptal edebilir, erteleyebilir ya da saatleri değiştirebilir.
+    Arıza kaynaklı (plansız) kesintiler çoğu zaman duyurulmaz. Kesin bilgi için dağıtım şirketinizi veya ALO 186'yı arayın.
+  </p>
+</Duzen>

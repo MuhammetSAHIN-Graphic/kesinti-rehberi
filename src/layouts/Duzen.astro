@@ -1,0 +1,109 @@
+---
+import '../styles/genel.css';
+import { SITE } from '../config/site.js';
+import { durum } from '../lib/veri.js';
+import { tarihYazi, saatYazi } from '../lib/metin.js';
+
+interface Props {
+  baslik: string;
+  aciklama: string;
+  kirinti?: { ad: string; url: string }[];
+  noindex?: boolean;
+}
+const { baslik, aciklama, kirinti = [], noindex = false } = Astro.props;
+const canonical = new URL(Astro.url.pathname, SITE.url).href;
+const tamBaslik = baslik.includes(SITE.ad) ? baslik : `${baslik} | ${SITE.ad}`;
+const kirintiLd = kirinti.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [{ ad: 'Ana sayfa', url: '/' }, ...kirinti].map((k, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: k.ad,
+        item: new URL(k.url, SITE.url).href,
+      })),
+    }
+  : null;
+---
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tamBaslik}</title>
+    <meta name="description" content={aciklama} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.ad} />
+    <meta property="og:title" content={tamBaslik} />
+    <meta property="og:description" content={aciklama} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content="tr_TR" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#f5b400" />
+    {kirintiLd && <script type="application/ld+json" set:html={JSON.stringify(kirintiLd)} />}
+    {SITE.adsenseKimlik && (
+      <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseKimlik}`} crossorigin="anonymous"></script>
+    )}
+  </head>
+  <body>
+    <header class="ust">
+      <div class="kap">
+        <a class="logo" href="/"><span class="logo-simge" aria-hidden="true">⚡</span>{SITE.ad}</a>
+        <nav><a href="/#ara">Ara</a><a href="/kapsam/">Kapsam</a></nav>
+      </div>
+    </header>
+    <main class="kap">
+      {kirinti.length > 0 && (
+        <nav class="kirinti" aria-label="Konum">
+          <a href="/">Ana sayfa</a>
+          {kirinti.map((k, i) => (
+            <>
+              <span aria-hidden="true">›</span>
+              {i === kirinti.length - 1 ? <span>{k.ad}</span> : <a href={k.url}>{k.ad}</a>}
+            </>
+          ))}
+        </nav>
+      )}
+      <slot />
+    </main>
+    <footer>
+      <div class="kap">
+        <p>
+          Veriler elektrik dağıtım şirketlerinin internet sitelerinde yayımladığı planlı kesinti duyurularından otomatik olarak derlenir.
+          Son güncelleme: <b>{tarihYazi(durum.guncelleme, { gun: false })} {saatYazi(durum.guncelleme)}</b>.
+          Kesin bilgi için ilgili dağıtım şirketine veya <b>ALO 186</b> arıza hattına başvurun.
+        </p>
+        <p><a href="/kapsam/">Kapsam ve kaynaklar</a><a href="/hakkinda/">Hakkında</a><a href="/gizlilik/">Gizlilik</a></p>
+        <p>© {new Date().getFullYear()} {SITE.ad}. Resmi bir kurum sitesi değildir.</p>
+      </div>
+    </footer>
+    <script>
+      // Kartların durumunu ziyaret anındaki saate göre günceller (sayfa birkaç saat önce üretilmiş olabilir).
+      const p = (n: number) => String(n).padStart(2, '0');
+      const t = new Date(Date.now() + 3 * 3600e3);
+      const simdi = `${t.getUTCFullYear()}-${p(t.getUTCMonth() + 1)}-${p(t.getUTCDate())}T${p(t.getUTCHours())}:${p(t.getUTCMinutes())}`;
+      document.querySelectorAll<HTMLElement>('.kesinti[data-bas]').forEach((el) => {
+        const bas = el.dataset.bas!;
+        const bit = el.dataset.bit || bas.slice(0, 10) + 'T23:59';
+        const durum = bit < simdi ? 'bitti' : bas <= simdi ? 'suruyor' : 'yaklasan';
+        el.dataset.durum = durum;
+        const r = el.querySelector<HTMLElement>('.durum-rozet');
+        if (r) {
+          r.className = 'rozet durum-rozet ' + (durum === 'yaklasan' ? '' : durum);
+          r.textContent = durum === 'bitti' ? 'Bitti' : durum === 'suruyor' ? 'Şu an sürüyor' : 'Planlandı';
+        }
+      });
+      // Gün başlıklarına "Bugün / Yarın / Dün" etiketi
+      const gunFark = (g: string) => Math.round((Date.parse(g + 'T00:00Z') - Date.parse(simdi.slice(0, 10) + 'T00:00Z')) / 864e5);
+      document.querySelectorAll<HTMLElement>('.gun[data-gun]').forEach((h) => {
+        const f = gunFark(h.dataset.gun!);
+        const r = h.querySelector<HTMLElement>('.gun-rozet');
+        const ad = f === 0 ? 'Bugün' : f === 1 ? 'Yarın' : f === -1 ? 'Dün' : '';
+        if (r && ad) { r.textContent = ad; r.hidden = false; }
+      });
+    </script>
+  </body>
+</html>

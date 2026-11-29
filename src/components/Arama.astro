@@ -1,0 +1,58 @@
+---
+// İl / ilçe / mahalle arama kutusu. Dizin (/arama.json) ilk odaklanmada yüklenir.
+interface Props { yer?: string }
+const { yer = 'Mahalle, ilçe veya il yazın (ör. Gemlik, Akçaabat, Osman Kavuncu)' } = Astro.props;
+---
+<div class="arama" id="ara">
+  <label for="arama-kutu" class="gizli">Kesinti ara</label>
+  <input id="arama-kutu" type="search" autocomplete="off" placeholder={yer} aria-controls="arama-sonuc" />
+  <ul id="arama-sonuc" role="listbox"></ul>
+</div>
+<style>
+  .gizli { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+<script>
+  type Kayit = [string, string, string]; // [ad, alt yazı, url]
+  const kutu = document.getElementById('arama-kutu') as HTMLInputElement;
+  const sonuc = document.getElementById('arama-sonuc') as HTMLUListElement;
+  let dizin: (Kayit & { n?: string })[] | null = null;
+  const sade = (s: string) =>
+    s.toLocaleLowerCase('tr-TR').replace(/[çğıöşü]/g, (h) => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' })[h]!).normalize('NFKD').replace(/[̀-ͯ]/g, '');
+  async function yukle() {
+    if (dizin) return;
+    const r = await fetch('/arama.json');
+    dizin = await r.json();
+    for (const d of dizin!) (d as any).n = sade(d[0] + ' ' + d[1]);
+  }
+  let secili = -1;
+  function goster() {
+    const q = sade(kutu.value.trim());
+    secili = -1;
+    if (!dizin || q.length < 2) { sonuc.innerHTML = ''; return; }
+    const parcalar = q.split(/\s+/);
+    const bas: Kayit[] = [], ic: Kayit[] = [];
+    for (const d of dizin) {
+      const n = (d as any).n as string;
+      if (!parcalar.every((p) => n.includes(p))) continue;
+      (sade(d[0]).startsWith(parcalar[0]) ? bas : ic).push(d);
+      if (bas.length > 30) break;
+    }
+    const liste = [...bas, ...ic].slice(0, 12);
+    sonuc.innerHTML = liste.length
+      ? liste.map(([ad, alt, url]) => `<li><a href="${url}">${ad} <small>${alt}</small></a></li>`).join('')
+      : '<li><a href="/kapsam/">Sonuç yok <small>— kapsanan illeri görün</small></a></li>';
+  }
+  kutu.addEventListener('focus', yukle, { once: true });
+  kutu.addEventListener('input', async () => { await yukle(); goster(); });
+  kutu.addEventListener('keydown', (e) => {
+    const a = [...sonuc.querySelectorAll('a')];
+    if (!a.length) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      secili = (secili + (e.key === 'ArrowDown' ? 1 : -1) + a.length) % a.length;
+      a.forEach((x, i) => x.setAttribute('aria-selected', String(i === secili)));
+    } else if (e.key === 'Enter') {
+      (a[secili] ?? a[0]).click();
+    }
+  });
+</script>
