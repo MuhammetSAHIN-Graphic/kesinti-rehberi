@@ -1,6 +1,7 @@
 ---
 import Duzen from '../../../layouts/Duzen.astro';
 import KesintiListesi from '../../../components/KesintiListesi.astro';
+import BolgeOzet from '../../../components/BolgeOzet.astro';
 import { iller, ilceKesintileri, ayir, ilKaynagi, BUGUN } from '../../../lib/veri.js';
 import { tarihYazi, saatYazi } from '../../../lib/metin.js';
 
@@ -8,7 +9,8 @@ export function getStaticPaths() {
   return iller.flatMap((il) => il.ilceler.map((ilce) => ({ params: { il: il.slug, ilce: ilce.slug }, props: { il, ilce } })));
 }
 const { il, ilce } = Astro.props;
-const { yaklasan, gecmis } = ayir(ilceKesintileri(il.slug, ilce.slug));
+const tumu = ilceKesintileri(il.slug, ilce.slug);
+const { yaklasan, gecmis } = ayir(tumu);
 const kaynak = ilKaynagi(il.ad);
 const etkilenen = new Map();
 for (const k of yaklasan) for (const m of k.mahalleSluglar) etkilenen.set(m, (etkilenen.get(m) ?? 0) + 1);
@@ -45,6 +47,8 @@ const ilk = yaklasan[0];
       <KesintiListesi liste={gecmis} enFazla={30} />
     </>
   )}
+
+  <BolgeOzet ad={ilce.ad} liste={tumu} kaynakAd={kaynak?.ad} tur="ilce" link={(s) => `/${il.slug}/${ilce.slug}/${s}/`} />
 
   <p class="not">
     Kaynak: {kaynak ? <a href={kaynak.site} rel="nofollow noopener" target="_blank">{kaynak.ad}</a> : 'ilgili dağıtım şirketi'}.

@@ -1,8 +1,8 @@
 ---
 import '../styles/genel.css';
 import { SITE } from '../config/site.js';
-import { durum } from '../lib/veri.js';
-import { tarihYazi, saatYazi } from '../lib/metin.js';
+import { durum, TUM_ILLER } from '../lib/veri.js';
+import { tarihYazi, saatYazi, slugYap } from '../lib/metin.js';
 
 interface Props {
   baslik: string;
@@ -76,6 +76,9 @@ const kirintiLd = kirinti.length
           Son güncelleme: <b>{tarihYazi(durum.guncelleme, { gun: false })} {saatYazi(durum.guncelleme)}</b>.
           Kesin bilgi için ilgili dağıtım şirketine veya <b>ALO 186</b> arıza hattına başvurun.
         </p>
+        <nav class="il-baglantilari" aria-label="İllere göre elektrik kesintisi">
+          {TUM_ILLER.map((ad) => <a href={`/${slugYap(ad)}/`}>{ad}</a>)}
+        </nav>
         <p><a href="/kapsam/">Kapsam ve kaynaklar</a><a href="/hakkinda/">Hakkında</a><a href="/gizlilik/">Gizlilik</a></p>
         <p>© {new Date().getFullYear()} {SITE.ad}. Resmi bir kurum sitesi değildir.</p>
       </div>

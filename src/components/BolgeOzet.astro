@@ -1,0 +1,107 @@
+---
+// İl / ilçe sayfaları için: son 45 günün özeti ve dinamik "sık sorulan sorular" (FAQPage yapılandırılmış verisiyle).
+import { BUGUN, ayir, suruyorMu } from '../lib/veri.js';
+import { de, tarihYazi, saatYazi, slugYap } from '../lib/metin.js';
+
+interface Props {
+  ad: string;
+  liste: any[];
+  kaynakAd?: string;
+  /** 'il' sayfasında en sık etkilenen ilçeler, 'ilce' sayfasında mahalleler sayılır */
+  tur: 'il' | 'ilce';
+  /** Sayılan yerin sayfa adresi (slug -> url) */
+  link: (slug: string) => string;
+}
+const { ad, liste, kaynakAd, tur, link } = Astro.props;
+
+const yarinT = new Date(Date.parse(BUGUN + 'T00:00Z') + 864e5).toISOString().slice(0, 10);
+const { yaklasan } = ayir(liste);
+const bugunku = yaklasan.filter((k) => k.baslangic.slice(0, 10) === BUGUN);
+const yarinki = liste.filter((k) => k.baslangic.slice(0, 10) === yarinT);
+const suren = yaklasan.filter(suruyorMu);
+
+const sureler = liste.filter((k) => k.bitis).map((k) => (Date.parse(k.bitis + 'Z') - Date.parse(k.baslangic + 'Z')) / 36e5).filter((s) => s > 0 && s < 24);
+const ortSure = sureler.length ? sureler.reduce((a, b) => a + b, 0) / sureler.length : 0;
+const sureYazi = (s: number) => (s >= 1 ? `${Math.floor(s)} saat${Math.round((s % 1) * 60) ? ' ' + Math.round((s % 1) * 60) + ' dakika' : ''}` : `${Math.round(s * 60)} dakika`);
+
+const sayac = new Map<string, { ad: string; n: number }>();
+for (const k of liste) {
+  const yerler = tur === 'il' ? [k.ilce] : k.mahalleler;
+  for (const y of yerler) {
+    const s = slugYap(y);
+    const e = sayac.get(s) ?? { ad: y, n: 0 };
+    e.n++;
+    sayac.set(s, e);
+  }
+}
+const enSik = [...sayac.entries()].sort((a, b) => b[1].n - a[1].n).slice(0, 6);
+const yerTuru = tur === 'il' ? 'ilçeler' : 'mahalleler';
+
+const ozetle = (l: any[]) =>
+  l.slice(0, 6).map((k) => `${tur === 'il' ? k.ilce : k.mahalleler.slice(0, 3).join(', ') || k.ilce} (${saatYazi(k.baslangic)}${k.bitis ? '–' + saatYazi(k.bitis) : ''})`).join('; ');
+
+const sss = [
+  {
+    s: `${de(ad)} bugün elektrik kesintisi var mı?`,
+    c: bugunku.length
+      ? `Evet. ${tarihYazi(BUGUN, { yil: false })} için ${bugunku.length} planlı kesinti duyuruldu: ${ozetle(bugunku)}${bugunku.length > 6 ? ' ve diğerleri' : ''}.`
+      : `${tarihYazi(BUGUN, { yil: false })} için ${de(ad)} duyurulmuş planlı kesinti yok. Elektriğiniz kesildiyse bu bir arıza olabilir; ALO 186'yı arayın.`,
+  },
+  {
+    s: `${de(ad)} yarın elektrik kesintisi var mı?`,
+    c: yarinki.length
+      ? `${tarihYazi(yarinT, { yil: false })} için ${yarinki.length} planlı kesinti duyuruldu: ${ozetle(yarinki)}${yarinki.length > 6 ? ' ve diğerleri' : ''}.`
+      : `Şu ana kadar ${tarihYazi(yarinT, { yil: false })} için duyurulmuş planlı kesinti yok. Duyurular genelde 1–3 gün önceden yapılır; sayfa gün içinde birkaç kez güncellenir.`,
+  },
+  {
+    s: `${de(ad)} elektrik ne zaman gelecek?`,
+    c: suren.length
+      ? `Şu an ${suren.length} planlı kesinti sürüyor. ${suren.slice(0, 3).map((k) => `${tur === 'il' ? k.ilce : k.mahalleler.slice(0, 2).join(', ')}: ${k.bitis ? saatYazi(k.bitis) + ' civarında bitmesi planlanıyor' : 'bitiş saati duyurulmadı'}`).join('; ')}. Saat geçtiği hâlde elektrik gelmediyse ALO 186'yı arayın.`
+      : `Şu an ${de(ad)} süren planlı kesinti görünmüyor. Elektrik yoksa arıza olabilir; ALO 186 arıza hattını arayabilirsiniz.`,
+  },
+  {
+    s: `${ad} elektrik kesintisi nereden öğrenilir?`,
+    c: `Planlı kesintiler ${kaynakAd ?? 'bölgenin elektrik dağıtım şirketi'} tarafından duyurulur. Bu sayfa o duyuruları gün içinde birkaç kez otomatik okuyup mahalle mahalle listeler. Arıza kaynaklı kesintiler için ALO 186'yı arayabilirsiniz.`,
+  },
+  ...(ortSure
+    ? [{
+        s: `${de(ad)} planlı elektrik kesintisi kaç saat sürüyor?`,
+        c: `Son 45 günde ${de(ad)} duyurulan ${sureler.length} planlı kesintinin ortalama süresi ${sureYazi(ortSure)}. Çalışmalar bazen erken biter ya da uzar.`,
+      }]
+    : []),
+];
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: sss.map((x) => ({ '@type': 'Question', name: x.s, acceptedAnswer: { '@type': 'Answer', text: x.c } })),
+};
+---
+{liste.length > 0 && (
+  <section>
+    <h2>{ad} elektrik kesintisi istatistikleri</h2>
+    <div class="ozet">
+      <div><b>{bugunku.length}</b><small>bugün</small></div>
+      <div><b>{yarinki.length}</b><small>yarın</small></div>
+      <div><b>{liste.length}</b><small>son 45 gün + yaklaşan</small></div>
+      {ortSure > 0 && <div><b>{sureYazi(ortSure).replace(' dakika', ' dk')}</b><small>ortalama süre</small></div>}
+    </div>
+    {enSik.length > 1 && (
+      <p>
+        {de(ad)} en sık planlı kesinti yaşanan {yerTuru}:{' '}
+        {enSik.map(([s, e], i) => (
+          <>{i > 0 && ', '}<a href={link(s)}>{e.ad}</a> ({e.n})</>
+        ))}.
+      </p>
+    )}
+  </section>
+)}
+<section class="sss">
+  <h2>Sık sorulan sorular</h2>
+  {sss.map((x) => (
+    <>
+      <h3>{x.s}</h3>
+      <p>{x.c}</p>
+    </>
+  ))}
+</section>
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />

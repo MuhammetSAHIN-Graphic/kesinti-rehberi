@@ -2,7 +2,8 @@
 import Duzen from '../layouts/Duzen.astro';
 import Arama from '../components/Arama.astro';
 import KesintiListesi from '../components/KesintiListesi.astro';
-import { iller, tumKesintiler, ayir, BUGUN, suruyorMu } from '../lib/veri.js';
+import { iller, tumKesintiler, ayir, BUGUN, suruyorMu, TUM_ILLER } from '../lib/veri.js';
+import { slugYap } from '../lib/metin.js';
 import { tarihYazi } from '../lib/metin.js';
 import { SITE } from '../config/site.js';
 
@@ -41,6 +42,10 @@ const mahalleSayisi = iller.reduce((t, il) => t + il.ilceler.reduce((s, i) => s 
     Şu an {iller.length} il kapsanıyor. İstanbul, Ankara, İzmir ve Antalya gibi illerin dağıtım şirketleri verilerini
     otomatik okunabilir biçimde yayımlamadığı için henüz listede değil. <a href="/kapsam/">Kapsam ve kaynaklar</a>
   </p>
+  <h2>Diğer iller: kesinti nereden öğrenilir?</h2>
+  <ul class="izgara kucuk">
+    {TUM_ILLER.filter((ad) => !iller.some((i) => i.ad === ad)).map((ad) => <li><a href={`/${slugYap(ad)}/`}>{ad}</a></li>)}
+  </ul>
 
   <h2>Bugün ve yarın en yakın kesintiler</h2>
   <KesintiListesi liste={yaklasan} ilGoster enFazla={25} />

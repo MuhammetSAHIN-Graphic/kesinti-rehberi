@@ -38,7 +38,9 @@ const kaynaklar = Object.values(durum.kaynaklar).sort((a, b) => a.ad.localeCompa
   </ul>
 
   <h2>Henüz eklenmeyen iller ({eksik.length})</h2>
-  <p class="giris">{eksik.join(', ')}.</p>
+  <ul class="izgara kucuk">
+    {eksik.map((i) => <li><a href={`/${slugYap(i)}/`}>{i}</a></li>)}
+  </ul>
   <p class="not">
     Bu illerin kesinti duyuruları kendi dağıtım şirketlerinin sitelerinde yer alır (ör. İstanbul Avrupa Yakası: BEDAŞ,
     Anadolu Yakası: AYEDAŞ, Ankara: Başkent EDAŞ, İzmir: Gediz Elektrik). Kesintiyi buradan öğrenebilir ya da ALO 186'yı arayabilirsiniz.

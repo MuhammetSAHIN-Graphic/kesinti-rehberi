@@ -2,53 +2,110 @@
 import Duzen from '../../layouts/Duzen.astro';
 import KesintiListesi from '../../components/KesintiListesi.astro';
 import Arama from '../../components/Arama.astro';
-import { iller, ilKesintileri, ayir, ilKaynagi, BUGUN } from '../../lib/veri.js';
-import { de, tarihYazi } from '../../lib/metin.js';
+import BolgeOzet from '../../components/BolgeOzet.astro';
+import { iller, ilKesintileri, ayir, ilKaynagi, BUGUN, TUM_ILLER } from '../../lib/veri.js';
+import { ilDagitimlari } from '../../lib/dagitim.js';
+import { de, tarihYazi, slugYap } from '../../lib/metin.js';
 
 export function getStaticPaths() {
-  return iller.map((il) => ({ params: { il: il.slug }, props: { il } }));
+  const kapsanan = new Set(iller.map((i) => i.ad));
+  // Verisi alınamayan iller için de rehber sayfası üretilir (resmi duyuru adresleri, ALO 186).
+  const rehber = TUM_ILLER.filter((ad) => !kapsanan.has(ad)).map((ad) => ({
+    params: { il: slugYap(ad) },
+    props: { il: { ad, slug: slugYap(ad), ilceler: [] }, rehber: true },
+  }));
+  return [...iller.map((il) => ({ params: { il: il.slug }, props: { il, rehber: false } })), ...rehber];
 }
-const { il } = Astro.props;
-const { yaklasan, gecmis } = ayir(ilKesintileri(il.slug));
+const { il, rehber } = Astro.props;
+const tumu = rehber ? [] : ilKesintileri(il.slug);
+const { yaklasan, gecmis } = ayir(tumu);
 const kaynak = ilKaynagi(il.ad);
 const ilceSayac = new Map();
 for (const k of yaklasan) ilceSayac.set(k.ilceSlug, (ilceSayac.get(k.ilceSlug) ?? 0) + 1);
 const bugun = yaklasan.filter((k) => k.baslangic.slice(0, 10) === BUGUN).length;
+const gunAy = tarihYazi(BUGUN, { gun: false, yil: false });
+const sirketler = ilDagitimlari(il.ad);
+const sirketAdlari = sirketler.map((s) => s.ad).join(' ve ');
+const kapsananIller = iller.slice(0, 40);
 ---
-<Duzen
-  baslik={`${il.ad} Elektrik Kesintisi ${tarihYazi(BUGUN, { gun: false, yil: false })} – Bugün ve Yarın Kesinti Olan Yerler`}
-  aciklama={`${il.ad} planlı elektrik kesintileri: ${yaklasan.length} yaklaşan kesinti, ilçe ve mahalle listesi, başlangıç ve bitiş saatleri. Kaynak: ${kaynak?.ad ?? 'dağıtım şirketi'}.`}
-  kirinti={[{ ad: il.ad, url: `/${il.slug}/` }]}
->
-  <h1>{il.ad} elektrik kesintisi</h1>
-  <p class="giris">
-    {il.ad} genelinde {bugun > 0 ? `bugün ${bugun}` : 'bugün için duyurulmuş kesinti yok;'} {bugun > 0 ? 'planlı kesinti var,' : ''} toplam {yaklasan.length} yaklaşan kesinti duyuruldu.
-    Veriler {kaynak ? <a href={kaynak.site} rel="nofollow noopener" target="_blank">{kaynak.ad}</a> : 'dağıtım şirketi'} duyurularından alınır.
-  </p>
-  <Arama yer={`${il.ad} içinde mahalle veya ilçe ara`} />
+{rehber ? (
+  <Duzen
+    baslik={`${il.ad} Elektrik Kesintisi ${gunAy} – Planlı Kesintiler Nereden Öğrenilir?`}
+    aciklama={`${il.ad} elektrik kesintisi sorgulama: ${sirketAdlari || 'dağıtım şirketi'} planlı kesinti duyuruları, arıza hattı ALO 186 ve bugün kesinti olup olmadığını öğrenme yolları.`}
+    kirinti={[{ ad: il.ad, url: `/${il.slug}/` }]}
+  >
+    <h1>{il.ad} elektrik kesintisi</h1>
+    <p class="giris">
+      {il.ad} ilinin planlı elektrik kesintileri {sirketAdlari || 'bölgenin elektrik dağıtım şirketi'} tarafından duyurulur.{' '}
+      {de(il.ad)} kesintileri şu an sitemizde mahalle mahalle listelenmiyor; duyurular yalnızca dağıtım şirketinin kendi
+      sitesinde yer alıyor. Aşağıda {de(il.ad)} bugün elektrik kesintisi olup olmadığını en hızlı nasıl öğrenebileceğinizi bulabilirsiniz.
+    </p>
 
-  <h2>{il.ad} ilçeleri</h2>
-  <ul class="izgara">
-    {il.ilceler.map((i) => (
-      <li><a href={`/${il.slug}/${i.slug}/`}><span>{i.ad}</span>{ilceSayac.get(i.slug) ? <span class="sayi">{ilceSayac.get(i.slug)}</span> : null}</a></li>
-    ))}
-  </ul>
+    <h2>{il.ad} planlı kesinti duyuruları</h2>
+    <ul class="izgara" style="grid-template-columns: 1fr">
+      {sirketler.map((s) => (
+        <li><a href={s.site} rel="nofollow noopener" target="_blank" style="display:block"><b>{s.ad}</b><br /><small>Planlı kesintiler sayfası, mahalle ve saat bilgisi</small></a></li>
+      ))}
+    </ul>
+    {il.ad === 'İstanbul' && (
+      <p>
+        İstanbul'da Avrupa Yakası'nın elektrik dağıtımı <b>BEDAŞ</b>, Anadolu Yakası'nınki <b>AYEDAŞ</b> tarafından yapılır.
+        Kesintiyi sorgularken önce bulunduğunuz yakanın şirketini seçin.
+      </p>
+    )}
 
-  <h2>Yaklaşan kesintiler</h2>
-  <KesintiListesi liste={yaklasan} ilceGoster bosMetin={`${il.ad} için şu anda duyurulmuş planlı kesinti yok.`} />
+    <h2>{il.ad} elektrik kesintisi nasıl sorgulanır?</h2>
+    <ol>
+      <li>{sirketler[0] ? `${sirketler[0].ad} sitesinde` : 'Dağıtım şirketinin sitesinde'} "Planlı Kesintiler" bölümünü açın.</li>
+      <li>İl, ilçe ve mahallenizi seçin; başlangıç ve bitiş saatleri listelenir.</li>
+      <li>Listede kesinti yoksa ama elektriğiniz yoksa bu büyük olasılıkla bir arızadır: <b>ALO 186</b>'yı arayın.</li>
+    </ol>
 
-  {gecmis.length > 0 && (
-    <>
-      <h2>Son günlerdeki kesintiler</h2>
-      <KesintiListesi liste={gecmis} ilceGoster enFazla={20} />
-    </>
-  )}
+    <section class="sss">
+      <h2>Sık sorulan sorular</h2>
+      <h3>{de(il.ad)} bugün elektrik kesintisi var mı?</h3>
+      <p>{de(il.ad)} {gunAy} günkü planlı kesintiler {sirketAdlari || 'dağıtım şirketinin'} sitesinde ilçe ve mahalle bazında yayımlanır. Arıza kaynaklı kesintiler için ALO 186'yı arayabilirsiniz.</p>
+      <h3>ALO 186 nedir?</h3>
+      <p>ALO 186, Türkiye genelinde elektrik dağıtım şirketlerinin ücretsiz arıza ve kesinti bildirim hattıdır. 7/24 hizmet verir; bulunduğunuz ilin dağıtım şirketine yönlendirilirsiniz.</p>
+      <h3>Planlı kesinti ne kadar önceden duyurulur?</h3>
+      <p>Mevzuata göre planlı kesintiler en az 48 saat önceden duyurulmalıdır. Duyurular dağıtım şirketinin sitesinde ve çoğu zaman SMS ile yapılır.</p>
+    </section>
 
-  <section class="sss">
-    <h2>Sık sorulan sorular</h2>
-    <h3>{de(il.ad)} elektrik ne zaman gelecek?</h3>
-    <p>Planlı kesintilerin bitiş saati yukarıdaki listede yazar. Saat geçtiği hâlde elektrik gelmediyse bir arıza olabilir; ALO 186'yı arayın.</p>
-    <h3>{de(il.ad)} elektrik kesintisini hangi şirket duyuruyor?</h3>
-    <p>{kaynak ? `${il.ad} ili ${kaynak.ad} bölgesindedir.` : 'İlin bağlı olduğu elektrik dağıtım şirketi.'} Planlı kesintiler mevzuat gereği en az 48 saat önceden duyurulur.</p>
-  </section>
-</Duzen>
+    <h2>Mahalle mahalle kesinti listesi olan iller</h2>
+    <ul class="izgara kucuk">
+      {kapsananIller.map((i) => <li><a href={`/${i.slug}/`}>{i.ad}</a></li>)}
+    </ul>
+  </Duzen>
+) : (
+  <Duzen
+    baslik={`${il.ad} Elektrik Kesintisi ${gunAy} – Bugün ve Yarın Kesinti Olan Yerler`}
+    aciklama={`${il.ad} planlı elektrik kesintileri: ${bugun ? `bugün ${bugun} kesinti, ` : ''}${yaklasan.length} yaklaşan kesinti. İlçe ve mahalle listesi, başlangıç ve bitiş saatleri. Kaynak: ${kaynak?.ad ?? 'dağıtım şirketi'}.`}
+    kirinti={[{ ad: il.ad, url: `/${il.slug}/` }]}
+  >
+    <h1>{il.ad} elektrik kesintisi</h1>
+    <p class="giris">
+      {il.ad} genelinde {bugun > 0 ? `bugün ${bugun}` : 'bugün için duyurulmuş kesinti yok;'} {bugun > 0 ? 'planlı kesinti var,' : ''} toplam {yaklasan.length} yaklaşan kesinti duyuruldu.
+      Veriler {kaynak ? <a href={kaynak.site} rel="nofollow noopener" target="_blank">{kaynak.ad}</a> : 'dağıtım şirketi'} duyurularından alınır.
+    </p>
+    <Arama yer={`${il.ad} içinde mahalle veya ilçe ara`} />
+
+    <h2>{il.ad} ilçeleri</h2>
+    <ul class="izgara">
+      {il.ilceler.map((i) => (
+        <li><a href={`/${il.slug}/${i.slug}/`}><span>{i.ad}</span>{ilceSayac.get(i.slug) ? <span class="sayi">{ilceSayac.get(i.slug)}</span> : null}</a></li>
+      ))}
+    </ul>
+
+    <h2>Yaklaşan kesintiler</h2>
+    <KesintiListesi liste={yaklasan} ilceGoster bosMetin={`${il.ad} için şu anda duyurulmuş planlı kesinti yok.`} />
+
+    {gecmis.length > 0 && (
+      <>
+        <h2>Son günlerdeki kesintiler</h2>
+        <KesintiListesi liste={gecmis} ilceGoster enFazla={20} />
+      </>
+    )}
+
+    <BolgeOzet ad={il.ad} liste={tumu} kaynakAd={kaynak?.ad} tur="il" link={(s) => `/${il.slug}/${s}/`} />
+  </Duzen>
+)}
