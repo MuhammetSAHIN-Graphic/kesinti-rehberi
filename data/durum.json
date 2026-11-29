@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T21:50",
+ "guncelleme": "2026-11-29T22:08",
  "kaynaklar": {
   "uludag": {
    "ad": "Uludağ EDAŞ",
@@ -12,7 +12,7 @@
    ],
    "basarili": true,
    "sayi": 318,
-   "zaman": "2026-11-29T21:51"
+   "zaman": "2026-11-29T22:08"
   },
   "meram": {
    "ad": "Meram EDAŞ",
@@ -27,7 +27,7 @@
    ],
    "basarili": false,
    "sayi": 3,
-   "zaman": "2026-11-29T21:51",
+   "zaman": "2026-11-29T22:09",
    "hata": "fetch failed"
   },
   "yedas": {
@@ -42,7 +42,7 @@
    ],
    "basarili": false,
    "sayi": 360,
-   "zaman": "2026-11-29T21:51",
+   "zaman": "2026-11-29T22:09",
    "hata": "fetch failed"
   },
   "coruh": {
@@ -57,7 +57,7 @@
    ],
    "basarili": true,
    "sayi": 1409,
-   "zaman": "2026-11-29T21:52"
+   "zaman": "2026-11-29T22:09"
   },
   "aras": {
    "ad": "Aras EDAŞ",
@@ -73,7 +73,7 @@
    ],
    "basarili": false,
    "sayi": 300,
-   "zaman": "2026-11-29T21:52",
+   "zaman": "2026-11-29T22:09",
    "hata": "fetch failed"
   },
   "firat": {
@@ -87,7 +87,7 @@
    ],
    "basarili": true,
    "sayi": 1203,
-   "zaman": "2026-11-29T21:52"
+   "zaman": "2026-11-29T22:09"
   },
   "kayseri": {
    "ad": "Kayseri ve Civarı Elektrik (KCETAŞ)",
@@ -95,10 +95,9 @@
    "iller": [
     "Kayseri"
    ],
-   "basarili": false,
-   "sayi": 0,
-   "zaman": "2026-11-29T21:52",
-   "hata": "fetch failed"
+   "basarili": true,
+   "sayi": 23,
+   "zaman": "2026-11-29T22:09"
   },
   "sedas": {
    "ad": "SEDAŞ",
@@ -111,7 +110,7 @@
    ],
    "basarili": true,
    "sayi": 270,
-   "zaman": "2026-11-29T21:52"
+   "zaman": "2026-11-29T22:09"
   },
   "dicle": {
    "ad": "Dicle EDAŞ",
@@ -126,7 +125,7 @@
    ],
    "basarili": false,
    "sayi": 1195,
-   "zaman": "2026-11-29T21:52",
+   "zaman": "2026-11-29T22:10",
    "hata": "fetch failed"
   },
   "akedas": {
@@ -138,7 +137,7 @@
    ],
    "basarili": false,
    "sayi": 115,
-   "zaman": "2026-11-29T21:53",
+   "zaman": "2026-11-29T22:10",
    "hata": "fetch failed"
   }
  }
