@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T19:16",
+ "guncelleme": "2026-11-29T20:20",
  "kaynaklar": {
   "uludag": {
    "ad": "Uludağ EDAŞ",
@@ -12,7 +12,7 @@
    ],
    "basarili": true,
    "sayi": 318,
-   "zaman": "2026-11-29T19:16"
+   "zaman": "2026-11-29T20:21"
   },
   "meram": {
    "ad": "Meram EDAŞ",
@@ -25,9 +25,10 @@
     "Nevşehir",
     "Niğde"
    ],
-   "basarili": true,
+   "basarili": false,
    "sayi": 3,
-   "zaman": "2026-11-29T19:16"
+   "zaman": "2026-11-29T20:21",
+   "hata": "fetch failed"
   },
   "yedas": {
    "ad": "Yeşilırmak EDAŞ",
@@ -39,9 +40,10 @@
     "Samsun",
     "Sinop"
    ],
-   "basarili": true,
+   "basarili": false,
    "sayi": 360,
-   "zaman": "2026-11-29T19:16"
+   "zaman": "2026-11-29T20:21",
+   "hata": "fetch failed"
   },
   "coruh": {
    "ad": "Çoruh EDAŞ",
@@ -55,7 +57,7 @@
    ],
    "basarili": true,
    "sayi": 1409,
-   "zaman": "2026-11-29T19:17"
+   "zaman": "2026-11-29T20:21"
   },
   "aras": {
    "ad": "Aras EDAŞ",
@@ -69,9 +71,10 @@
     "Iğdır",
     "Kars"
    ],
-   "basarili": true,
+   "basarili": false,
    "sayi": 300,
-   "zaman": "2026-11-29T19:17"
+   "zaman": "2026-11-29T20:21",
+   "hata": "fetch failed"
   },
   "firat": {
    "ad": "Fırat EDAŞ",
@@ -84,7 +87,7 @@
    ],
    "basarili": true,
    "sayi": 1201,
-   "zaman": "2026-11-29T19:17"
+   "zaman": "2026-11-29T20:21"
   },
   "kayseri": {
    "ad": "Kayseri ve Civarı Elektrik (KCETAŞ)",
@@ -94,7 +97,7 @@
    ],
    "basarili": true,
    "sayi": 23,
-   "zaman": "2026-11-29T19:17"
+   "zaman": "2026-11-29T20:21"
   },
   "sedas": {
    "ad": "SEDAŞ",
@@ -107,7 +110,7 @@
    ],
    "basarili": true,
    "sayi": 270,
-   "zaman": "2026-11-29T19:17"
+   "zaman": "2026-11-29T20:22"
   },
   "dicle": {
    "ad": "Dicle EDAŞ",
@@ -120,9 +123,10 @@
     "Şanlıurfa",
     "Şırnak"
    ],
-   "basarili": true,
+   "basarili": false,
    "sayi": 1195,
-   "zaman": "2026-11-29T19:17"
+   "zaman": "2026-11-29T20:22",
+   "hata": "fetch failed"
   },
   "akedas": {
    "ad": "Akedaş",
@@ -131,9 +135,10 @@
     "Adıyaman",
     "Kahramanmaraş"
    ],
-   "basarili": true,
+   "basarili": false,
    "sayi": 115,
-   "zaman": "2026-11-29T19:17"
+   "zaman": "2026-11-29T20:22",
+   "hata": "fetch failed"
   }
  }
 }
