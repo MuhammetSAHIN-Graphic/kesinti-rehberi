@@ -1,11 +1,29 @@
 // @ts-check
+import { readFileSync } from 'node:fs';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { SITE } from './src/config/site.js';
+import { slugYap } from './src/lib/metin.js';
+
+// Son 45 günde en az bir kesintisi olan mahalle sayfaları. Kesintisi kalmamış mahalle sayfaları
+// "noindex" alır (zayıf içerik sayılmasın diye); site haritasına da konmaz.
+const kesintiler = JSON.parse(readFileSync(new URL('./data/kesintiler.json', import.meta.url), 'utf8'));
+const doluMahalleler = new Set(
+  kesintiler.flatMap((k) => k.mahalleler.map((m) => `/${slugYap(k.il)}/${slugYap(k.ilce)}/${slugYap(m)}/`)),
+);
 
 export default defineConfig({
   site: SITE.url,
   trailingSlash: 'always',
-  integrations: [sitemap({ filter: (page) => !page.includes('/404') })],
+  integrations: [
+    sitemap({
+      filter: (sayfa) => {
+        const yol = new URL(sayfa).pathname;
+        if (yol.includes('/404')) return false;
+        const parca = yol.split('/').filter(Boolean);
+        return parca.length !== 3 || doluMahalleler.has(yol);
+      },
+    }),
+  ],
   build: { format: 'directory', inlineStylesheets: 'always' },
 });

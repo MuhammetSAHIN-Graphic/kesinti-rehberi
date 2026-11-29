@@ -1,7 +1,7 @@
 ---
 import Duzen from '../../../layouts/Duzen.astro';
 import KesintiListesi from '../../../components/KesintiListesi.astro';
-import { iller, ilceKesintileri, ayir, ilKaynagi } from '../../../lib/veri.js';
+import { iller, ilceKesintileri, ayir, ilKaynagi, BUGUN } from '../../../lib/veri.js';
 import { tarihYazi, saatYazi } from '../../../lib/metin.js';
 
 export function getStaticPaths() {
@@ -15,7 +15,7 @@ for (const k of yaklasan) for (const m of k.mahalleSluglar) etkilenen.set(m, (et
 const ilk = yaklasan[0];
 ---
 <Duzen
-  baslik={`${ilce.ad} Elektrik Kesintisi (${il.ad}) – Bugün ve Yarın`}
+  baslik={`${ilce.ad} Elektrik Kesintisi ${tarihYazi(BUGUN, { gun: false, yil: false })} – Bugün ve Yarın (${il.ad})`}
   aciklama={`${ilce.ad} (${il.ad}) planlı elektrik kesintileri: ${yaklasan.length ? `${yaklasan.length} yaklaşan kesinti, ilki ${tarihYazi(ilk.baslangic, { yil: false })} ${saatYazi(ilk.baslangic)}.` : 'şu an duyurulmuş kesinti yok.'} Etkilenen mahalleler ve saatler.`}
   kirinti={[{ ad: il.ad, url: `/${il.slug}/` }, { ad: ilce.ad, url: `/${il.slug}/${ilce.slug}/` }]}
 >

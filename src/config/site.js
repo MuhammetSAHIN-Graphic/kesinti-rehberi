@@ -5,5 +5,5 @@ export const SITE = {
   aciklama:
     'Planlı elektrik kesintileri il, ilçe ve mahalle bazında. Dağıtım şirketlerinin resmi duyurularından otomatik derlenir, gün içinde birkaç kez güncellenir.',
   // AdSense onayı gelince yayıncı kimliği yazılır; boşken reklam alanları hiç gösterilmez.
-  adsenseKimlik: '',
+  adsenseKimlik: 'ca-pub-3688258370493835',
 };

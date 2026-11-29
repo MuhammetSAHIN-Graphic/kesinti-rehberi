@@ -14,7 +14,7 @@ for (const k of yaklasan) ilSayac.set(k.ilSlug, (ilSayac.get(k.ilSlug) ?? 0) + 1
 const mahalleSayisi = iller.reduce((t, il) => t + il.ilceler.reduce((s, i) => s + i.mahalleler.length, 0), 0);
 ---
 <Duzen
-  baslik={`Elektrik Kesintisi Sorgulama – Bugün ve Yarın Planlı Kesintiler | ${SITE.ad}`}
+  baslik={`Elektrik Kesintileri ${tarihYazi(BUGUN, { gun: false, yil: false })} – Bugün ve Yarın Planlı Kesinti Sorgulama`}
   aciklama={`Mahallenizde elektrik ne zaman kesilecek? ${iller.length} ilde planlı elektrik kesintileri il, ilçe ve mahalle bazında, saatleriyle. Gün içinde birkaç kez güncellenir.`}
 >
   <h1>Elektrik kesintisi sorgulama</h1>

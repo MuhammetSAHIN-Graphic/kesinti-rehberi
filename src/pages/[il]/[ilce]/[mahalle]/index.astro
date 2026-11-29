@@ -20,7 +20,10 @@ const komsular = ilce.mahalleler.filter((m) => m.slug !== mahalle.slug).slice(0,
 const yer = `${mahalle.ad}, ${ilce.ad} / ${il.ad}`;
 ---
 <Duzen
-  baslik={`${mahalle.ad} Elektrik Kesintisi (${ilce.ad}, ${il.ad})`}
+  baslik={ilk
+    ? `${mahalle.ad} Elektrik Kesintisi ${tarihYazi(ilk.baslangic, { gun: false, yil: false })} – ${ilce.ad}, ${il.ad}`
+    : `${mahalle.ad} Elektrik Kesintisi – ${ilce.ad}, ${il.ad}`}
+  noindex={!ilk && !son}
   aciklama={ilk
     ? `${yer}: ${tarihYazi(ilk.baslangic, { yil: false })} ${saatYazi(ilk.baslangic)}${ilk.bitis ? '–' + saatYazi(ilk.bitis) : ''} arası planlı elektrik kesintisi. Tüm yaklaşan ve geçmiş kesintiler.`
     : `${yer} için şu anda duyurulmuş planlı elektrik kesintisi yok. Yaklaşan ve son 45 gündeki kesintiler, saatleriyle.`}

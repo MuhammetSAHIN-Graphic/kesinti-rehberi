@@ -3,7 +3,7 @@ import Duzen from '../../layouts/Duzen.astro';
 import KesintiListesi from '../../components/KesintiListesi.astro';
 import Arama from '../../components/Arama.astro';
 import { iller, ilKesintileri, ayir, ilKaynagi, BUGUN } from '../../lib/veri.js';
-import { de } from '../../lib/metin.js';
+import { de, tarihYazi } from '../../lib/metin.js';
 
 export function getStaticPaths() {
   return iller.map((il) => ({ params: { il: il.slug }, props: { il } }));
@@ -16,7 +16,7 @@ for (const k of yaklasan) ilceSayac.set(k.ilceSlug, (ilceSayac.get(k.ilceSlug) ?
 const bugun = yaklasan.filter((k) => k.baslangic.slice(0, 10) === BUGUN).length;
 ---
 <Duzen
-  baslik={`${il.ad} Elektrik Kesintisi – Bugün Hangi İlçelerde Elektrik Yok?`}
+  baslik={`${il.ad} Elektrik Kesintisi ${tarihYazi(BUGUN, { gun: false, yil: false })} – Bugün ve Yarın Kesinti Olan Yerler`}
   aciklama={`${il.ad} planlı elektrik kesintileri: ${yaklasan.length} yaklaşan kesinti, ilçe ve mahalle listesi, başlangıç ve bitiş saatleri. Kaynak: ${kaynak?.ad ?? 'dağıtım şirketi'}.`}
   kirinti={[{ ad: il.ad, url: `/${il.slug}/` }]}
 >
