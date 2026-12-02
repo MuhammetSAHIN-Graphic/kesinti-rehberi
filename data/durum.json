@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-01T22:05",
+ "guncelleme": "2026-12-02T18:35",
  "kaynaklar": {
   "uludag": {
    "ad": "Uludağ EDAŞ",
@@ -11,8 +11,8 @@
     "Yalova"
    ],
    "basarili": true,
-   "sayi": 308,
-   "zaman": "2026-12-01T22:06"
+   "sayi": 332,
+   "zaman": "2026-12-02T18:36"
   },
   "meram": {
    "ad": "Meram EDAŞ",
@@ -27,7 +27,7 @@
    ],
    "basarili": false,
    "sayi": 3,
-   "zaman": "2026-12-01T22:06",
+   "zaman": "2026-12-02T18:36",
    "hata": "fetch failed"
   },
   "yedas": {
@@ -42,7 +42,7 @@
    ],
    "basarili": false,
    "sayi": 360,
-   "zaman": "2026-12-01T22:06",
+   "zaman": "2026-12-02T18:36",
    "hata": "fetch failed"
   },
   "coruh": {
@@ -56,8 +56,8 @@
     "Trabzon"
    ],
    "basarili": true,
-   "sayi": 214,
-   "zaman": "2026-12-01T22:06"
+   "sayi": 249,
+   "zaman": "2026-12-02T18:37"
   },
   "aras": {
    "ad": "Aras EDAŞ",
@@ -73,7 +73,7 @@
    ],
    "basarili": false,
    "sayi": 300,
-   "zaman": "2026-12-01T22:07",
+   "zaman": "2026-12-02T18:37",
    "hata": "fetch failed"
   },
   "firat": {
@@ -86,8 +86,8 @@
     "Tunceli"
    ],
    "basarili": true,
-   "sayi": 173,
-   "zaman": "2026-12-01T22:07"
+   "sayi": 203,
+   "zaman": "2026-12-02T18:37"
   },
   "kayseri": {
    "ad": "Kayseri ve Civarı Elektrik (KCETAŞ)",
@@ -95,10 +95,9 @@
    "iller": [
     "Kayseri"
    ],
-   "basarili": false,
-   "sayi": 11,
-   "zaman": "2026-12-01T22:07",
-   "hata": "fetch failed"
+   "basarili": true,
+   "sayi": 13,
+   "zaman": "2026-12-02T18:37"
   },
   "sedas": {
    "ad": "SEDAŞ",
@@ -110,8 +109,8 @@
     "Sakarya"
    ],
    "basarili": true,
-   "sayi": 287,
-   "zaman": "2026-12-01T22:07"
+   "sayi": 277,
+   "zaman": "2026-12-02T18:37"
   },
   "dicle": {
    "ad": "Dicle EDAŞ",
@@ -126,7 +125,7 @@
    ],
    "basarili": false,
    "sayi": 1195,
-   "zaman": "2026-12-01T22:07",
+   "zaman": "2026-12-02T18:37",
    "hata": "fetch failed"
   },
   "akedas": {
@@ -138,7 +137,7 @@
    ],
    "basarili": false,
    "sayi": 115,
-   "zaman": "2026-12-01T22:07",
+   "zaman": "2026-12-02T18:37",
    "hata": "fetch failed"
   }
  }
