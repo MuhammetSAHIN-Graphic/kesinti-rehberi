@@ -170,7 +170,12 @@
      "irmakyani": "Irmakyanı",
      "morkaya": "Morkaya",
      "celtikduzu": "Çeltikdüzü",
-     "ormandibi": "Ormandibi"
+     "ormandibi": "Ormandibi",
+     "bademkaya": "Bademkaya",
+     "cevizlik": "Cevizlik",
+     "camlica": "Çamlıca",
+     "demirkoy": "Demirköy",
+     "narlik": "Narlık"
     }
    },
    "merkez": {
@@ -189,7 +194,10 @@
      "seyitler": "Seyitler",
      "sehitlik": "Şehitlik",
      "salkimli": "Salkımlı",
-     "asagimaden": "Aşağımaden"
+     "asagimaden": "Aşağımaden",
+     "agillar": "Ağıllar",
+     "derinkoy": "Derinköy",
+     "hizarli": "Hızarlı"
     }
    },
    "arhavi": {
@@ -6186,7 +6194,12 @@
      "kirca": "Kırca",
      "okcular": "Okçular",
      "yurucekler": "Yürücekler",
-     "balatli": "Balatlı"
+     "balatli": "Balatlı",
+     "camkoy": "Çamköy",
+     "osmanca": "Osmanca",
+     "yenikoy": "Yeniköy",
+     "iskelekoy": "İskeleköy",
+     "isiklar": "Işıklar"
     }
    },
    "dursunbey": {
@@ -6247,7 +6260,9 @@
      "sarnic": "Sarnıç",
      "tarlabasi": "Tarlabaşı",
      "mescit": "Mescit",
-     "tekke": "Tekke"
+     "tekke": "Tekke",
+     "temasalik": "Temaşalık",
+     "hamambasi": "Hamambaşı"
     }
    },
    "savastepe": {
@@ -6773,7 +6788,10 @@
      "konakli": "Konaklı",
      "hasanaga": "Hasanağa",
      "buyukbalikli": "Büyükbalıklı",
-     "odunluk": "Odunluk"
+     "odunluk": "Odunluk",
+     "badirga": "Badırga",
+     "catalagil": "Çatalağıl",
+     "balatosb": "Balatosb"
     }
    },
    "yenisehir": {
@@ -6970,7 +6988,15 @@
      "demirtas-barbaros": "Demirtaş Barbaros",
      "ismetiye": "İsmetiye",
      "niluferkoy": "Nilüferköy",
-     "yenibaglar": "Yenibağlar"
+     "yenibaglar": "Yenibağlar",
+     "akpinar": "Akpınar",
+     "emek-adnan-menderes": "Emek Adnan Menderes",
+     "yunuseli": "Yunuseli",
+     "karabalcik": "Karabalçık",
+     "altinova": "Altınova",
+     "kucukbalikli": "Küçükbalıklı",
+     "basaran": "Başaran",
+     "yesilova": "Yeşilova"
     }
    },
    "gursu": {
@@ -7003,7 +7029,8 @@
      "guzelyali-siteler": "Güzelyalı Siteler",
      "altintas": "Altıntaş",
      "mursel": "Mürsel",
-     "yaliciftlik": "Yalıçiftlik"
+     "yaliciftlik": "Yalıçiftlik",
+     "balabancik": "Balabancık"
     }
    },
    "orhaneli": {
@@ -7030,7 +7057,9 @@
      "durhasan": "Durhasan",
      "armutcuk": "Armutçuk",
      "cakiryenice": "Çakıryenice",
-     "orhan": "Orhan"
+     "orhan": "Orhan",
+     "hocahasan": "Hocahasan",
+     "yenice": "Yenice"
     }
    }
   }

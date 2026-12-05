@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T13:31",
+ "guncelleme": "2026-12-05T22:12",
  "kaynaklar": {
   "uludag": {
    "ad": "Uludağ EDAŞ",
@@ -11,8 +11,8 @@
     "Yalova"
    ],
    "basarili": true,
-   "sayi": 411,
-   "zaman": "2026-12-05T13:32"
+   "sayi": 387,
+   "zaman": "2026-12-05T22:12"
   },
   "meram": {
    "ad": "Meram EDAŞ",
@@ -27,7 +27,7 @@
    ],
    "basarili": false,
    "sayi": 3,
-   "zaman": "2026-12-05T13:33",
+   "zaman": "2026-12-05T22:13",
    "hata": "fetch failed"
   },
   "yedas": {
@@ -42,7 +42,7 @@
    ],
    "basarili": false,
    "sayi": 360,
-   "zaman": "2026-12-05T13:33",
+   "zaman": "2026-12-05T22:13",
    "hata": "fetch failed"
   },
   "coruh": {
@@ -56,8 +56,8 @@
     "Trabzon"
    ],
    "basarili": true,
-   "sayi": 402,
-   "zaman": "2026-12-05T13:33"
+   "sayi": 404,
+   "zaman": "2026-12-05T22:13"
   },
   "aras": {
    "ad": "Aras EDAŞ",
@@ -73,7 +73,7 @@
    ],
    "basarili": false,
    "sayi": 300,
-   "zaman": "2026-12-05T13:33",
+   "zaman": "2026-12-05T22:13",
    "hata": "fetch failed"
   },
   "firat": {
@@ -86,8 +86,8 @@
     "Tunceli"
    ],
    "basarili": true,
-   "sayi": 302,
-   "zaman": "2026-12-05T13:33"
+   "sayi": 303,
+   "zaman": "2026-12-05T22:13"
   },
   "kayseri": {
    "ad": "Kayseri ve Civarı Elektrik (KCETAŞ)",
@@ -97,7 +97,7 @@
    ],
    "basarili": true,
    "sayi": 5,
-   "zaman": "2026-12-05T13:33"
+   "zaman": "2026-12-05T22:13"
   },
   "sedas": {
    "ad": "SEDAŞ",
@@ -110,7 +110,7 @@
    ],
    "basarili": true,
    "sayi": 222,
-   "zaman": "2026-12-05T13:33"
+   "zaman": "2026-12-05T22:13"
   },
   "dicle": {
    "ad": "Dicle EDAŞ",
@@ -125,7 +125,7 @@
    ],
    "basarili": false,
    "sayi": 1195,
-   "zaman": "2026-12-05T13:34",
+   "zaman": "2026-12-05T22:14",
    "hata": "fetch failed"
   },
   "akedas": {
@@ -137,7 +137,7 @@
    ],
    "basarili": false,
    "sayi": 115,
-   "zaman": "2026-12-05T13:34",
+   "zaman": "2026-12-05T22:14",
    "hata": "fetch failed"
   }
  }
