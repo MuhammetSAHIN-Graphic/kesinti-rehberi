@@ -6080,7 +6080,10 @@
      "kalburcu": "Kalburcu",
      "kavakoba": "Kavakoba",
      "omerler": "Ömerler",
-     "calica": "Çalıca"
+     "calica": "Çalıca",
+     "gundogan": "Gündoğan",
+     "derekoy": "Dereköy",
+     "hafizhuseyinbey": "Hafızhüseyinbey"
     }
    },
    "bandirma": {
@@ -7045,7 +7048,10 @@
      "altintas": "Altıntaş",
      "mursel": "Mürsel",
      "yaliciftlik": "Yalıçiftlik",
-     "balabancik": "Balabancık"
+     "balabancik": "Balabancık",
+     "cekrice": "Çekrice",
+     "haskoy": "Hasköy",
+     "egerce": "Eğerce"
     }
    },
    "orhaneli": {
@@ -7403,6 +7409,12 @@
      "zeytinli": "Zeytinli",
      "kalekoy": "Kaleköy",
      "yenibademli": "Yenibademli"
+    }
+   },
+   "bozcaada": {
+    "ad": "Bozcaada",
+    "mahalleler": {
+     "alaybey": "Alaybey"
     }
    }
   }
