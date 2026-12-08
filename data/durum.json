@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T04:50",
+ "guncelleme": "2026-12-08T16:04",
  "kaynaklar": {
   "uludag": {
    "ad": "Uludağ EDAŞ",
@@ -11,8 +11,8 @@
     "Yalova"
    ],
    "basarili": true,
-   "sayi": 366,
-   "zaman": "2026-12-08T04:51"
+   "sayi": 367,
+   "zaman": "2026-12-08T16:05"
   },
   "meram": {
    "ad": "Meram EDAŞ",
@@ -27,7 +27,7 @@
    ],
    "basarili": false,
    "sayi": 3,
-   "zaman": "2026-12-08T04:51",
+   "zaman": "2026-12-08T16:05",
    "hata": "fetch failed"
   },
   "yedas": {
@@ -42,7 +42,7 @@
    ],
    "basarili": false,
    "sayi": 360,
-   "zaman": "2026-12-08T04:51",
+   "zaman": "2026-12-08T16:05",
    "hata": "fetch failed"
   },
   "coruh": {
@@ -56,8 +56,8 @@
     "Trabzon"
    ],
    "basarili": true,
-   "sayi": 459,
-   "zaman": "2026-12-08T04:51"
+   "sayi": 472,
+   "zaman": "2026-12-08T16:05"
   },
   "aras": {
    "ad": "Aras EDAŞ",
@@ -73,7 +73,7 @@
    ],
    "basarili": false,
    "sayi": 300,
-   "zaman": "2026-12-08T04:51",
+   "zaman": "2026-12-08T16:06",
    "hata": "fetch failed"
   },
   "firat": {
@@ -86,8 +86,8 @@
     "Tunceli"
    ],
    "basarili": true,
-   "sayi": 365,
-   "zaman": "2026-12-08T04:52"
+   "sayi": 376,
+   "zaman": "2026-12-08T16:06"
   },
   "kayseri": {
    "ad": "Kayseri ve Civarı Elektrik (KCETAŞ)",
@@ -96,8 +96,8 @@
     "Kayseri"
    ],
    "basarili": true,
-   "sayi": 15,
-   "zaman": "2026-12-08T04:52"
+   "sayi": 3,
+   "zaman": "2026-12-08T16:06"
   },
   "sedas": {
    "ad": "SEDAŞ",
@@ -109,8 +109,8 @@
     "Sakarya"
    ],
    "basarili": true,
-   "sayi": 212,
-   "zaman": "2026-12-08T04:52"
+   "sayi": 248,
+   "zaman": "2026-12-08T16:06"
   },
   "dicle": {
    "ad": "Dicle EDAŞ",
@@ -125,7 +125,7 @@
    ],
    "basarili": false,
    "sayi": 1195,
-   "zaman": "2026-12-08T04:52",
+   "zaman": "2026-12-08T16:06",
    "hata": "fetch failed"
   },
   "akedas": {
@@ -137,7 +137,7 @@
    ],
    "basarili": false,
    "sayi": 115,
-   "zaman": "2026-12-08T04:52",
+   "zaman": "2026-12-08T16:06",
    "hata": "fetch failed"
   }
  }
