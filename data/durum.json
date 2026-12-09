@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T03:00",
+ "guncelleme": "2026-12-09T14:03",
  "kaynaklar": {
   "uludag": {
    "ad": "Uludağ EDAŞ",
@@ -11,8 +11,8 @@
     "Yalova"
    ],
    "basarili": true,
-   "sayi": 349,
-   "zaman": "2026-12-09T03:01"
+   "sayi": 396,
+   "zaman": "2026-12-09T14:04"
   },
   "meram": {
    "ad": "Meram EDAŞ",
@@ -27,7 +27,7 @@
    ],
    "basarili": false,
    "sayi": 3,
-   "zaman": "2026-12-09T03:01",
+   "zaman": "2026-12-09T14:04",
    "hata": "fetch failed"
   },
   "yedas": {
@@ -42,7 +42,7 @@
    ],
    "basarili": false,
    "sayi": 360,
-   "zaman": "2026-12-09T03:02",
+   "zaman": "2026-12-09T14:04",
    "hata": "fetch failed"
   },
   "coruh": {
@@ -56,8 +56,8 @@
     "Trabzon"
    ],
    "basarili": true,
-   "sayi": 477,
-   "zaman": "2026-12-09T03:02"
+   "sayi": 486,
+   "zaman": "2026-12-09T14:04"
   },
   "aras": {
    "ad": "Aras EDAŞ",
@@ -73,7 +73,7 @@
    ],
    "basarili": false,
    "sayi": 300,
-   "zaman": "2026-12-09T03:02",
+   "zaman": "2026-12-09T14:04",
    "hata": "fetch failed"
   },
   "firat": {
@@ -86,8 +86,8 @@
     "Tunceli"
    ],
    "basarili": true,
-   "sayi": 401,
-   "zaman": "2026-12-09T03:02"
+   "sayi": 404,
+   "zaman": "2026-12-09T14:04"
   },
   "kayseri": {
    "ad": "Kayseri ve Civarı Elektrik (KCETAŞ)",
@@ -96,8 +96,8 @@
     "Kayseri"
    ],
    "basarili": true,
-   "sayi": 26,
-   "zaman": "2026-12-09T03:02"
+   "sayi": 17,
+   "zaman": "2026-12-09T14:04"
   },
   "sedas": {
    "ad": "SEDAŞ",
@@ -109,8 +109,8 @@
     "Sakarya"
    ],
    "basarili": true,
-   "sayi": 186,
-   "zaman": "2026-12-09T03:02"
+   "sayi": 203,
+   "zaman": "2026-12-09T14:05"
   },
   "dicle": {
    "ad": "Dicle EDAŞ",
@@ -125,7 +125,7 @@
    ],
    "basarili": false,
    "sayi": 1195,
-   "zaman": "2026-12-09T03:02",
+   "zaman": "2026-12-09T14:05",
    "hata": "fetch failed"
   },
   "akedas": {
@@ -137,7 +137,7 @@
    ],
    "basarili": false,
    "sayi": 115,
-   "zaman": "2026-12-09T03:03",
+   "zaman": "2026-12-09T14:05",
    "hata": "fetch failed"
   }
  }
