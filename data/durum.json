@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T04:26",
+ "guncelleme": "2026-12-10T19:45",
  "kaynaklar": {
   "uludag": {
    "ad": "Uludağ EDAŞ",
@@ -11,8 +11,8 @@
     "Yalova"
    ],
    "basarili": true,
-   "sayi": 400,
-   "zaman": "2026-12-10T04:27"
+   "sayi": 0,
+   "zaman": "2026-12-10T19:46"
   },
   "meram": {
    "ad": "Meram EDAŞ",
@@ -27,7 +27,7 @@
    ],
    "basarili": false,
    "sayi": 3,
-   "zaman": "2026-12-10T04:27",
+   "zaman": "2026-12-10T19:46",
    "hata": "fetch failed"
   },
   "yedas": {
@@ -42,7 +42,7 @@
    ],
    "basarili": false,
    "sayi": 360,
-   "zaman": "2026-12-10T04:27",
+   "zaman": "2026-12-10T19:46",
    "hata": "fetch failed"
   },
   "coruh": {
@@ -56,8 +56,8 @@
     "Trabzon"
    ],
    "basarili": true,
-   "sayi": 505,
-   "zaman": "2026-12-10T04:27"
+   "sayi": 525,
+   "zaman": "2026-12-10T19:46"
   },
   "aras": {
    "ad": "Aras EDAŞ",
@@ -73,7 +73,7 @@
    ],
    "basarili": false,
    "sayi": 300,
-   "zaman": "2026-12-10T04:27",
+   "zaman": "2026-12-10T19:46",
    "hata": "fetch failed"
   },
   "firat": {
@@ -86,8 +86,8 @@
     "Tunceli"
    ],
    "basarili": true,
-   "sayi": 419,
-   "zaman": "2026-12-10T04:27"
+   "sayi": 436,
+   "zaman": "2026-12-10T19:47"
   },
   "kayseri": {
    "ad": "Kayseri ve Civarı Elektrik (KCETAŞ)",
@@ -96,8 +96,8 @@
     "Kayseri"
    ],
    "basarili": true,
-   "sayi": 19,
-   "zaman": "2026-12-10T04:27"
+   "sayi": 12,
+   "zaman": "2026-12-10T19:47"
   },
   "sedas": {
    "ad": "SEDAŞ",
@@ -109,8 +109,8 @@
     "Sakarya"
    ],
    "basarili": true,
-   "sayi": 168,
-   "zaman": "2026-12-10T04:28"
+   "sayi": 196,
+   "zaman": "2026-12-10T19:47"
   },
   "dicle": {
    "ad": "Dicle EDAŞ",
@@ -125,7 +125,7 @@
    ],
    "basarili": false,
    "sayi": 1195,
-   "zaman": "2026-12-10T04:28",
+   "zaman": "2026-12-10T19:47",
    "hata": "fetch failed"
   },
   "akedas": {
@@ -137,7 +137,7 @@
    ],
    "basarili": false,
    "sayi": 115,
-   "zaman": "2026-12-10T04:28",
+   "zaman": "2026-12-10T19:47",
    "hata": "fetch failed"
   }
  }
