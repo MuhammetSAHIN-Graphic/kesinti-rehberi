@@ -640,7 +640,8 @@
      "musadagi": "Musadağı",
      "gurpinar": "Gürpınar",
      "yenipazar": "Yenipazar",
-     "buyuktashane": "Büyüktaşhane"
+     "buyuktashane": "Büyüktaşhane",
+     "eskipazar": "Eskipazar"
     }
    },
    "guneysu": {
@@ -13183,7 +13184,8 @@
      "akdurak": "Akdurak",
      "elmacik": "Elmacık",
      "kocakaymas": "Kocakaymas",
-     "topluca": "Topluca"
+     "topluca": "Topluca",
+     "akcakese": "Akçakese"
     }
    },
    "karamursel": {
@@ -14050,7 +14052,8 @@
      "tokmaklidere": "Tokmaklıdere",
      "demirbey": "Demirbey",
      "akcakamis": "Akçakamış",
-     "calticak": "Çaltıcak"
+     "calticak": "Çaltıcak",
+     "rustemler": "Rüstemler"
     }
    },
    "serdivan": {
@@ -14278,7 +14281,8 @@
      "tepekum": "Tepekum",
      "cumhuriyet": "Cumhuriyet",
      "orta": "Orta",
-     "gulluk": "Güllük"
+     "gulluk": "Güllük",
+     "hizirtepe": "Hızırtepe"
     }
    },
    "karapurcek": {

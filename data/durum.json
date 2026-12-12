@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T05:22",
+ "guncelleme": "2026-12-12T20:58",
  "kaynaklar": {
   "uludag": {
    "ad": "Uludağ EDAŞ",
@@ -10,9 +10,10 @@
     "Çanakkale",
     "Yalova"
    ],
-   "basarili": true,
+   "basarili": false,
    "sayi": 519,
-   "zaman": "2026-12-12T05:23"
+   "zaman": "2026-12-12T20:58",
+   "hata": "fetch failed"
   },
   "meram": {
    "ad": "Meram EDAŞ",
@@ -27,7 +28,7 @@
    ],
    "basarili": false,
    "sayi": 3,
-   "zaman": "2026-12-12T05:24",
+   "zaman": "2026-12-12T20:59",
    "hata": "fetch failed"
   },
   "yedas": {
@@ -42,7 +43,7 @@
    ],
    "basarili": false,
    "sayi": 360,
-   "zaman": "2026-12-12T05:24",
+   "zaman": "2026-12-12T20:59",
    "hata": "fetch failed"
   },
   "coruh": {
@@ -56,8 +57,8 @@
     "Trabzon"
    ],
    "basarili": true,
-   "sayi": 594,
-   "zaman": "2026-12-12T05:24"
+   "sayi": 599,
+   "zaman": "2026-12-12T20:59"
   },
   "aras": {
    "ad": "Aras EDAŞ",
@@ -73,7 +74,7 @@
    ],
    "basarili": false,
    "sayi": 300,
-   "zaman": "2026-12-12T05:24",
+   "zaman": "2026-12-12T20:59",
    "hata": "fetch failed"
   },
   "firat": {
@@ -86,8 +87,8 @@
     "Tunceli"
    ],
    "basarili": true,
-   "sayi": 472,
-   "zaman": "2026-12-12T05:24"
+   "sayi": 473,
+   "zaman": "2026-12-12T20:59"
   },
   "kayseri": {
    "ad": "Kayseri ve Civarı Elektrik (KCETAŞ)",
@@ -97,7 +98,7 @@
    ],
    "basarili": true,
    "sayi": 19,
-   "zaman": "2026-12-12T05:24"
+   "zaman": "2026-12-12T20:59"
   },
   "sedas": {
    "ad": "SEDAŞ",
@@ -109,8 +110,8 @@
     "Sakarya"
    ],
    "basarili": true,
-   "sayi": 209,
-   "zaman": "2026-12-12T05:24"
+   "sayi": 216,
+   "zaman": "2026-12-12T20:59"
   },
   "dicle": {
    "ad": "Dicle EDAŞ",
@@ -125,7 +126,7 @@
    ],
    "basarili": false,
    "sayi": 1195,
-   "zaman": "2026-12-12T05:25",
+   "zaman": "2026-12-12T21:00",
    "hata": "fetch failed"
   },
   "akedas": {
@@ -137,7 +138,7 @@
    ],
    "basarili": false,
    "sayi": 115,
-   "zaman": "2026-12-12T05:25",
+   "zaman": "2026-12-12T21:00",
    "hata": "fetch failed"
   }
  }
