@@ -13817,7 +13817,61 @@
      "yolcati": "Yolçatı",
      "ayvatlar": "Ayvatlar",
      "cobanlar": "Çobanlar",
-     "goynukoren": "Göynükören"
+     "goynukoren": "Göynükören",
+     "adakoy": "Adaköy",
+     "asagi-candir": "Aşağı Çandır",
+     "ataturk": "Atatürk",
+     "balatoglu": "Balatoglu",
+     "banaz": "Banaz",
+     "bokru": "Bökrü",
+     "civciler": "Cıvcıler",
+     "camli": "Çamlı",
+     "degirmenderesi": "Değirmenderesi",
+     "demircioglu": "Demırcıoglu",
+     "dere": "Dere",
+     "doplar": "Doplar",
+     "dumanoglu": "Dumanoglu",
+     "elemen": "Elemen",
+     "esenler": "Esenler",
+     "evril": "Evrıl",
+     "goncu": "Göncü",
+     "gurlar": "Gurlar",
+     "haciguzel": "Hacıgüzel",
+     "hacilar": "Hacılar",
+     "hacimehmetoglu": "Hacımehmetoglu",
+     "haliloglu": "Halıloglu",
+     "han": "Han",
+     "hayranlar": "Hayranlar",
+     "hoscanlar": "Hoscanlar",
+     "ismailler": "Ismaıller",
+     "kadirler": "Kadirler",
+     "kalenderoglu": "Kalenderoğlu",
+     "kantaroglu": "Kantaroglu",
+     "karahuseyinler": "Karahüseyinler",
+     "keseroglu": "Keseroğlu",
+     "kovalaklar": "Kovalaklar",
+     "kulaksizoglu": "Kulaksızoğlu",
+     "kuslar": "Kuşlar",
+     "kupluce": "Küplüce",
+     "kurtoglu": "Kürtoglu",
+     "mamatlar": "Mamatlar",
+     "misirli": "Mısırlı",
+     "ocuklar": "Ocuklar",
+     "olucak": "Olucak",
+     "pasa": "Pasa",
+     "sembelek": "Sembelek",
+     "semerciler": "Semerciler",
+     "sevkioglu": "Şevkioğlu",
+     "siyamoglu": "Siyamoğlu",
+     "sabanlar": "Şabanlar",
+     "sahbazlar": "Şahbazlar",
+     "tataroglu": "Tataroğlu",
+     "terziler": "Terziler",
+     "tokatli-degirmeni": "Tokatlı Değirmeni",
+     "tokmaklar": "Tokmaklar",
+     "turna": "Turna",
+     "yesiller": "Yesıller",
+     "yunuslar": "Yunuslar"
     }
    },
    "mudurnu": {
@@ -13906,7 +13960,8 @@
      "gelinozu": "Gelinözü",
      "karsikoy": "Karşıköy",
      "ormanpinar": "Ormanpınar",
-     "gedikler": "Gedıkler"
+     "gedikler": "Gedıkler",
+     "karacakaya": "Karacakaya"
     }
    },
    "gerede": {
@@ -14335,7 +14390,12 @@
      "puna-ortakoy": "Puna Ortaköy",
      "turbe": "Türbe",
      "hamitli": "Hamitli",
-     "servetiye": "Servetıye"
+     "servetiye": "Servetıye",
+     "kargali-hanbaba": "Kargalı Hanbaba",
+     "uzuncaorman": "Uzuncaorman",
+     "yukaricalica": "Yukarıçalıca",
+     "seyhler": "Seyhler",
+     "yagbasan": "Yagbasan"
     }
    },
    "karasu": {
@@ -14936,7 +14996,9 @@
      "yuzbasilar": "Yüzbaşılar",
      "zabitan": "Zabıtan",
      "zeytinburnu": "Zeytinburnu",
-     "zincirlikuyu": "Zincirlikuyu"
+     "zincirlikuyu": "Zincirlikuyu",
+     "karsi": "Karşı",
+     "kuyumculu": "Kuyumculu"
     }
    },
    "pamukova": {
