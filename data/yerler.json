@@ -2659,7 +2659,9 @@
      "yeni": "Yeni",
      "hamidiye": "Hamidiye",
      "kusdogan": "Kuşdoğan",
-     "duruldu": "Duruldu"
+     "duruldu": "Duruldu",
+     "1-osb": "1.osb",
+     "2-osb": "2.osb"
     }
    },
    "battalgazi": {
@@ -12572,7 +12574,8 @@
      "yagcilar": "Yağcılar",
      "gebze": "Gebze",
      "demirciler": "Demırcıler",
-     "denizli": "Denizli"
+     "denizli": "Denizli",
+     "sekerpinar": "Şekerpınar"
     }
    },
    "golcuk": {
@@ -13561,7 +13564,8 @@
      "mamure": "Mamure",
      "topcular": "Topçular",
      "yamali": "Yamalı",
-     "dikmeli": "Dikmeli"
+     "dikmeli": "Dikmeli",
+     "cumhuriyet": "Cumhuriyet"
     }
    },
    "kaynasli": {
@@ -13765,7 +13769,8 @@
      "sultaniye": "Sultaniye",
      "yayakbasi": "Yayakbaşı",
      "caybuku": "Çaybükü",
-     "kanal": "Kanal"
+     "kanal": "Kanal",
+     "dongelli": "Döngelli"
     }
    }
   }
@@ -13798,7 +13803,12 @@
      "nigit": "Niğit",
      "kilciler": "Kilciler",
      "memeceler": "Memeceler",
-     "alancik": "Alancık"
+     "alancik": "Alancık",
+     "cesme": "Çeşme",
+     "haci-abdi": "Hacı Abdi",
+     "kepkebir": "Kepkebir",
+     "sofu-ali": "Sofu Ali",
+     "tepebasi": "Tepebaşı"
     }
    },
    "mengen": {
@@ -14396,7 +14406,8 @@
      "epceller": "Epçeller",
      "nakislar": "Nakışlar",
      "pirahmetler": "Pirahmetler",
-     "saricalar": "Sarıcalar"
+     "saricalar": "Sarıcalar",
+     "kozluk": "Kozluk"
     }
    },
    "akyazi": {
