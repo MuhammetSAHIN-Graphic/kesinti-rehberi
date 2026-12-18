@@ -2211,7 +2211,10 @@
      "findikli": "Fındıklı",
      "karakoc": "Karakoç",
      "kilicli": "Kılıçlı",
-     "tepekoy": "Tepeköy"
+     "tepekoy": "Tepeköy",
+     "bozkurt": "Bozkurt",
+     "ugurca": "Uğurca",
+     "karabedir": "Karabedir"
     }
    },
    "dereli": {
@@ -12475,7 +12478,9 @@
      "nusretiye": "Nusretiye",
      "karatepe": "Karatepe",
      "dogantepe": "Doğantepe",
-     "kurtdere": "Kurtdere"
+     "kurtdere": "Kurtdere",
+     "demirciler": "Demirciler",
+     "demirciler-merkez": "Demırcıler (Merkez)"
     }
    },
    "izmit": {
@@ -13188,7 +13193,8 @@
      "koseler": "Köseler",
      "diliskelesi": "Diliskelesi",
      "cami": "Cami",
-     "piri-reis": "Piri Reis"
+     "piri-reis": "Piri Reis",
+     "mimar-sinan": "Mimar Sinan"
     }
    },
    "kandira": {
@@ -14320,7 +14326,17 @@
      "mithatpasa": "Mıthatpasa",
      "karakamis": "Karakamış",
      "beskopru": "Beşköprü",
-     "esentepe": "Esentepe"
+     "esentepe": "Esentepe",
+     "asagiderekoy": "Aşağıdereköy",
+     "cubuklu": "Çubuklu",
+     "dagyoncali": "Dağyoncalı",
+     "hamitabat": "Hamitabat",
+     "kazimpasa": "Kazımpaşa",
+     "kurucesme": "Kuruçeşme",
+     "meseli": "Meselı",
+     "resadiye": "Reşadiye",
+     "selahiye": "Selahiye",
+     "yukariderekoy": "Yukarıdereköy"
     }
    },
    "geyve": {
