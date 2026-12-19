@@ -13328,7 +13328,8 @@
      "gaziler": "Gazıler",
      "sultan-orhan": "Sultan Orhan",
      "tavsanli": "Tavşanlı",
-     "yenikent": "Yenikent"
+     "yenikent": "Yenikent",
+     "yagcilar": "Yağcılar"
     }
    },
    "derince": {
@@ -13712,7 +13713,11 @@
      "cevizlik": "Cevızlık",
      "deli-mehmet": "Deli Mehmet",
      "depo": "Depo",
-     "karaca": "Karaca"
+     "karaca": "Karaca",
+     "dere": "Dere",
+     "haciyakup": "Hacıyakup",
+     "hamamustu": "Hamamüstü",
+     "orta": "Orta"
     }
    },
    "akcakoca": {
@@ -15497,7 +15502,8 @@
      "beyler": "Beyler",
      "gorele": "Görele",
      "gumusoluk": "Gümüsoluk",
-     "yalpankaya": "Yalpankaya"
+     "yalpankaya": "Yalpankaya",
+     "kiran": "Kıran"
     }
    }
   }
