@@ -6676,7 +6676,10 @@
     "mahalleler": {
      "acikuyu": "Acıkuyu",
      "aydinlar": "Aydınlar",
-     "mehmet-akif": "Mehmet Akif"
+     "mehmet-akif": "Mehmet Akif",
+     "cakmak": "Çakmak",
+     "cayhan": "Çayhan",
+     "goktome": "Göktöme"
     }
    },
    "selcuklu": {
@@ -7068,7 +7071,9 @@
      "bugdayli": "Buğdaylı",
      "ciftecesmeler": "Çifteçeşmeler",
      "ciftlikalan": "Çiftlikalan",
-     "cobanhamidiye": "Çobanhamidiye"
+     "cobanhamidiye": "Çobanhamidiye",
+     "kalfakoy": "Kalfaköy",
+     "korudegirmen": "Korudeğirmen"
     }
    },
    "bandirma": {
@@ -7949,7 +7954,10 @@
      "caylica": "Çaylıca",
      "ozluce": "Özlüce",
      "hilmiye": "Hilmiye",
-     "ortakoy": "Ortaköy"
+     "ortakoy": "Ortaköy",
+     "yigit": "Yiğit",
+     "supurtu": "Süpürtü",
+     "sungurpasa": "Sungurpaşa"
     }
    },
    "kestel": {
@@ -8028,7 +8036,8 @@
      "maksempinari": "Makşempınarı",
      "yolcati": "Yolçatı",
      "ucevler": "Üçevler",
-     "gungoren": "Güngören"
+     "gungoren": "Güngören",
+     "ozluce": "Özlüce"
     }
    },
    "yenisehir": {
@@ -8070,7 +8079,13 @@
      "cardak": "Çardak",
      "yuzuncuyil": "Yüzüncüyıl",
      "tabakhane": "Tabakhane",
-     "yeni": "Yeni"
+     "yeni": "Yeni",
+     "karasil": "Karasıl",
+     "koyunhisar": "Koyunhisar",
+     "suleymaniye": "Süleymaniye",
+     "derekoy": "Dereköy",
+     "kirazliyayla": "Kirazlıyayla",
+     "resadiye": "Reşadiye"
     }
    },
    "karacabey": {
@@ -17623,6 +17638,13 @@
     "mahalleler": {
      "fevzi-cakmak": "Fevzi Çakmak"
     }
+   },
+   "mucur": {
+    "ad": "Mucur",
+    "mahalleler": {
+     "acioz": "Acıöz",
+     "kucukburunagil": "Küçükburunağıl"
+    }
    }
   }
  },
@@ -17656,7 +17678,8 @@
     "mahalleler": {
      "masara": "Masara",
      "mesudiye": "Mesudiye",
-     "suleymanhaci": "Süleymanhacı"
+     "suleymanhaci": "Süleymanhacı",
+     "mahmudiye": "Mahmudiye"
     }
    },
    "ayranci": {
@@ -17688,7 +17711,9 @@
     "ad": "Merkez",
     "mahalleler": {
      "uluagac": "Uluağaç",
-     "ilhanli": "İlhanlı"
+     "ilhanli": "İlhanlı",
+     "yukari": "Yukarı",
+     "koyunlu": "Koyunlu"
     }
    }
   }
