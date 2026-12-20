@@ -6600,7 +6600,11 @@
   "ilceler": {
    "avanos": {
     "ad": "Avanos",
-    "mahalleler": {}
+    "mahalleler": {
+     "baglarbasi": "Bağlarbaşı",
+     "orta": "Orta",
+     "mahmat": "Mahmat"
+    }
    },
    "merkez": {
     "ad": "Merkez",
@@ -6658,7 +6662,8 @@
     "mahalleler": {
      "asagipinarbasi": "Aşağıpınarbaşı",
      "buyukkayacik": "Büyükkayacık",
-     "musalla-baglari": "Musalla Bağları"
+     "musalla-baglari": "Musalla Bağları",
+     "sille": "Sille"
     }
    },
    "karatay": {
@@ -6666,7 +6671,8 @@
     "mahalleler": {
      "basak": "Başak",
      "tatlicak": "Tatlıcak",
-     "satir": "Şatır"
+     "satir": "Şatır",
+     "mengene": "Mengene"
     }
    },
    "altinekin": {
