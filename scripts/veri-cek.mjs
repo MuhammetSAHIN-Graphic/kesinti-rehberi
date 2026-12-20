@@ -22,6 +22,9 @@ const kaynaklar = secili.length ? KAYNAKLAR.filter((k) => secili.includes(k.kod)
 await mkdir(KLASOR, { recursive: true });
 const eski = await oku('kesintiler.json', []);
 const eskiDurum = await oku('durum.json', { kaynaklar: {} });
+// Bazı dağıtım şirketleri GitHub'ın yurt dışındaki sunucularından açılmıyor. Onların listesini Türkiye'deki
+// bilgisayar çeker (scripts/yerel-cek.mjs) ve data/yerel.json'a yazar; buradaki deneme başarısızsa o liste kullanılır.
+const yerel = await oku('yerel.json', {});
 const yeniler = {};
 const durum = { guncelleme: yerelSimdi(), kaynaklar: { ...eskiDurum.kaynaklar } };
 
@@ -30,11 +33,19 @@ for (const k of kaynaklar) {
   try {
     const liste = await k.cek();
     yeniler[k.kod] = liste;
-    durum.kaynaklar[k.kod] = { ad: k.ad, site: k.site, iller: ilAdlari(k), basarili: true, sayi: liste.length, zaman: yerelSimdi() };
+    durum.kaynaklar[k.kod] = { ad: k.ad, site: k.site, iller: ilAdlari(k), yalnizSuren: k.yalnizSuren, basarili: true, sayi: liste.length, zaman: yerelSimdi(), sonBasari: yerelSimdi() };
     console.log(`✓ ${k.ad}: ${liste.length} kayıt (${((Date.now() - bas) / 1000).toFixed(1)} sn)`);
   } catch (e) {
+    const onceki = eskiDurum.kaynaklar[k.kod]?.sonBasari ?? '';
+    const y = yerel[k.kod];
+    if (y && y.zaman > onceki) {
+      yeniler[k.kod] = y.liste;
+      durum.kaynaklar[k.kod] = { ad: k.ad, site: k.site, iller: ilAdlari(k), yalnizSuren: k.yalnizSuren, basarili: true, sayi: y.liste.length, zaman: y.zaman, sonBasari: y.zaman, yerel: true };
+      console.log(`✓ ${k.ad}: ${y.liste.length} kayıt (bilgisayardan, ${y.zaman})`);
+      continue;
+    }
     yeniler[k.kod] = null;
-    durum.kaynaklar[k.kod] = { ...(eskiDurum.kaynaklar[k.kod] ?? {}), ad: k.ad, site: k.site, iller: ilAdlari(k), basarili: false, hata: String(e.message ?? e).slice(0, 300), zaman: yerelSimdi() };
+    durum.kaynaklar[k.kod] = { ...(eskiDurum.kaynaklar[k.kod] ?? {}), ad: k.ad, site: k.site, iller: ilAdlari(k), yalnizSuren: k.yalnizSuren, basarili: false, hata: String(e.message ?? e).slice(0, 300), zaman: yerelSimdi() };
     console.error(`✗ ${k.ad}: ${e.message ?? e}`);
   }
 }

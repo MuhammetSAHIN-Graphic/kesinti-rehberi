@@ -17,7 +17,7 @@ export function baslikYap(s) {
     .map((k) => (/^(ag|og|yg|tm|dm|enh|cbs|tedaş)$/u.test(k) ? k.toLocaleUpperCase('tr-TR') : k.replace(/^(\p{L})/u, (h) => h.toLocaleUpperCase('tr-TR'))))
     .join(' ')
     // Tire ve parantezden sonra gelen harfi de büyüt: "Merkez-fatih" -> "Merkez-Fatih"
-    .replace(/([-(/])(\p{L})/gu, (_, a, h) => a + h.toLocaleUpperCase('tr-TR'));
+    .replace(/([-(/.])(\p{L})/gu, (_, a, h) => a + h.toLocaleUpperCase('tr-TR'));
 }
 
 /** URL parçası: "Gaziosmanpaşa" -> "gaziosmanpasa", "15 Nolu Katırlı" -> "15-nolu-katirli" */
@@ -43,12 +43,37 @@ export function mahalleTemizle(s) {
   // Not: \b Türkçe harflerde (Ü, İ...) çalışmadığı için sınırlar (?=\s|$) ile yazıldı.
   t = t.replace(/^(.+?)\s+KÖYÜ(?=\s|$).*$/u, '$1');
   t = t
-    .replace(/\s+(BİR KISMI|TAMAMI|KISMEN)$/u, '')
+    .replace(/\s+(B[İI]R KISMI|TAMAMI|KISMEN)$/u, '')
     .replace(/\s+(MAHALLESİ|MAHALLESI|MAHALLE|MAH\.?|MH\.?|KY\.?|KÖYÜ|KÖY)\s*$/u, '')
     .replace(/\s+(MAHALLESİ|MAHALLESI|MAH\.?|MH\.?|KY\.?)\s*$/u, '')
     .trim();
-  if (!t || TESIS.test(t) || /ÖTR|OTR|MEVKİİ?$|MEZRASI?$|İLÇESİ|OLACAKTIR|DOĞALGAZ|BARINAĞI|İŞLETME|İŞ YER/u.test(t)) return '';
+  // Sokak/cadde tarifi, yalnız sayı ya da tek harf: mahalle adı değil
+  if (/(^|\s)(CADDESİ|CAD\.?|SOKAK|SOKAĞI|SK\.?)$|CİVAR|PETROL|MOBİLYA|MESKEN|MAH\.[, ]|:|KEND[Iİ]S[Iİ]/u.test(t) || !/\p{L}.*\p{L}/u.test(t)) return '';
+  if (!t || /\(\s*İPTAL\s*\)/u.test(t) || TESIS.test(t) || /ÖTR|OTR|MEVKİİ?$|MEZRASI?$|İLÇESİ|OLACAKTIR|DOĞALGAZ|BARINAĞI|İŞLETME|İŞ YER/u.test(t)) return '';
   return baslikYap(t);
+}
+
+// Bazı kaynaklar (BilgiDanışma altyapısı) ilçe adlarını I/İ ayrımı yapmadan ve Türkçe harfsiz yazıyor ("DERELI" -> "Derelı").
+// Doğru yazımlar. Adres parçası (slug) değişmediği için sayfa adresleri aynı kalır.
+const ILCE_DOGRU = new Map(
+  [
+    'Şavşat', 'Yusufeli', 'Arhavi', 'Ardanuç', 'Kemalpaşa',
+    'Ardeşen', 'İkizdere', 'Çamlıhemşin', 'Fındıklı', 'Hemşin', 'Pazar (Rize)', 'Çayeli', 'İyidere', 'Derepazarı',
+    'Dernekpazarı', 'Köprübaşı (Trabzon)', 'Ortahisar', 'Beşikdüzü', 'Arsin', 'Şalpazarı', 'Çarşıbaşı', 'Vakfıkebir', 'Araklı',
+    'Kelkit', 'Şiran', 'Köse',
+    'Şebinkarahisar', 'Tirebolu', 'Yağlıdere', 'Espiye', 'Keşap', 'Dereli', 'Piraziz', 'Eynesil', 'Doğankent', 'Çanakçı',
+    'Vezirköprü', 'Midyat (Estel)', 'Yeşilyurt (Malatya)', 'Kale (Malatya)', 'Ovacık (Tunceli)',
+  ].map((ad) => [slugYap(ad), ad]),
+);
+export const ilceDuzelt = (ad) => ILCE_DOGRU.get(slugYap(ad)) ?? ad;
+
+/** SEDAŞ adları yer yer noktasız yazıyor: "Yenıköy" -> "Yeniköy", "Demırcıler" -> "Demirciler" (Kızıltepe, Kırktepe gibi gerçek ı'lara dokunmaz). */
+export function noktasizDuzelt(ad) {
+  return String(ad).replace(/\p{L}+/gu, (w) => {
+    const k = kucukHarf(w);
+    if (!k.includes('ı') || !/[eiöü]/.test(k) || /[aouâçğş]|kızıl|hızır|kırk|yıldız|kıyı|^kız|sımsır|kıtır/.test(k)) return w;
+    return w.replace(/ı/g, 'i').replace(/^I/, 'İ');
+  });
 }
 
 /** "ERZİNCAN MERKEZ" (il ERZİNCAN) -> "Merkez"; "MERKEZ-FATİH" gibi ekler korunur. */
@@ -56,7 +81,7 @@ export function ilceTemizle(ilce, il) {
   let t = String(ilce ?? '').replace(/\s+/g, ' ').trim();
   const ilB = String(il ?? '').trim();
   if (ilB && kucukHarf(t).startsWith(kucukHarf(ilB) + ' ')) t = t.slice(ilB.length + 1);
-  return baslikYap(t);
+  return ilceDuzelt(baslikYap(t));
 }
 
 /** Bir dizi mahalle adını temizler, boşları ve tekrarları atar. */

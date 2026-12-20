@@ -22,7 +22,10 @@ const ANAHTAR = /\s*(MAHALLELERİNİN|MAHALLESİNİN|MAHALLESİNDE|MAHALLELERİ|
 
 /** "Türkören, Aksakal ve Yalıntaş Mahallelerinin bir kısımları" -> ["Türkören", "Aksakal", "Yalıntaş"] */
 export function bolgeler(metin) {
-  const t = String(metin ?? '').toLocaleUpperCase('tr-TR').replace(/\s+/g, ' ');
+  // "ÇAMLITEPE (16., ŞEHİT HÜSEYİN AKAR); FATİH (6282)" biçiminde parantez içi sokaklardır, mahalle değil
+  let t = String(metin ?? '').toLocaleUpperCase('tr-TR').replace(/\s+/g, ' ');
+  while (/\([^()]*\)/.test(t)) t = t.replace(/\([^()]*\)/g, ' ');
+  t = t.replace(/\([^)]*$/, ' ').replace(/ +/g, ' ');
   const parcalar = t.split(/,|;|=|\.\s|\.$|\s+VE\s+/u);
   const sonuc = [];
   for (let p of parcalar) {

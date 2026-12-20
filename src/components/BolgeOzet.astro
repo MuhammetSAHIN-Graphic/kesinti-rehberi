@@ -7,12 +7,16 @@ interface Props {
   ad: string;
   liste: any[];
   kaynakAd?: string;
+  /** false: kaynaktan güncel veri alınamıyor; "kesinti yok" denmez */
+  guncel?: boolean;
+  /** true: kaynak yalnızca o an süren kesintileri yayımlıyor; yarın için bir şey söylenemez */
+  yalnizSuren?: boolean;
   /** 'il' sayfasında en sık etkilenen ilçeler, 'ilce' sayfasında mahalleler sayılır */
   tur: 'il' | 'ilce';
   /** Sayılan yerin sayfa adresi (slug -> url) */
   link: (slug: string) => string;
 }
-const { ad, liste, kaynakAd, tur, link } = Astro.props;
+const { ad, liste, kaynakAd, guncel = true, yalnizSuren = false, tur, link } = Astro.props;
 
 const yarinT = new Date(Date.parse(BUGUN + 'T00:00Z') + 864e5).toISOString().slice(0, 10);
 const { yaklasan } = ayir(liste);
@@ -40,24 +44,25 @@ const yerTuru = tur === 'il' ? 'ilçeler' : 'mahalleler';
 const ozetle = (l: any[]) =>
   l.slice(0, 6).map((k) => `${tur === 'il' ? k.ilce : k.mahalleler.slice(0, 3).join(', ') || k.ilce} (${saatYazi(k.baslangic)}${k.bitis ? '–' + saatYazi(k.bitis) : ''})`).join('; ');
 
+const veriYok = `${ad} için güncel kesinti listesi şu an alınamıyor. ${kaynakAd ?? 'Dağıtım şirketinin'} sitesine bakın ya da ALO 186'yı arayın.`;
 const sss = [
   {
     s: `${de(ad)} bugün elektrik kesintisi var mı?`,
     c: bugunku.length
-      ? `Evet. ${tarihYazi(BUGUN, { yil: false })} için ${bugunku.length} planlı kesinti duyuruldu: ${ozetle(bugunku)}${bugunku.length > 6 ? ' ve diğerleri' : ''}.`
-      : `${tarihYazi(BUGUN, { yil: false })} için ${de(ad)} duyurulmuş planlı kesinti yok. Elektriğiniz kesildiyse bu bir arıza olabilir; ALO 186'yı arayın.`,
+      ? `Evet. ${tarihYazi(BUGUN, { yil: false })} için ${bugunku.length} kesinti duyuruldu: ${ozetle(bugunku)}${bugunku.length > 6 ? ' ve diğerleri' : ''}.`
+      : !guncel ? veriYok : `${tarihYazi(BUGUN, { yil: false })} için ${de(ad)} duyurulmuş planlı kesinti yok. Elektriğiniz kesildiyse bu bir arıza olabilir; ALO 186'yı arayın.`,
   },
   {
     s: `${de(ad)} yarın elektrik kesintisi var mı?`,
     c: yarinki.length
-      ? `${tarihYazi(yarinT, { yil: false })} için ${yarinki.length} planlı kesinti duyuruldu: ${ozetle(yarinki)}${yarinki.length > 6 ? ' ve diğerleri' : ''}.`
-      : `Şu ana kadar ${tarihYazi(yarinT, { yil: false })} için duyurulmuş planlı kesinti yok. Duyurular genelde 1–3 gün önceden yapılır; sayfa gün içinde birkaç kez güncellenir.`,
+      ? `${tarihYazi(yarinT, { yil: false })} için ${yarinki.length} kesinti duyuruldu: ${ozetle(yarinki)}${yarinki.length > 6 ? ' ve diğerleri' : ''}.`
+      : yalnizSuren ? `${kaynakAd} listesi yalnızca o gün süren kesintileri gösterir; yarınki planlı kesintiler için şirketin sitesine bakın ya da ALO 186'yı arayın.` : !guncel ? veriYok : `Şu ana kadar ${tarihYazi(yarinT, { yil: false })} için duyurulmuş planlı kesinti yok. Duyurular genelde 1–3 gün önceden yapılır; sayfa gün içinde birkaç kez güncellenir.`,
   },
   {
     s: `${de(ad)} elektrik ne zaman gelecek?`,
     c: suren.length
-      ? `Şu an ${suren.length} planlı kesinti sürüyor. ${suren.slice(0, 3).map((k) => `${tur === 'il' ? k.ilce : k.mahalleler.slice(0, 2).join(', ')}: ${k.bitis ? saatYazi(k.bitis) + ' civarında bitmesi planlanıyor' : 'bitiş saati duyurulmadı'}`).join('; ')}. Saat geçtiği hâlde elektrik gelmediyse ALO 186'yı arayın.`
-      : `Şu an ${de(ad)} süren planlı kesinti görünmüyor. Elektrik yoksa arıza olabilir; ALO 186 arıza hattını arayabilirsiniz.`,
+      ? `Şu an ${suren.length} kesinti sürüyor. ${suren.slice(0, 3).map((k) => `${tur === 'il' ? k.ilce : k.mahalleler.slice(0, 2).join(', ') || k.ilce}: ${k.bitis ? saatYazi(k.bitis) + ' civarında bitmesi planlanıyor' : 'bitiş saati duyurulmadı'}`).join('; ')}. Saat geçtiği hâlde elektrik gelmediyse ALO 186'yı arayın.`
+      : !guncel ? veriYok : `Şu an ${de(ad)} süren planlı kesinti görünmüyor. Elektrik yoksa arıza olabilir; ALO 186 arıza hattını arayabilirsiniz.`,
   },
   {
     s: `${ad} elektrik kesintisi nereden öğrenilir?`,
@@ -80,8 +85,8 @@ const ld = {
   <section>
     <h2>{ad} elektrik kesintisi istatistikleri</h2>
     <div class="ozet">
-      <div><b>{bugunku.length}</b><small>bugün</small></div>
-      <div><b>{yarinki.length}</b><small>yarın</small></div>
+      {guncel && <div><b>{bugunku.length}</b><small>bugün</small></div>}
+      {guncel && !yalnizSuren && <div><b>{yarinki.length}</b><small>yarın</small></div>}
       <div><b>{liste.length}</b><small>son 45 gün + yaklaşan</small></div>
       {ortSure > 0 && <div><b>{sureYazi(ortSure).replace(' dakika', ' dk')}</b><small>ortalama süre</small></div>}
     </div>

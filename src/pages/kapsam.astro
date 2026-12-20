@@ -1,6 +1,7 @@
 ---
 import Duzen from '../layouts/Duzen.astro';
-import { durum, iller, TUM_ILLER } from '../lib/veri.js';
+import { kaynakTazeligi } from '../lib/tazelik.js';
+import { durum, iller, SIMDI, TUM_ILLER } from '../lib/veri.js';
 import { tarihYazi, saatYazi, slugYap } from '../lib/metin.js';
 
 const kapsanan = new Set(iller.map((i) => i.ad));
@@ -25,7 +26,7 @@ const kaynaklar = Object.values(durum.kaynaklar).sort((a, b) => a.ad.localeCompa
         <a href={k.site} rel="nofollow noopener" target="_blank" style="display:block">
           <b>{k.ad}</b> — {(k.iller ?? []).join(', ')}<br />
           <small>
-            {k.basarili ? `Son başarılı güncelleme: ${tarihYazi(k.zaman, { gun: false })} ${saatYazi(k.zaman)} (${k.sayi} kayıt)` : `Son denemede veri alınamadı (${tarihYazi(k.zaman, { gun: false })} ${saatYazi(k.zaman)}); önceki veriler gösteriliyor.`}
+            {k.sonBasari ? `Son başarılı güncelleme: ${tarihYazi(k.sonBasari, { gun: false })} ${saatYazi(k.sonBasari)}${kaynakTazeligi(k, SIMDI).guncel ? '' : ' — şu an güncel veri alınamıyor'}` : 'Şu an güncel veri alınamıyor.'}
           </small>
         </a>
       </li>

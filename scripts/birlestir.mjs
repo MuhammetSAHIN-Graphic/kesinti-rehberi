@@ -1,5 +1,5 @@
 // Yeni çekilen kesintileri eski veriyle birleştirir (saf fonksiyonlar, test edilebilir).
-import { slugYap } from '../src/lib/metin.js';
+import { mahalleTemizle, slugYap } from '../src/lib/metin.js';
 
 export const SAKLAMA_GUN = 45;
 
@@ -44,6 +44,7 @@ export function birlestir(eski, yeniler, simdi = new Date()) {
   }
   const gorulen = new Set();
   return [...sonuc.values()]
+    .map((k) => ({ ...k, mahalleler: k.mahalleler.filter((m) => mahalleTemizle(m)) }))
     .filter((k) => (k.bitis ?? k.baslangic) >= esik && k.il && k.ilce)
     .sort((a, b) => a.baslangic.localeCompare(b.baslangic) || a.id.localeCompare(b.id))
     .filter((k) => {
@@ -57,6 +58,8 @@ export function birlestir(eski, yeniler, simdi = new Date()) {
 /** Görülen tüm il/ilçe/mahalleleri kalıcı kayıtta biriktirir (sayfalar kaybolmasın diye). */
 export function yerleriGuncelle(yerler, kayitlar) {
   const y = structuredClone(yerler ?? {});
+  // Eskiden mahalle sanılıp kaydedilmiş sokak, sayı vb. adları at
+  for (const il of Object.values(y)) for (const ilce of Object.values(il.ilceler)) for (const [s, ad] of Object.entries(ilce.mahalleler)) if (!mahalleTemizle(ad)) delete ilce.mahalleler[s];
   for (const k of kayitlar) {
     const il = (y[slugYap(k.il)] ??= { ad: k.il, ilceler: {} });
     const ilce = (il.ilceler[slugYap(k.ilce)] ??= { ad: k.ilce, mahalleler: {} });

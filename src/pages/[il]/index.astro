@@ -2,8 +2,9 @@
 import Duzen from '../../layouts/Duzen.astro';
 import KesintiListesi from '../../components/KesintiListesi.astro';
 import Arama from '../../components/Arama.astro';
+import VeriUyari from '../../components/VeriUyari.astro';
 import BolgeOzet from '../../components/BolgeOzet.astro';
-import { iller, ilKesintileri, ayir, ilKaynagi, BUGUN, TUM_ILLER } from '../../lib/veri.js';
+import { iller, ilKesintileri, ayir, ilKaynagi, ilTazeligi, BUGUN, TUM_ILLER } from '../../lib/veri.js';
 import { ilDagitimlari } from '../../lib/dagitim.js';
 import { de, tarihYazi, slugYap } from '../../lib/metin.js';
 
@@ -20,6 +21,7 @@ const { il, rehber } = Astro.props;
 const tumu = rehber ? [] : ilKesintileri(il.slug);
 const { yaklasan, gecmis } = ayir(tumu);
 const kaynak = ilKaynagi(il.ad);
+const { guncel, son } = ilTazeligi(il.ad);
 const ilceSayac = new Map();
 for (const k of yaklasan) ilceSayac.set(k.ilceSlug, (ilceSayac.get(k.ilceSlug) ?? 0) + 1);
 const bugun = yaklasan.filter((k) => k.baslangic.slice(0, 10) === BUGUN).length;
@@ -79,12 +81,15 @@ const kapsananIller = iller.slice(0, 40);
 ) : (
   <Duzen
     baslik={`${il.ad} Elektrik Kesintisi ${gunAy} – Bugün ve Yarın Kesinti Olan Yerler`}
-    aciklama={`${il.ad} planlı elektrik kesintileri: ${bugun ? `bugün ${bugun} kesinti, ` : ''}${yaklasan.length} yaklaşan kesinti. İlçe ve mahalle listesi, başlangıç ve bitiş saatleri. Kaynak: ${kaynak?.ad ?? 'dağıtım şirketi'}.`}
+    aciklama={`${il.ad} planlı elektrik kesintileri: ${bugun ? `bugün ${bugun} kesinti, ` : ''}${guncel || yaklasan.length ? `${yaklasan.length} yaklaşan kesinti. ` : ''}İlçe ve mahalle listesi, başlangıç ve bitiş saatleri. Kaynak: ${kaynak?.ad ?? 'dağıtım şirketi'}.`}
     kirinti={[{ ad: il.ad, url: `/${il.slug}/` }]}
   >
     <h1>{il.ad} elektrik kesintisi</h1>
+    {!guncel && <VeriUyari ad={il.ad} kaynak={kaynak} son={son} />}
     <p class="giris">
-      {il.ad} genelinde {bugun > 0 ? `bugün ${bugun}` : 'bugün için duyurulmuş kesinti yok;'} {bugun > 0 ? 'planlı kesinti var,' : ''} toplam {yaklasan.length} yaklaşan kesinti duyuruldu.
+      {guncel && (bugun > 0
+        ? `${il.ad} genelinde bugün ${bugun} kesinti var, toplam ${yaklasan.length} süren ve yaklaşan kesinti duyuruldu.`
+        : `${il.ad} genelinde bugün için duyurulmuş kesinti yok; toplam ${yaklasan.length} süren ve yaklaşan kesinti duyuruldu.`)}{' '}
       Veriler {kaynak ? <a href={kaynak.site} rel="nofollow noopener" target="_blank">{kaynak.ad}</a> : 'dağıtım şirketi'} duyurularından alınır.
     </p>
     <Arama yer={`${il.ad} içinde mahalle veya ilçe ara`} />
@@ -97,7 +102,7 @@ const kapsananIller = iller.slice(0, 40);
     </ul>
 
     <h2>Yaklaşan kesintiler</h2>
-    <KesintiListesi liste={yaklasan} ilceGoster bosMetin={`${il.ad} için şu anda duyurulmuş planlı kesinti yok.`} />
+    <KesintiListesi liste={yaklasan} ilceGoster bosMetin={guncel ? `${il.ad} için şu anda duyurulmuş planlı kesinti yok.` : `${il.ad} için güncel kesinti listesi şu an alınamıyor.`} />
 
     {gecmis.length > 0 && (
       <>
@@ -106,6 +111,6 @@ const kapsananIller = iller.slice(0, 40);
       </>
     )}
 
-    <BolgeOzet ad={il.ad} liste={tumu} kaynakAd={kaynak?.ad} tur="il" link={(s) => `/${il.slug}/${s}/`} />
+    <BolgeOzet ad={il.ad} liste={tumu} kaynakAd={kaynak?.ad} guncel={guncel} yalnizSuren={kaynak?.yalnizSuren} tur="il" link={(s) => `/${il.slug}/${s}/`} />
   </Duzen>
 )}

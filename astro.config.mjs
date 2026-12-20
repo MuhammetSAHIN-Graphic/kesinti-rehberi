@@ -4,12 +4,14 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { SITE } from './src/config/site.js';
 import { slugYap } from './src/lib/metin.js';
+import { dizineAcik } from './src/lib/tazelik.js';
 
-// Son 45 günde en az bir kesintisi olan mahalle sayfaları. Kesintisi kalmamış mahalle sayfaları
+// Yaklaşan ya da son günlerde kesintisi olan mahalle sayfaları. Diğer mahalle sayfaları
 // "noindex" alır (zayıf içerik sayılmasın diye); site haritasına da konmaz.
 const kesintiler = JSON.parse(readFileSync(new URL('./data/kesintiler.json', import.meta.url), 'utf8'));
+const simdi = JSON.parse(readFileSync(new URL('./data/durum.json', import.meta.url), 'utf8')).guncelleme;
 const doluMahalleler = new Set(
-  kesintiler.flatMap((k) => k.mahalleler.map((m) => `/${slugYap(k.il)}/${slugYap(k.ilce)}/${slugYap(m)}/`)),
+  kesintiler.filter((k) => dizineAcik([k], simdi)).flatMap((k) => k.mahalleler.map((m) => `/${slugYap(k.il)}/${slugYap(k.ilce)}/${slugYap(m)}/`)),
 );
 
 export default defineConfig({

@@ -1,0 +1,11 @@
+---
+// Kaynaktan bir süredir veri alınamıyorsa gösterilen uyarı.
+import { tarihYazi, saatYazi } from '../lib/metin.js';
+interface Props { ad: string; kaynak?: any; son: string | null }
+const { ad, kaynak, son } = Astro.props;
+---
+<div class="uyari" role="status">
+  <b>{ad} için şu an güncel veri alınamıyor.</b>{' '}
+  {son ? <Fragment>Son başarılı güncelleme: {`${tarihYazi(son, { gun: false })} ${saatYazi(son)}`}. Bu tarihten sonra duyurulan kesintiler burada görünmez.</Fragment> : <Fragment>Yeni duyurulan kesintiler burada görünmeyebilir.</Fragment>}{' '}
+  Kesin bilgi için {kaynak ? <a href={kaynak.site} rel="nofollow noopener" target="_blank">{kaynak.ad} sitesine</a> : 'dağıtım şirketinizin sitesine'} bakın ya da ALO 186'yı arayın.
+</div>

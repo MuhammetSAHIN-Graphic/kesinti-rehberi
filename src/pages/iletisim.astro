@@ -1,0 +1,20 @@
+---
+import Duzen from '../layouts/Duzen.astro';
+import { SITE } from '../config/site.js';
+---
+<Duzen baslik="İletişim" aciklama={`${SITE.ad} ile iletişim: hatalı ya da eksik kesinti bilgisi bildirimi, öneri ve iş birliği.`} kirinti={[{ ad: 'İletişim', url: '/iletisim/' }]}>
+  <h1>İletişim</h1>
+  <p>Bize e-postayla ulaşabilirsiniz: <a href={`mailto:${SITE.eposta}?subject=Kesinti%20Rehberi`}><b>{SITE.eposta}</b></a></p>
+  <p>Bu adres, yine bize ait olan Online Kolay sitesiyle ortaktır. Konu satırına "Kesinti Rehberi" yazmanız yeterli.</p>
+  <h2>Elektriğiniz mi kesik?</h2>
+  <p>
+    Biz dağıtım şirketi değiliz; arıza kaydı açamaz, elektriğin ne zaman geleceğini bildiremeyiz. Arıza için
+    <b>{' '}ALO 186</b>'yı arayın.
+  </p>
+  <h2>Hangi konularda yazabilirsiniz?</h2>
+  <ul>
+    <li><b>Hatalı ya da eksik bilgi:</b> İl, ilçe, mahalle ve tarihi yazın; kaynaktaki duyuruyla karşılaştırıp düzeltelim.</li>
+    <li><b>Öneri:</b> Sitede görmek istediğiniz il ya da özellik.</li>
+    <li><b>Kurumsal talepler:</b> Dağıtım şirketleri ve reklam iş birlikleri.</li>
+  </ul>
+</Duzen>

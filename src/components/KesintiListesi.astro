@@ -57,7 +57,7 @@ const kaynakAdi = (kod: string) => durum.kaynaklar[kod]?.ad ?? kod;
             <span>Kaynak: {kaynakAdi(k.kaynak)}</span>
           </div>
           {k.detay && (
-            <details class="detay">
+            <details class="detay" open={k.mahalleler.length === 0}>
               <summary>Sokak ve bölge ayrıntısı</summary>
               <p>{k.detay}</p>
             </details>

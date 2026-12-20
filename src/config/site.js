@@ -4,6 +4,7 @@ export const SITE = {
   url: 'https://kesintirehberi.com.tr',
   aciklama:
     'Planlı elektrik kesintileri il, ilçe ve mahalle bazında. Dağıtım şirketlerinin resmi duyurularından otomatik derlenir, gün içinde birkaç kez güncellenir.',
+  eposta: 'iletisim@onlinekolay.com.tr',
   // AdSense onayı gelince yayıncı kimliği yazılır; boşken reklam alanları hiç gösterilmez.
   adsenseKimlik: 'ca-pub-3688258370493835',
 };

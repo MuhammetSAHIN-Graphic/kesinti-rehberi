@@ -2,7 +2,7 @@
 import Duzen from '../layouts/Duzen.astro';
 import Arama from '../components/Arama.astro';
 import KesintiListesi from '../components/KesintiListesi.astro';
-import { iller, tumKesintiler, ayir, BUGUN, suruyorMu, TUM_ILLER } from '../lib/veri.js';
+import { iller, tumKesintiler, ayir, BUGUN, suruyorMu, ilTazeligi, TUM_ILLER } from '../lib/veri.js';
 import { slugYap } from '../lib/metin.js';
 import { tarihYazi } from '../lib/metin.js';
 import { SITE } from '../config/site.js';
@@ -12,6 +12,7 @@ const bugunku = yaklasan.filter((k) => k.baslangic.slice(0, 10) === BUGUN);
 const suren = yaklasan.filter(suruyorMu);
 const ilSayac = new Map();
 for (const k of yaklasan) ilSayac.set(k.ilSlug, (ilSayac.get(k.ilSlug) ?? 0) + 1);
+const eskiler = iller.filter((il) => !ilTazeligi(il.ad).guncel).map((il) => il.ad);
 const mahalleSayisi = iller.reduce((t, il) => t + il.ilceler.reduce((s, i) => s + i.mahalleler.length, 0), 0);
 ---
 <Duzen
@@ -28,7 +29,7 @@ const mahalleSayisi = iller.reduce((t, il) => t + il.ilceler.reduce((s, i) => s 
   <div class="ozet">
     <div><b>{bugunku.length}</b><small>bugünkü kesinti ({tarihYazi(BUGUN + 'T00:00', { yil: false })})</small></div>
     <div><b>{suren.length}</b><small>şu an sürüyor</small></div>
-    <div><b>{yaklasan.length}</b><small>yaklaşan planlı kesinti</small></div>
+    <div><b>{yaklasan.length.toLocaleString('tr-TR')}</b><small>süren ve yaklaşan kesinti</small></div>
     <div><b>{mahalleSayisi.toLocaleString('tr-TR')}</b><small>mahalle ve köy sayfası</small></div>
   </div>
 
@@ -38,6 +39,9 @@ const mahalleSayisi = iller.reduce((t, il) => t + il.ilceler.reduce((s, i) => s 
       <li><a href={`/${il.slug}/`}><span>{il.ad}</span>{ilSayac.get(il.slug) ? <span class="sayi">{ilSayac.get(il.slug)}</span> : null}</a></li>
     ))}
   </ul>
+  {eskiler.length > 0 && (
+    <p class="uyari"><b>Şu an güncel veri alınamayan iller:</b> {eskiler.join(', ')}. Bu illerde yeni duyurulan kesintiler görünmeyebilir; ALO 186'yı arayabilirsiniz.</p>
+  )}
   <p class="not">
     Şu an {iller.length} il kapsanıyor. İstanbul, Ankara, İzmir ve Antalya gibi illerin dağıtım şirketleri verilerini
     otomatik okunabilir biçimde yayımlamadığı için henüz listede değil. <a href="/kapsam/">Kapsam ve kaynaklar</a>

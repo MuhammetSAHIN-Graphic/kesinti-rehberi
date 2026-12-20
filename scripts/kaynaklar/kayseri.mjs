@@ -13,7 +13,7 @@ function yerel(s) {
 
 export function ayristir(html) {
   const m = String(html).match(/matchedFeatures\s*=\s*(\[[\s\S]*?\]);\s*\n/);
-  if (!m) return [];
+  if (!m) throw new Error('Kayseri: sayfada kesinti dizisi bulunamadı (sayfa yapısı değişmiş olabilir)');
   const ozellikler = JSON.parse(m[1]);
   return ozellikler.flatMap((f) => {
     const p = f.properties ?? {};

@@ -1,7 +1,9 @@
 ---
 import Duzen from '../../../../layouts/Duzen.astro';
 import KesintiListesi from '../../../../components/KesintiListesi.astro';
-import { iller, mahalleKesintileri, ayir, ilKaynagi } from '../../../../lib/veri.js';
+import VeriUyari from '../../../../components/VeriUyari.astro';
+import { iller, mahalleKesintileri, ayir, ilKaynagi, ilTazeligi, SIMDI } from '../../../../lib/veri.js';
+import { dizineAcik } from '../../../../lib/tazelik.js';
 import { tarihYazi, saatYazi, de } from '../../../../lib/metin.js';
 
 export function getStaticPaths() {
@@ -12,7 +14,9 @@ export function getStaticPaths() {
   );
 }
 const { il, ilce, mahalle } = Astro.props;
-const { yaklasan, gecmis } = ayir(mahalleKesintileri(il.slug, ilce.slug, mahalle.slug));
+const tumu = mahalleKesintileri(il.slug, ilce.slug, mahalle.slug);
+const { yaklasan, gecmis } = ayir(tumu);
+const { guncel, son: sonVeri } = ilTazeligi(il.ad);
 const kaynak = ilKaynagi(il.ad);
 const ilk = yaklasan[0];
 const son = gecmis[0];
@@ -23,10 +27,10 @@ const yer = `${mahalle.ad}, ${ilce.ad} / ${il.ad}`;
   baslik={ilk
     ? `${mahalle.ad} Elektrik Kesintisi ${tarihYazi(ilk.baslangic, { gun: false, yil: false })} – ${ilce.ad}, ${il.ad}`
     : `${mahalle.ad} Elektrik Kesintisi – ${ilce.ad}, ${il.ad}`}
-  noindex={!ilk && !son}
+  noindex={!dizineAcik(tumu, SIMDI)}
   aciklama={ilk
     ? `${yer}: ${tarihYazi(ilk.baslangic, { yil: false })} ${saatYazi(ilk.baslangic)}${ilk.bitis ? '–' + saatYazi(ilk.bitis) : ''} arası planlı elektrik kesintisi. Tüm yaklaşan ve geçmiş kesintiler.`
-    : `${yer} için şu anda duyurulmuş planlı elektrik kesintisi yok. Yaklaşan ve son 45 gündeki kesintiler, saatleriyle.`}
+    : `${yer} ${guncel ? 'için şu anda duyurulmuş planlı elektrik kesintisi yok' : 'planlı elektrik kesintileri'}. Yaklaşan ve son 45 gündeki kesintiler, saatleriyle.`}
   kirinti={[
     { ad: il.ad, url: `/${il.slug}/` },
     { ad: ilce.ad, url: `/${il.slug}/${ilce.slug}/` },
@@ -34,11 +38,12 @@ const yer = `${mahalle.ad}, ${ilce.ad} / ${il.ad}`;
   ]}
 >
   <h1>{mahalle.ad} elektrik kesintisi</h1>
+  {!guncel && <VeriUyari ad={il.ad} kaynak={kaynak} son={sonVeri} />}
   <p class="giris">
     {ilce.ad} ({il.ad}) {mahalle.ad} için
     {ilk
       ? <> en yakın planlı kesinti <b>{tarihYazi(ilk.baslangic)}</b> günü <b>{saatYazi(ilk.baslangic)}{ilk.bitis ? ` – ${saatYazi(ilk.bitis)}` : ''}</b> arasında.</>
-      : <> şu anda duyurulmuş planlı kesinti yok.</>}
+      : guncel ? <> şu anda duyurulmuş planlı kesinti yok.</> : <> güncel kesinti listesi şu an alınamıyor.</>}
     {son && <> Son kesinti {tarihYazi(son.baslangic, { gun: false })} tarihindeydi.</>}
   </p>
 
@@ -46,7 +51,7 @@ const yer = `${mahalle.ad}, ${ilce.ad} / ${il.ad}`;
   <KesintiListesi
     liste={yaklasan}
     vurguMahalle={mahalle.slug}
-    bosMetin={`${mahalle.ad} için şu anda duyurulmuş planlı kesinti yok. Elektriğiniz kesildiyse bu bir arıza olabilir; ALO 186'yı arayabilirsiniz.`}
+    bosMetin={guncel ? `${mahalle.ad} için şu anda duyurulmuş planlı kesinti yok. Elektriğiniz kesildiyse bu bir arıza olabilir; ALO 186'yı arayabilirsiniz.` : `${mahalle.ad} için güncel kesinti listesi şu an alınamıyor. ALO 186'yı arayabilirsiniz.`}
   />
 
   {gecmis.length > 0 && (

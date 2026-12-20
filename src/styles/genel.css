@@ -128,3 +128,8 @@ footer p { margin: 8px 0; }
 /* Alt bilgideki il bağlantıları */
 .il-baglantilari { display: flex; flex-wrap: wrap; gap: .25rem .75rem; margin: .75rem 0; font-size: .85rem; }
 .il-baglantilari a { margin: 0; }
+
+/* Güncel veri alınamadığında gösterilen uyarı */
+.uyari { background: #fff4cc; color: #4d3800; border: 1px solid #f0d27a; border-radius: var(--yaricap); padding: 12px 14px; margin: 14px 0; }
+.uyari a { color: inherit; text-decoration: underline; }
+@media (prefers-color-scheme: dark) { .uyari { background: #3a3000; color: #ffe9a6; border-color: #5f4f00; } }
