@@ -705,7 +705,10 @@
      "tepebasi": "Tepebaşı",
      "yesilkoy": "Yeşilköy",
      "yuksekkoy": "Yüksekköy",
-     "asagi-kiremit": "Aşağı Kiremit"
+     "asagi-kiremit": "Aşağı Kiremit",
+     "guneli": "Güneli",
+     "yenikoy": "Yeniköy",
+     "eskicami": "Eskicami"
     }
    },
    "iyidere": {
@@ -842,7 +845,9 @@
      "eriklimani": "Eriklimanı",
      "merkez": "Merkez",
      "sariyer": "Sarıyer",
-     "maltepe": "Maltepe"
+     "maltepe": "Maltepe",
+     "esentepe": "Esentepe",
+     "kirazdagi": "Kirazdağı"
     }
    }
   }
@@ -14720,7 +14725,17 @@
      "merkez": "Merkez",
      "derbent": "Derbent",
      "esme": "Eşme",
-     "uzuntarla": "Uzuntarla"
+     "uzuntarla": "Uzuntarla",
+     "yenikoy": "Yeniköy",
+     "eskiferhadiye": "Eskıferhadıye",
+     "hamidiye": "Hamıdıye",
+     "hasaneyn": "Hasaneyn",
+     "mamuriye": "Mamuriye",
+     "nimetiye": "Nimetiye",
+     "nuzhetiye": "Nüzhetiye",
+     "panayir": "Panayır",
+     "siyretiye": "Siyretiye",
+     "ummiye": "Ümmiye"
     }
    },
    "basiskele": {
@@ -15384,7 +15399,9 @@
      "semetler": "Semetler",
      "dumlupinar": "Dumlupınar",
      "ulasli-yali": "Ulaşlı Yalı",
-     "ulasli": "Ulaşlı"
+     "ulasli": "Ulaşlı",
+     "kadriye": "Kadriye",
+     "tahtali": "Tahtalı"
     }
    },
    "darica": {
@@ -15639,7 +15656,10 @@
      "develi": "Develi",
      "duraklar": "Duraklar",
      "haci-ahmetler": "Hacı Ahmetler",
-     "kucukahmet": "Küçükahmet"
+     "kucukahmet": "Küçükahmet",
+     "efendi": "Efendı",
+     "hocaoglu": "Hocaoğlu",
+     "kizilcik": "Kızılcık"
     }
    },
    "golyaka": {
@@ -15693,7 +15713,8 @@
      "topcular": "Topçular",
      "yamali": "Yamalı",
      "dikmeli": "Dikmeli",
-     "cumhuriyet": "Cumhuriyet"
+     "cumhuriyet": "Cumhuriyet",
+     "zekeriya": "Zekeriya"
     }
    },
    "kaynasli": {
@@ -15772,7 +15793,8 @@
      "sevki": "Sevkı",
      "derelitutuncu": "Derelıtütüncü",
      "fevzicakmak": "Fevziçakmak",
-     "musababa-mucavir": "Musababa Mücavır"
+     "musababa-mucavir": "Musababa Mücavır",
+     "hendanoglu": "Hendanoğlu"
     }
    },
    "cilimli": {
@@ -15792,7 +15814,9 @@
      "haciyakup": "Hacıyakup",
      "hamamustu": "Hamamüstü",
      "orta": "Orta",
-     "yukarikarakoy": "Yukarıkaraköy"
+     "yukarikarakoy": "Yukarıkaraköy",
+     "guzeldere": "Güzeldere",
+     "koprubasi": "Köprübaşı"
     }
    },
    "akcakoca": {
@@ -16027,7 +16051,8 @@
      "kahyaoglu": "Kahyaoğlu",
      "kocaoglu": "Kocaoğlu",
      "omer-sipahi": "Ömer Sıpahı",
-     "yorukler": "Yörükler"
+     "yorukler": "Yörükler",
+     "marazlar": "Marazlar"
     }
    },
    "merkez": {
@@ -16220,7 +16245,8 @@
      "tascami": "Tascamı",
      "duran-bahcesi": "Duran Bahçesı",
      "kartallar": "Kartallar",
-     "meseci": "Meşeci"
+     "meseci": "Meşeci",
+     "yuvalca": "Yuvalca"
     }
    },
    "mudurnu": {
@@ -16318,7 +16344,10 @@
      "husamettindere": "Hüsamettindere",
      "asagi-ova": "Asagı(Ova)",
      "ekinoren": "Ekinören",
-     "yukari-merkez": "Yukarı(Merkez)"
+     "yukari-merkez": "Yukarı(Merkez)",
+     "kayapinar": "Kayapınar",
+     "seyitaller": "Seyıtaller",
+     "seyitaliler": "Seyitaliler"
     }
    },
    "gerede": {
@@ -16379,7 +16408,9 @@
      "sagirkaya": "Sağırkaya",
      "yumrutas": "Yumrutaş",
      "yeni": "Yeni",
-     "merkez": "Merkez"
+     "merkez": "Merkez",
+     "seviller": "Seviller",
+     "kazanlar": "Kazanlar"
     }
    },
    "dortdivan": {
@@ -16417,7 +16448,8 @@
      "asagikuldan": "Aşağıkuldan",
      "yukari": "Yukarı",
      "merkez": "Merkez",
-     "yukarikuldan": "Yukarıkuldan"
+     "yukarikuldan": "Yukarıkuldan",
+     "hamzalar": "Hamzalar"
     }
    },
    "seben": {
@@ -16445,7 +16477,8 @@
      "dokurcun-cengeller": "Dokurcun Çengeller",
      "koseler": "Köseler",
      "saglik": "Sağlık",
-     "tavsansuyu": "Tavşansuyu"
+     "tavsansuyu": "Tavşansuyu",
+     "ova": "Ova"
     }
    }
   }
@@ -16545,7 +16578,13 @@
      "vakif": "Vakıf",
      "inciksuyu": "İnciksuyu",
      "sarigazi": "Sarıgazi",
-     "umurbey": "Umurbey"
+     "umurbey": "Umurbey",
+     "bagcaz": "Bağcaz",
+     "belpinar": "Belpınar",
+     "guney": "Güney",
+     "koru": "Koru",
+     "setce": "Setçe",
+     "sutalan": "Sütalan"
     }
    },
    "sapanca": {
@@ -16688,7 +16727,10 @@
      "batakkoy": "Batakköy",
      "erdogdu": "Erdoğdu",
      "dedeler": "Dedeler",
-     "gokceler": "Gökçeler"
+     "gokceler": "Gökçeler",
+     "cakiroglu": "Çakıroğlu",
+     "guvencler": "Güvençler",
+     "tasagil": "Taşağıl"
     }
    },
    "ferizli": {
@@ -16795,7 +16837,9 @@
      "budaklar": "Budaklar",
      "cokekler": "Çökekler",
      "yesilyurt": "Yeşilyurt",
-     "kupculer": "Küpçüler"
+     "kupculer": "Küpçüler",
+     "karakoy": "Karaköy",
+     "taslik": "Taşlık"
     }
    },
    "karapurcek": {
@@ -16866,7 +16910,11 @@
      "cakallik": "Çakallık",
      "ikbaliye": "Ikbalıye",
      "pinarli": "Pınarlı",
-     "saridede": "Sarıdede"
+     "saridede": "Sarıdede",
+     "gundogan": "Gündogan",
+     "bayraktepe": "Bayraktepe",
+     "kemaliye": "Kemalıye",
+     "rasimpasa": "Rasimpaşa"
     }
    },
    "karasu": {
