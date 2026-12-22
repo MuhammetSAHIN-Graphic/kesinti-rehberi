@@ -7071,7 +7071,8 @@
     "ad": "Meram",
     "mahalleler": {
      "pirebi": "Pirebi",
-     "harmancik": "Harmancık"
+     "harmancik": "Harmancık",
+     "alakova": "Alakova"
     }
    },
    "yunak": {
@@ -8349,7 +8350,8 @@
      "yolcati": "Yolçatı",
      "ucevler": "Üçevler",
      "gungoren": "Güngören",
-     "ozluce": "Özlüce"
+     "ozluce": "Özlüce",
+     "kizilcikli": "Kızılcıklı"
     }
    },
    "yenisehir": {
@@ -18700,7 +18702,22 @@
      "masara": "Masara",
      "mesudiye": "Mesudiye",
      "suleymanhaci": "Süleymanhacı",
-     "mahmudiye": "Mahmudiye"
+     "mahmudiye": "Mahmudiye",
+     "abbas": "Abbas",
+     "ahmet-yesevi": "Ahmet Yesevi",
+     "bahcelievler": "Bahçelievler",
+     "beyazkent": "Beyazkent",
+     "cedit": "Cedit",
+     "elmasehir": "Elmaşehir",
+     "hurriyet": "Hürriyet",
+     "ibrahim-hakki-konyali": "İbrahim Hakkı Konyalı",
+     "mehmet-akif-ersoy": "Mehmet Akif Ersoy",
+     "mumine-hatun": "Mümine Hatun",
+     "siyahser": "Siyahser",
+     "yesilada": "Yeşilada",
+     "yunuskent": "Yunuskent",
+     "zembilli-ali-efendi": "Zembilli Ali Efendi",
+     "suduragi": "Sudurağı"
     }
    },
    "ayranci": {
