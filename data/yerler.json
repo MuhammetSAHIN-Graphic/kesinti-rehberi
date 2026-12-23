@@ -4835,7 +4835,14 @@
      "pirli": "Pirli",
      "turabi": "Turabi",
      "mirze": "Mirze",
-     "yayci": "Yaycı"
+     "yayci": "Yaycı",
+     "gurpinar": "Gürpınar",
+     "ciko": "Çiko",
+     "korhan": "Korhan",
+     "as-erhaci": "Aş Erhacı",
+     "yk-erhaci": "Yk Erhacı",
+     "koprukoyi-bezirhane": "Köprüköyi Bezirhane",
+     "cilli": "Çilli"
     }
    },
    "karakoyunlu": {
@@ -5917,7 +5924,16 @@
     "mahalleler": {
      "salur": "Salur",
      "cakirgumus": "Çakırgümüş",
-     "asagigolyazi": "Aşağıgölyazı"
+     "asagigolyazi": "Aşağıgölyazı",
+     "akpinar": "Akpınar",
+     "bahsi": "Bahşi",
+     "koga": "Koğa",
+     "kucukkizoglu": "Küçükkızoğlu",
+     "sanayi": "Sanayi",
+     "saray": "Saray",
+     "tufekcidere": "Tüfekçidere",
+     "yenicami": "Yenicami",
+     "sehrekustu": "Şehreküstü"
     }
    },
    "ondokuzmayis": {
@@ -9218,7 +9234,13 @@
      "emirorman": "Emirorman",
      "gazikemal": "Gazikemal",
      "turan": "Turan",
-     "degirmencik": "Değirmencik"
+     "degirmencik": "Değirmencik",
+     "sarica": "Sarıca",
+     "geredelli": "Geredelli",
+     "derekoy": "Dereköy",
+     "gemicikiri": "Gemicikırı",
+     "kahvetepe": "Kahvetepe",
+     "iskenderkoy": "İskenderköy"
     }
    },
    "ayvacik": {
@@ -9623,7 +9645,8 @@
      "akcakese": "Akçakese",
      "otmanli": "Otmanlı",
      "hacioglu": "Hacıoğlu",
-     "mustafakemalpasa": "Mustafakemalpaşa"
+     "mustafakemalpasa": "Mustafakemalpaşa",
+     "yarenler": "Yarenler"
     }
    },
    "gerze": {
