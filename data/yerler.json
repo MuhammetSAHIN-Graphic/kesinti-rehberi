@@ -1418,7 +1418,8 @@
      "bahcekaya": "Bahçekaya",
      "yazlik": "Yazlık",
      "ormanustu": "Ormanüstü",
-     "altindere": "Altındere"
+     "altindere": "Altındere",
+     "ortakoy": "Ortaköy"
     }
    },
    "salpazari": {
@@ -2453,7 +2454,8 @@
      "toprakdegirmeni": "Toprakdeğirmeni",
      "burunucu": "Burunucu",
      "samuguney": "Samugüney",
-     "talipli": "Talipli"
+     "talipli": "Talipli",
+     "sanayii": "Sanayii"
     }
    },
    "piraziz": {
@@ -17429,7 +17431,14 @@
      "karadere": "Karadere",
      "kizilcik": "Kızılcık",
      "muhapdede": "Muhapdede",
-     "dere": "Dere"
+     "dere": "Dere",
+     "cevizlik": "Cevizlik",
+     "cino": "Cino",
+     "camlibel": "Çamlıbel",
+     "depo": "Depo",
+     "fatih": "Fatih",
+     "haciyakup": "Hacıyakup",
+     "karaca": "Karaca"
     }
    },
    "kaynasli": {
@@ -18008,7 +18017,8 @@
      "kartallar": "Kartallar",
      "meseci": "Meşeci",
      "yuvalca": "Yuvalca",
-     "belkaraagac": "Belkaraağaç"
+     "belkaraagac": "Belkaraağaç",
+     "tilkicek": "Tilkicek"
     }
    },
    "mudurnu": {
@@ -18112,7 +18122,8 @@
      "seyitaliler": "Seyitaliler",
      "gokoren": "Gökören",
      "yukari-dedekan": "Yukarı Dedekan",
-     "besli": "Beşli"
+     "besli": "Beşli",
+     "kaygana": "Kaygana"
     }
    },
    "gerede": {
@@ -18450,7 +18461,11 @@
      "kamisli": "Kamışlı",
      "turkcaybasi": "Türkçaybaşı",
      "kupculer": "Küpçüler",
-     "yeni": "Yeni"
+     "yeni": "Yeni",
+     "budaklar": "Budaklar",
+     "buyukesence": "Büyükesence",
+     "hasanbey": "Hasanbey",
+     "kucukesence": "Küçükesence"
     }
    },
    "akyazi": {
@@ -18717,7 +18732,22 @@
      "rasimpasa": "Rasimpaşa",
      "baspinar": "Başpınar",
      "suleymaniye": "Süleymanıye",
-     "yesilyurt": "Yeşilyurt"
+     "yesilyurt": "Yeşilyurt",
+     "aksu": "Aksu",
+     "dedeler": "Dedeler",
+     "dikmen": "Dikmen",
+     "gokceler": "Gökçeler",
+     "goksu": "Göksu",
+     "guney": "Güney",
+     "kadifekale": "Kadifekale",
+     "karadere": "Karadere",
+     "kirktepe": "Kırktepe",
+     "kizanlik": "Kızanlık",
+     "kurtulus": "Kurtuluş",
+     "madenler": "Madenler",
+     "sumbullu": "Sümbüllü",
+     "yarica": "Yarıca",
+     "yeniyayla": "Yeniyayla"
     }
    },
    "karasu": {
