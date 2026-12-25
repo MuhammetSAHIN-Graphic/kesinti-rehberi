@@ -16269,7 +16269,9 @@
      "demirciler-merkez": "Demırcıler (Merkez)",
      "sirinsulhiye": "Şirinsulhiye",
      "karadenizliler": "Karadenizliler",
-     "yaylacik": "Yaylacık"
+     "yaylacik": "Yaylacık",
+     "hasanciklar": "Hasancıklar",
+     "ortaburun": "Ortaburun"
     }
    },
    "izmit": {
@@ -17361,7 +17363,9 @@
      "kizilcik": "Kızılcık",
      "otluoglu": "Otluoğlu",
      "camkoy": "Çamköy",
-     "cobanoglu": "Çobanoglu"
+     "cobanoglu": "Çobanoglu",
+     "esentepe": "Esentepe",
+     "nuhlar": "Nuhlar"
     }
    },
    "golyaka": {
@@ -17736,7 +17740,12 @@
      "seferler": "Seferler",
      "sunnet": "Sünnet",
      "umurlar": "Umurlar",
-     "yaprakli": "Yapraklı"
+     "yaprakli": "Yapraklı",
+     "alan": "Alan",
+     "alankoy": "Alanköy",
+     "ayvatlar": "Ayvatlar",
+     "bekirfakilar": "Bekirfakılar",
+     "okcular": "Okçular"
     }
    },
    "mengen": {
@@ -17822,7 +17831,9 @@
      "adakoy": "Adaköy",
      "civciler": "Civciler",
      "gurlar": "Gurlar",
-     "terziler": "Terziler"
+     "terziler": "Terziler",
+     "kadilar": "Kadılar",
+     "kupluce": "Küplüce"
     }
    },
    "merkez": {
@@ -18018,7 +18029,11 @@
      "meseci": "Meşeci",
      "yuvalca": "Yuvalca",
      "belkaraagac": "Belkaraağaç",
-     "tilkicek": "Tilkicek"
+     "tilkicek": "Tilkicek",
+     "ariklar": "Arıklar",
+     "duvenlik": "Düvenlik",
+     "ercek": "Ercek",
+     "gudukler": "Güdükler"
     }
    },
    "mudurnu": {
@@ -18465,7 +18480,9 @@
      "budaklar": "Budaklar",
      "buyukesence": "Büyükesence",
      "hasanbey": "Hasanbey",
-     "kucukesence": "Küçükesence"
+     "kucukesence": "Küçükesence",
+     "caykisla": "Çaykışla",
+     "seyhkoy": "Şeyhköy"
     }
    },
    "akyazi": {
@@ -18543,7 +18560,9 @@
      "dokurcun-cengeller": "Dokurcun Çengeller",
      "duzyazi": "Düzyazı",
      "avdullar": "Avdullar",
-     "tavsansuyu": "Tavşansuyu"
+     "tavsansuyu": "Tavşansuyu",
+     "dokurcun-kuloglu": "Dokurcun Kuloğlu",
+     "madenler": "Madenler"
     }
    },
    "ferizli": {
