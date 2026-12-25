@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T05:24",
+ "guncelleme": "2026-12-25T13:15",
  "kaynaklar": {
   "uludag": {
    "ad": "Uludağ EDAŞ",
@@ -12,7 +12,7 @@
    ],
    "basarili": false,
    "sayi": 357,
-   "zaman": "2026-12-25T05:24",
+   "zaman": "2026-12-25T13:15",
    "sonBasari": "2026-12-25T03:25",
    "yerel": true,
    "hata": "fetch failed"
@@ -31,7 +31,7 @@
    "yalnizSuren": true,
    "basarili": false,
    "sayi": 16,
-   "zaman": "2026-12-25T05:25",
+   "zaman": "2026-12-25T13:15",
    "sonBasari": "2026-12-25T03:25",
    "yerel": true,
    "hata": "fetch failed"
@@ -48,7 +48,7 @@
    ],
    "basarili": false,
    "sayi": 421,
-   "zaman": "2026-12-25T05:25",
+   "zaman": "2026-12-25T13:15",
    "sonBasari": "2026-12-25T03:25",
    "yerel": true,
    "hata": "fetch failed"
@@ -64,9 +64,9 @@
     "Trabzon"
    ],
    "basarili": true,
-   "sayi": 1046,
-   "zaman": "2026-12-25T05:25",
-   "sonBasari": "2026-12-25T05:25"
+   "sayi": 1064,
+   "zaman": "2026-12-25T13:15",
+   "sonBasari": "2026-12-25T13:15"
   },
   "aras": {
    "ad": "Aras EDAŞ",
@@ -82,7 +82,7 @@
    ],
    "basarili": false,
    "sayi": 200,
-   "zaman": "2026-12-25T05:25",
+   "zaman": "2026-12-25T13:16",
    "sonBasari": "2026-12-25T03:25",
    "yerel": true,
    "hata": "fetch failed"
@@ -97,9 +97,9 @@
     "Tunceli"
    ],
    "basarili": true,
-   "sayi": 876,
-   "zaman": "2026-12-25T05:25",
-   "sonBasari": "2026-12-25T05:25"
+   "sayi": 886,
+   "zaman": "2026-12-25T13:16",
+   "sonBasari": "2026-12-25T13:16"
   },
   "kayseri": {
    "ad": "Kayseri ve Civarı Elektrik (KCETAŞ)",
@@ -107,11 +107,10 @@
    "iller": [
     "Kayseri"
    ],
-   "basarili": false,
-   "sayi": 20,
-   "zaman": "2026-12-25T05:25",
-   "sonBasari": "2026-12-25T03:27",
-   "hata": "fetch failed"
+   "basarili": true,
+   "sayi": 18,
+   "zaman": "2026-12-25T13:16",
+   "sonBasari": "2026-12-25T13:16"
   },
   "sedas": {
    "ad": "SEDAŞ",
@@ -123,9 +122,9 @@
     "Sakarya"
    ],
    "basarili": true,
-   "sayi": 213,
-   "zaman": "2026-12-25T05:26",
-   "sonBasari": "2026-12-25T05:26"
+   "sayi": 238,
+   "zaman": "2026-12-25T13:16",
+   "sonBasari": "2026-12-25T13:16"
   },
   "dicle": {
    "ad": "Dicle EDAŞ",
@@ -140,7 +139,7 @@
    ],
    "basarili": false,
    "sayi": 952,
-   "zaman": "2026-12-25T05:26",
+   "zaman": "2026-12-25T13:16",
    "sonBasari": "2026-12-25T03:25",
    "yerel": true,
    "hata": "fetch failed"
@@ -154,7 +153,7 @@
    ],
    "basarili": false,
    "sayi": 81,
-   "zaman": "2026-12-25T05:26",
+   "zaman": "2026-12-25T13:16",
    "sonBasari": "2026-12-25T03:26",
    "yerel": true,
    "hata": "fetch failed"
