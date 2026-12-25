@@ -7208,7 +7208,13 @@
      "cakmak": "Çakmak",
      "cayhan": "Çayhan",
      "goktome": "Göktöme",
-     "belkaya": "Belkaya"
+     "belkaya": "Belkaya",
+     "kutoren": "Kutören",
+     "bulgurluk": "Bulgurluk",
+     "hidirli": "Hıdırlı",
+     "burhaniye": "Burhaniye",
+     "melicek": "Melicek",
+     "tasagil": "Taşağıl"
     }
    },
    "selcuklu": {
@@ -7217,7 +7223,12 @@
      "asagipinarbasi": "Aşağıpınarbaşı",
      "buyukkayacik": "Büyükkayacık",
      "musalla-baglari": "Musalla Bağları",
-     "sille": "Sille"
+     "sille": "Sille",
+     "akincilar": "Akıncılar",
+     "aksemsettin": "Akşemsettin",
+     "erenkoy": "Erenköy",
+     "hanaybasi": "Hanaybaşı",
+     "mehmet-akif": "Mehmet Akif"
     }
    },
    "karatay": {
@@ -7233,7 +7244,8 @@
      "acidort": "Acıdort",
      "ismil": "İsmil",
      "karaaslan": "Karaaslan",
-     "selimsultan": "Selimsultan"
+     "selimsultan": "Selimsultan",
+     "akbas": "Akbaş"
     }
    },
    "altinekin": {
@@ -7339,6 +7351,13 @@
     "mahalleler": {
      "akcalar": "Akçalar",
      "kesecik": "Kesecik"
+    }
+   },
+   "aksehir": {
+    "ad": "Akşehir",
+    "mahalleler": {
+     "adsiz": "Adsız",
+     "karahuyuk": "Karahüyük"
     }
    }
   }
@@ -19567,7 +19586,8 @@
      "koyunlu": "Koyunlu",
      "kale": "Kale",
      "asagi-kayabasi": "Aşağı Kayabaşı",
-     "yukari-kayabasi": "Yukarı Kayabaşı"
+     "yukari-kayabasi": "Yukarı Kayabaşı",
+     "sahsuleyman": "Şahsüleyman"
     }
    },
    "camardi": {
@@ -19586,6 +19606,10 @@
      "eminlik": "Eminlik",
      "toraman": "Toraman"
     }
+   },
+   "halkapinar": {
+    "ad": "Halkapınar",
+    "mahalleler": {}
    }
   }
  }
