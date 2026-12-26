@@ -5782,7 +5782,23 @@
      "seyhhabil": "Şeyhhabil",
      "oymali": "Oymalı",
      "sigirtmac": "Sığırtmaç",
-     "istiklal": "İstiklal"
+     "istiklal": "İstiklal",
+     "akcalti": "Akçaltı",
+     "cerciler": "Çerçiler",
+     "bafracali": "Bafracalı",
+     "gunesli": "Güneşli",
+     "karacali": "Karacalı",
+     "kokluk": "Köklük",
+     "namazli": "Namazlı",
+     "omerli": "Ömerli",
+     "pasayazi": "Paşayazı",
+     "tatarli": "Tatarlı",
+     "ulukoy": "Uluköy",
+     "vakifkopru": "Vakıfköprü",
+     "yukariesenli": "Yukarıesenli",
+     "ahubaba": "Ahubaba",
+     "bolmecayiri": "Bölmeçayırı",
+     "akkuzulu": "Akkuzulu"
     }
    },
    "terme": {
@@ -6281,7 +6297,8 @@
      "kiranlik": "Kiranlık",
      "narlik": "Narlık",
      "sapa": "Sapa",
-     "tolamehmet": "Tolamehmet"
+     "tolamehmet": "Tolamehmet",
+     "omerbey": "Ömerbey"
     }
    },
    "iskilip": {
@@ -6381,7 +6398,9 @@
      "geykoca": "Geykoca",
      "hisarkavak": "Hisarkavak",
      "kozoren": "Kozören",
-     "kalecik": "Kalecik"
+     "kalecik": "Kalecik",
+     "figani": "Figani",
+     "koseeyup": "Köseeyüp"
     }
    },
    "dodurga": {
@@ -9587,7 +9606,21 @@
      "ciftlik": "Çiftlik",
      "yukaricavus": "Yukarıçavuş",
      "uckabaagac": "Üçkabaağaç",
-     "armutcuk": "Armutcuk"
+     "armutcuk": "Armutcuk",
+     "taban": "Taban",
+     "camoba": "Çamoba",
+     "karakoy": "Karaköy",
+     "gedikoba": "Gedikoba",
+     "saricayir": "Sarıçayır",
+     "seyvan": "Seyvan",
+     "yalioba": "Yalıoba",
+     "karasu": "Karasu",
+     "sogucak": "Soğucak",
+     "guzeloba": "Güzeloba",
+     "alanoba": "Alanoba",
+     "ballicay": "Ballıçay",
+     "cakir": "Çakır",
+     "cargan-oba": "Çargan Oba"
     }
    },
    "biga": {
@@ -20376,7 +20409,9 @@
      "yunuskent": "Yunuskent",
      "zembilli-ali-efendi": "Zembilli Ali Efendi",
      "suduragi": "Sudurağı",
-     "guldere": "Güldere"
+     "guldere": "Güldere",
+     "alacasuluk": "Alacasuluk",
+     "hacicelal": "Hacıcelal"
     }
    },
    "ayranci": {
@@ -20453,7 +20488,10 @@
      "basmakci": "Başmakçı",
      "bayagil": "Bayağıl",
      "eminlik": "Eminlik",
-     "toraman": "Toraman"
+     "toraman": "Toraman",
+     "cumhuriyet": "Cumhuriyet",
+     "ciftehan": "Çiftehan",
+     "guney": "Güney"
     }
    },
    "halkapinar": {
