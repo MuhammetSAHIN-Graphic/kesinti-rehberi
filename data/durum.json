@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T12:43",
+ "guncelleme": "2026-12-26T15:26",
  "kaynaklar": {
   "uludag": {
    "ad": "Uludağ EDAŞ",
@@ -10,12 +10,11 @@
     "Çanakkale",
     "Yalova"
    ],
-   "basarili": false,
-   "sayi": 434,
-   "zaman": "2026-12-26T12:43",
-   "sonBasari": "2026-12-26T11:45",
-   "yerel": true,
-   "hata": "fetch failed"
+   "basarili": true,
+   "sayi": 411,
+   "zaman": "2026-12-26T15:25",
+   "sonBasari": "2026-12-26T15:25",
+   "yerel": true
   },
   "meram": {
    "ad": "Meram EDAŞ",
@@ -29,12 +28,11 @@
     "Niğde"
    ],
    "yalnizSuren": true,
-   "basarili": false,
-   "sayi": 2,
-   "zaman": "2026-12-26T12:43",
-   "sonBasari": "2026-12-26T11:45",
-   "yerel": true,
-   "hata": "fetch failed"
+   "basarili": true,
+   "sayi": 46,
+   "zaman": "2026-12-26T15:25",
+   "sonBasari": "2026-12-26T15:25",
+   "yerel": true
   },
   "yedas": {
    "ad": "Yeşilırmak EDAŞ",
@@ -46,12 +44,11 @@
     "Samsun",
     "Sinop"
    ],
-   "basarili": false,
-   "sayi": 576,
-   "zaman": "2026-12-26T12:43",
-   "sonBasari": "2026-12-26T11:45",
-   "yerel": true,
-   "hata": "fetch failed"
+   "basarili": true,
+   "sayi": 541,
+   "zaman": "2026-12-26T15:25",
+   "sonBasari": "2026-12-26T15:25",
+   "yerel": true
   },
   "coruh": {
    "ad": "Çoruh EDAŞ",
@@ -65,8 +62,8 @@
    ],
    "basarili": true,
    "sayi": 1113,
-   "zaman": "2026-12-26T12:44",
-   "sonBasari": "2026-12-26T12:44"
+   "zaman": "2026-12-26T15:27",
+   "sonBasari": "2026-12-26T15:27"
   },
   "aras": {
    "ad": "Aras EDAŞ",
@@ -80,12 +77,11 @@
     "Iğdır",
     "Kars"
    ],
-   "basarili": false,
+   "basarili": true,
    "sayi": 200,
-   "zaman": "2026-12-26T12:44",
-   "sonBasari": "2026-12-26T11:45",
-   "yerel": true,
-   "hata": "fetch failed"
+   "zaman": "2026-12-26T15:25",
+   "sonBasari": "2026-12-26T15:25",
+   "yerel": true
   },
   "firat": {
    "ad": "Fırat EDAŞ",
@@ -98,8 +94,8 @@
    ],
    "basarili": true,
    "sayi": 926,
-   "zaman": "2026-12-26T12:44",
-   "sonBasari": "2026-12-26T12:44"
+   "zaman": "2026-12-26T15:27",
+   "sonBasari": "2026-12-26T15:27"
   },
   "kayseri": {
    "ad": "Kayseri ve Civarı Elektrik (KCETAŞ)",
@@ -109,8 +105,8 @@
    ],
    "basarili": true,
    "sayi": 15,
-   "zaman": "2026-12-26T12:44",
-   "sonBasari": "2026-12-26T12:44"
+   "zaman": "2026-12-26T15:27",
+   "sonBasari": "2026-12-26T15:27"
   },
   "sedas": {
    "ad": "SEDAŞ",
@@ -123,8 +119,8 @@
    ],
    "basarili": true,
    "sayi": 249,
-   "zaman": "2026-12-26T12:44",
-   "sonBasari": "2026-12-26T12:44"
+   "zaman": "2026-12-26T15:27",
+   "sonBasari": "2026-12-26T15:27"
   },
   "dicle": {
    "ad": "Dicle EDAŞ",
@@ -137,12 +133,11 @@
     "Şanlıurfa",
     "Şırnak"
    ],
-   "basarili": false,
-   "sayi": 935,
-   "zaman": "2026-12-26T12:44",
-   "sonBasari": "2026-12-26T11:45",
-   "yerel": true,
-   "hata": "fetch failed"
+   "basarili": true,
+   "sayi": 938,
+   "zaman": "2026-12-26T15:26",
+   "sonBasari": "2026-12-26T15:26",
+   "yerel": true
   },
   "akedas": {
    "ad": "Akedaş",
@@ -151,12 +146,11 @@
     "Adıyaman",
     "Kahramanmaraş"
    ],
-   "basarili": false,
+   "basarili": true,
    "sayi": 81,
-   "zaman": "2026-12-26T12:44",
-   "sonBasari": "2026-12-26T11:45",
-   "yerel": true,
-   "hata": "fetch failed"
+   "zaman": "2026-12-26T15:26",
+   "sonBasari": "2026-12-26T15:26",
+   "yerel": true
   }
  }
 }
