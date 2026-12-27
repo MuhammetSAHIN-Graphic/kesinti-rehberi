@@ -18657,7 +18657,12 @@
      "bekirfakilar": "Bekirfakılar",
      "okcular": "Okçular",
      "koybasi": "Köybaşı",
-     "saricalar": "Sarıcalar"
+     "saricalar": "Sarıcalar",
+     "dogruk": "Doğruk",
+     "ekinciler": "Ekinciler",
+     "mahdumlar": "Mahdumlar",
+     "nasuhlar": "Nasuhlar",
+     "yenikoy": "Yenıköy"
     }
    },
    "mengen": {
@@ -18745,7 +18750,8 @@
      "gurlar": "Gurlar",
      "terziler": "Terziler",
      "kadilar": "Kadılar",
-     "kupluce": "Küplüce"
+     "kupluce": "Küplüce",
+     "seferler": "Seferler"
     }
    },
    "merkez": {
@@ -18945,7 +18951,8 @@
      "ariklar": "Arıklar",
      "duvenlik": "Düvenlik",
      "ercek": "Ercek",
-     "gudukler": "Güdükler"
+     "gudukler": "Güdükler",
+     "kolkoy-yaylasi": "Kolköy Yaylası"
     }
    },
    "mudurnu": {
@@ -19205,7 +19212,8 @@
      "saglik": "Sağlık",
      "tavsansuyu": "Tavşansuyu",
      "ova": "Ova",
-     "yeni": "Yeni"
+     "yeni": "Yeni",
+     "samutlar": "Samutlar"
     }
    }
   }
@@ -20573,6 +20581,18 @@
      "esentepe": "Esentepe",
      "zafer": "Zafer"
     }
+   },
+   "sultanhani": {
+    "ad": "Sultanhanı",
+    "mahalleler": {
+     "cumhuriyet": "Cumhuriyet",
+     "gazi": "Gazi",
+     "istikamet": "İstikamet",
+     "koyuncu": "Koyuncu",
+     "selcuk": "Selçuk",
+     "turkistan": "Türkistan",
+     "zafer": "Zafer"
+    }
    }
   }
  },
@@ -20638,7 +20658,9 @@
      "balkusan": "Balkusan",
      "gokcekent": "Gökçekent",
      "gokceseki": "Gökçeseki",
-     "sarivadi": "Sarıvadi"
+     "sarivadi": "Sarıvadi",
+     "sandikli": "Sandıklı",
+     "seyran": "Seyran"
     }
    },
    "sariveliler": {
