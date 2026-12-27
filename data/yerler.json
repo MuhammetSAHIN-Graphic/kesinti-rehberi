@@ -3903,7 +3903,10 @@
      "hayvan-urunleri-osb": "Hayvan Ürünleri Osb",
      "yeni-baglar": "Yeni Bağlar",
      "cipkoy": "Cipköy",
-     "uzuntarla": "Uzuntarla"
+     "uzuntarla": "Uzuntarla",
+     "sultanusagi": "Sultanuşağı",
+     "gunbagi": "Günbağı",
+     "karaali": "Karaali"
     }
    },
    "palu": {
@@ -4247,7 +4250,12 @@
      "akdemir": "Akdemir",
      "iclikaval": "İçlikaval",
      "sahindere": "Şahindere",
-     "cumhuriyet": "Cumhuriyet"
+     "cumhuriyet": "Cumhuriyet",
+     "kayabeyli": "Kayabeyli",
+     "demirlibahce": "Demirlibahçe",
+     "duguntepe": "Düğüntepe",
+     "karagedik": "Karagedik",
+     "sefkat": "Şefkat"
     }
    },
    "maden": {
