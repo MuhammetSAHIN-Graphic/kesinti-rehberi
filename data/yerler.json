@@ -7417,7 +7417,9 @@
      "camiiatik": "Camiiatik",
      "argithani": "Argıthanı",
      "gokceyurt": "Gökçeyurt",
-     "orhaniye": "Orhaniye"
+     "orhaniye": "Orhaniye",
+     "behlulbey": "Behlülbey",
+     "ilica": "Ilıca"
     }
    },
    "eregli": {
@@ -7435,7 +7437,8 @@
      "hidirli": "Hıdırlı",
      "burhaniye": "Burhaniye",
      "melicek": "Melicek",
-     "tasagil": "Taşağıl"
+     "tasagil": "Taşağıl",
+     "toros": "Toros"
     }
    },
    "selcuklu": {
@@ -7451,7 +7454,10 @@
      "hanaybasi": "Hanaybaşı",
      "mehmet-akif": "Mehmet Akif",
      "esenler": "Esenler",
-     "bedir": "Bedir"
+     "bedir": "Bedir",
+     "horozluhan": "Horozluhan",
+     "sancak": "Sancak",
+     "selahaddini-eyyubi": "Selahaddini Eyyubi"
     }
    },
    "karatay": {
@@ -7522,7 +7528,18 @@
      "kayi": "Kayı",
      "koprubasi": "Köprübaşı",
      "kusca": "Kuşça",
-     "yeniceoba": "Yeniceoba"
+     "yeniceoba": "Yeniceoba",
+     "beyliova": "Beyliova",
+     "bogrudelik": "Böğrüdelik",
+     "kelhasan": "Kelhasan",
+     "korkmazlar": "Korkmazlar",
+     "turanlar": "Turanlar",
+     "zaferiye": "Zaferiye",
+     "cumhuriyet": "Cumhuriyet",
+     "golyazi": "Gölyazı",
+     "kocatepe": "Kocatepe",
+     "yeniyayla": "Yeniyayla",
+     "yesiloz": "Yeşilöz"
     }
    },
    "kadinhani": {
@@ -7584,7 +7601,13 @@
     "ad": "Seydişehir",
     "mahalleler": {
      "akcalar": "Akçalar",
-     "kesecik": "Kesecik"
+     "kesecik": "Kesecik",
+     "ulukapi": "Ulukapı",
+     "bahcelievler": "Bahçelievler",
+     "gokcehuyuk": "Gökçehüyük",
+     "karabulak": "Karabulak",
+     "tarasci": "Taraşcı",
+     "haciseyitali": "Hacıseyitali"
     }
    },
    "aksehir": {
@@ -7594,7 +7617,10 @@
      "karahuyuk": "Karahüyük",
      "anit": "Anıt",
      "ortakoy": "Ortaköy",
-     "tipikoy": "Tipiköy"
+     "tipikoy": "Tipiköy",
+     "golcayir": "Gölçayır",
+     "reis": "Reis",
+     "selcuk": "Selçuk"
     }
    },
    "halkapinar": {
@@ -20388,7 +20414,14 @@
     "mahalleler": {
      "acioz": "Acıöz",
      "kucukburunagil": "Küçükburunağıl",
-     "yenice": "Yenice"
+     "yenice": "Yenice",
+     "bahcelievler": "Bahçelievler",
+     "esentepe": "Esentepe",
+     "orta": "Orta",
+     "yeni": "Yeni",
+     "kiran": "Kıran",
+     "kurugol": "Kurugöl",
+     "obruk": "Obruk"
     }
    }
   }
@@ -20445,7 +20478,9 @@
      "yesilyurt": "Yeşilyurt",
      "yunus-emre": "Yunus Emre",
      "resadiye": "Reşadiye",
-     "sarikaraman": "Sarıkaraman"
+     "sarikaraman": "Sarıkaraman",
+     "esentepe": "Esentepe",
+     "zafer": "Zafer"
     }
    }
   }
@@ -20477,18 +20512,34 @@
      "suduragi": "Sudurağı",
      "guldere": "Güldere",
      "alacasuluk": "Alacasuluk",
-     "hacicelal": "Hacıcelal"
+     "hacicelal": "Hacıcelal",
+     "aliaga": "Aliağa",
+     "ataturk": "Atatürk",
+     "tasmescit": "Taşmescit",
+     "kizillaragini": "Kızıllarağını",
+     "taskale": "Taşkale"
     }
    },
    "ayranci": {
     "ad": "Ayrancı",
-    "mahalleler": {}
+    "mahalleler": {
+     "dede": "Dede",
+     "guneydagi": "Güneydağı",
+     "divle": "Divle"
+    }
    },
    "ermenek": {
     "ad": "Ermenek",
     "mahalleler": {
      "cami": "Cami",
      "guneyyurt": "Güneyyurt"
+    }
+   },
+   "sariveliler": {
+    "ad": "Sarıveliler",
+    "mahalleler": {
+     "adiller": "Adiller",
+     "mencek": "Mençek"
     }
    }
   }
@@ -20537,7 +20588,9 @@
      "ovacik": "Ovacık",
      "pinarcik": "Pınarcık",
      "yaylayolu": "Yaylayolu",
-     "yildiztepe": "Yıldıztepe"
+     "yildiztepe": "Yıldıztepe",
+     "fertek": "Fertek",
+     "sarikopru": "Sarıköprü"
     }
    },
    "camardi": {
@@ -20557,7 +20610,10 @@
      "toraman": "Toraman",
      "cumhuriyet": "Cumhuriyet",
      "ciftehan": "Çiftehan",
-     "guney": "Güney"
+     "guney": "Güney",
+     "alpagut": "Alpağut",
+     "tepekoy": "Tepeköy",
+     "kemalpasa": "Kemalpaşa"
     }
    },
    "halkapinar": {
