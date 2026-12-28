@@ -1159,7 +1159,8 @@
      "sularbasi": "Sularbaşı",
      "tasgecit": "Taşgeçit",
      "merkez": "Merkez",
-     "bahcecik": "Bahçecik"
+     "bahcecik": "Bahçecik",
+     "erikli": "Erikli"
     }
    },
    "ortahisar": {
@@ -1363,7 +1364,8 @@
      "tasocagi": "Taşocağı",
      "gurgendag": "Gürgendağ",
      "tepecik": "Tepecik",
-     "yeni": "Yeni"
+     "yeni": "Yeni",
+     "cevizlik": "Cevizlik"
     }
    },
    "macka": {
@@ -1503,7 +1505,8 @@
      "ortakoy": "Ortaköy",
      "yokusbasi": "Yokuşbaşı",
      "yesilkoy": "Yeşilköy",
-     "orta": "Orta"
+     "orta": "Orta",
+     "oylum": "Oylum"
     }
    },
    "vakfikebir": {
@@ -17273,7 +17276,8 @@
      "emek": "Emek",
      "sultan-orhan": "Sultan Orhan",
      "baglarbasi": "Bağlarbaşı",
-     "guzeller": "Güzeller"
+     "guzeller": "Güzeller",
+     "bayramoglu": "Bayramoğlu"
     }
    },
    "golcuk": {
@@ -18268,7 +18272,13 @@
      "nuhlar": "Nuhlar",
      "akpinar": "Akpınar",
      "dedeler": "Dedeler",
-     "sogukpinar": "Soğukpınar"
+     "sogukpinar": "Soğukpınar",
+     "afanoglu": "Afanoglu",
+     "aynali": "Aynalı",
+     "corak": "Çorak",
+     "kaymakci": "Kaymakçı",
+     "ova": "Ova",
+     "yeni-aynali": "Yeni Aynalı"
     }
    },
    "golyaka": {
@@ -18526,7 +18536,8 @@
      "ortanca": "Ortanca",
      "karatavuk": "Karatavuk",
      "orhangazi": "Orhangazi",
-     "arabaci": "Arabacı"
+     "arabaci": "Arabacı",
+     "yali": "Yalı"
     }
    },
    "cumayeri": {
@@ -19065,7 +19076,8 @@
      "karaahmetler": "Karaahmetler",
      "karapinar": "Karapınar",
      "pirler": "Pirler",
-     "saricalar": "Sarıcalar"
+     "saricalar": "Sarıcalar",
+     "musalla": "Musalla"
     }
    },
    "gerede": {
@@ -19417,7 +19429,8 @@
      "caybasi-fuadiye": "Çaybaşı Fuadiye",
      "hacikoy": "Hacıköy",
      "mollakoy": "Mollaköy",
-     "tuapsalar": "Tuapsalar"
+     "tuapsalar": "Tuapsalar",
+     "sukriye": "Şükriye"
     }
    },
    "akyazi": {
@@ -19497,7 +19510,8 @@
      "avdullar": "Avdullar",
      "tavsansuyu": "Tavşansuyu",
      "dokurcun-kuloglu": "Dokurcun Kuloğlu",
-     "madenler": "Madenler"
+     "madenler": "Madenler",
+     "yahyali": "Yahyalı"
     }
    },
    "ferizli": {
@@ -20316,7 +20330,8 @@
      "konacik": "Konacık",
      "resuller": "Resuller",
      "tasligecit": "Taşlıgeçit",
-     "ucoluk": "Üçoluk"
+     "ucoluk": "Üçoluk",
+     "bakirli": "Bakırlı"
     }
    },
    "pamukova": {
