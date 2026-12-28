@@ -5292,7 +5292,8 @@
      "cevizli": "Cevizli",
      "golbasi": "Gölbaşı",
      "camliyamac": "Çamlıyamaç",
-     "caybasi": "Çaybaşı"
+     "caybasi": "Çaybaşı",
+     "ulubag": "Ulubağ"
     }
    },
    "horasan": {
@@ -19569,7 +19570,8 @@
      "hacikoy": "Hacıköy",
      "mollakoy": "Mollaköy",
      "tuapsalar": "Tuapsalar",
-     "sukriye": "Şükriye"
+     "sukriye": "Şükriye",
+     "karacomaklar": "Karaçomaklar"
     }
    },
    "akyazi": {
@@ -20641,7 +20643,8 @@
      "kervansaray": "Kervansaray",
      "asagi-koy": "Aşağı Köy",
      "ecikagil": "Ecikağıl",
-     "saraycik": "Saraycık"
+     "saraycik": "Saraycık",
+     "asikpasa": "Aşıkpaşa"
     }
    },
    "kaman": {
@@ -20715,7 +20718,10 @@
      "hasas": "Hasas",
      "coglaki": "Coğlaki",
      "hurriyet": "Hürriyet",
-     "akcakent": "Akçakent"
+     "akcakent": "Akçakent",
+     "buyuk-bolcek": "Büyük Bölcek",
+     "sanayi": "Sanayi",
+     "yenimahalle": "Yenimahalle"
     }
    },
    "guzelyurt": {
