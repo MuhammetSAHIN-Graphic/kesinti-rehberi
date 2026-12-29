@@ -7526,7 +7526,9 @@
    "urgup": {
     "ad": "Ürgüp",
     "mahalleler": {
-     "yesiloz": "Yeşilöz"
+     "yesiloz": "Yeşilöz",
+     "cumhuriyet": "Cumhuriyet",
+     "temenni": "Temenni"
     }
    }
   }
