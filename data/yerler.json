@@ -5270,7 +5270,12 @@
      "tuzla": "Tuzla",
      "doruklu": "Doruklu",
      "oztas": "Öztaş",
-     "aktas-mahalleri": "Aktaş Mahalleri"
+     "aktas-mahalleri": "Aktaş Mahalleri",
+     "ziyaretci": "Ziyaretçi",
+     "kirmali": "Kırmalı",
+     "kazandere": "Kazandere",
+     "peylirli": "Peylirli",
+     "meydanlar": "Meydanlar"
     }
    },
    "tekman": {
@@ -20933,7 +20938,10 @@
      "urgan": "Urgan",
      "kayapinar": "Kayapınar",
      "pamukdere": "Pamukdere",
-     "gocer": "Göçer"
+     "gocer": "Göçer",
+     "seyh-samil": "Şeyh Şamil",
+     "sumer": "Sümer",
+     "goztepe": "Göztepe"
     }
    },
    "ayranci": {
