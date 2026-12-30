@@ -2459,7 +2459,8 @@
      "burunucu": "Burunucu",
      "samuguney": "Samugüney",
      "talipli": "Talipli",
-     "sanayii": "Sanayii"
+     "sanayii": "Sanayii",
+     "guzelyali": "Güzelyalı"
     }
    },
    "piraziz": {
@@ -18413,7 +18414,8 @@
      "dokuz": "Dokuz",
      "haciyeri": "Hacıyeri",
      "kirseyani": "Kırseyanı",
-     "saban": "Saban"
+     "saban": "Saban",
+     "hocatman": "Hocatman"
     }
    },
    "merkez": {
@@ -18559,7 +18561,8 @@
      "corak": "Çorak",
      "kaymakci": "Kaymakçı",
      "ova": "Ova",
-     "yeni-aynali": "Yeni Aynalı"
+     "yeni-aynali": "Yeni Aynalı",
+     "ova-yeni-aynali": "Ova-Yeni Aynalı"
     }
    },
    "golyaka": {
@@ -19244,7 +19247,10 @@
      "duvenlik": "Düvenlik",
      "ercek": "Ercek",
      "gudukler": "Güdükler",
-     "kolkoy-yaylasi": "Kolköy Yaylası"
+     "kolkoy-yaylasi": "Kolköy Yaylası",
+     "ahmetler": "Ahmetler",
+     "kahyalar": "Kâhyalar",
+     "tatlar": "Tatlar"
     }
    },
    "mudurnu": {
@@ -19437,7 +19443,9 @@
      "seyfe": "Seyfe",
      "yaman": "Yaman",
      "zeyneller": "Zeyneller",
-     "cavuslar": "Çavuşlar"
+     "cavuslar": "Çavuşlar",
+     "kocumlar": "Koçumlar",
+     "dikmen": "Dikmen"
     }
    },
    "dortdivan": {
@@ -19476,7 +19484,9 @@
      "yukari": "Yukarı",
      "merkez": "Merkez",
      "yukarikuldan": "Yukarıkuldan",
-     "hamzalar": "Hamzalar"
+     "hamzalar": "Hamzalar",
+     "kemaller": "Kemaller",
+     "nallar": "Nallar"
     }
    },
    "seben": {
