@@ -17507,7 +17507,11 @@
      "calca": "Çalca",
      "cavuslu": "Çavuşlu",
      "tatarahmet": "Tatarahmet",
-     "terziler": "Terziler"
+     "terziler": "Terziler",
+     "m-alipasa": "M. Alipaşa",
+     "alihocalar": "Alihocalar",
+     "orhan": "Orhan",
+     "topcular": "Topçular"
     }
    },
    "gebze": {
@@ -18134,7 +18138,9 @@
      "dongel": "Döngel",
      "aksigin": "Aksığın",
      "karsiyaka": "Karşıyaka",
-     "korfez": "Körfez"
+     "korfez": "Körfez",
+     "vezirciftligi": "Vezirçiftliği",
+     "muncurlu-mucavir": "Muncurlu Mücavır"
     }
    },
    "cayirova": {
@@ -19250,7 +19256,9 @@
      "kolkoy-yaylasi": "Kolköy Yaylası",
      "ahmetler": "Ahmetler",
      "kahyalar": "Kâhyalar",
-     "tatlar": "Tatlar"
+     "tatlar": "Tatlar",
+     "sandallar": "Sandallar",
+     "seyit": "Seyit"
     }
    },
    "mudurnu": {
@@ -19445,7 +19453,8 @@
      "zeyneller": "Zeyneller",
      "cavuslar": "Çavuşlar",
      "kocumlar": "Koçumlar",
-     "dikmen": "Dikmen"
+     "dikmen": "Dikmen",
+     "afatlar": "Afatlar"
     }
    },
    "dortdivan": {
@@ -19545,7 +19554,16 @@
      "hanli-sakarya": "Hanlı Sakarya",
      "mollakoy": "Mollaköy",
      "kislacay": "Kıslaçay",
-     "adliye": "Adliye"
+     "adliye": "Adliye",
+     "bogazkoy": "Boğazköy",
+     "caybasiyenikoy": "Çaybaşıyeniköy",
+     "cinardibi": "Çınardibi",
+     "hacikoy": "Hacıköy",
+     "kemaliye": "Kemaliye",
+     "kumbasi": "Kumbaşı",
+     "sukriye": "Sükrıye",
+     "tuapsalar": "Tuapsalar",
+     "semerciler": "Semerciler"
     }
    },
    "sogutlu": {
@@ -19598,7 +19616,9 @@
      "meseli": "Meselı",
      "resadiye": "Reşadiye",
      "selahiye": "Selahiye",
-     "yukariderekoy": "Yukarıdereköy"
+     "yukariderekoy": "Yukarıdereköy",
+     "arifbey": "Arıfbey",
+     "esme": "Esme"
     }
    },
    "geyve": {
@@ -19633,7 +19653,8 @@
      "adliye": "Adlıye",
      "ahmediye": "Ahmediye",
      "karacam": "Karaçam",
-     "ilica": "Ilıca"
+     "ilica": "Ilıca",
+     "ilimbey": "Ilımbey"
     }
    },
    "sapanca": {
