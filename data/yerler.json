@@ -7711,7 +7711,10 @@
      "demirci": "Demirci",
      "esentepe": "Esentepe",
      "namik-kemal": "Namık Kemal",
-     "yeni": "Yeni"
+     "yeni": "Yeni",
+     "bozkir": "Bozkır",
+     "gokturk": "Göktürk",
+     "yazihuyuk": "Yazıhüyük"
     }
    },
    "acigol": {
@@ -7738,7 +7741,14 @@
     "mahalleler": {
      "yesiloz": "Yeşilöz",
      "cumhuriyet": "Cumhuriyet",
-     "temenni": "Temenni"
+     "temenni": "Temenni",
+     "duayeri": "Duayeri",
+     "bahcelievler": "Bahçelievler",
+     "esentepe": "Esentepe",
+     "eski": "Eski",
+     "yeni": "Yeni",
+     "ortahisar": "Ortahisar",
+     "kavaklionu": "Kavaklıönü"
     }
    }
   }
@@ -7974,7 +7984,8 @@
      "alavardi": "Alavardı",
      "havzan": "Havzan",
      "boruktolu": "Boruktolu",
-     "comakli": "Çomaklı"
+     "comakli": "Çomaklı",
+     "kovanagzi": "Kovanağzı"
     }
    },
    "yunak": {
@@ -8962,7 +8973,8 @@
      "necip": "Necip",
      "kiziksa": "Kızıksa",
      "erecek": "Erecek",
-     "irsadiye": "İrşadiye"
+     "irsadiye": "İrşadiye",
+     "derekoy": "Dereköy"
     }
    },
    "gomec": {
@@ -9071,7 +9083,8 @@
      "celtikci": "Çeltikçi",
      "asagiyapici": "Aşağıyapıcı",
      "belkis": "Belkıs",
-     "yukariyapici": "Yukarıyapıcı"
+     "yukariyapici": "Yukarıyapıcı",
+     "narli": "Narlı"
     }
    },
    "ivrindi": {
@@ -9346,7 +9359,8 @@
      "esentepe": "Esentepe",
      "yeni": "Yeni",
      "tuzla": "Tuzla",
-     "sinanbey": "Sinanbey"
+     "sinanbey": "Sinanbey",
+     "asagiballik": "Aşağıballık"
     }
    },
    "kestel": {
@@ -9484,7 +9498,8 @@
      "resadiye": "Reşadiye",
      "ulucami": "Ulucami",
      "marmaracik": "Marmaracık",
-     "cayirli": "Çayırlı"
+     "cayirli": "Çayırlı",
+     "mentese": "Menteşe"
     }
    },
    "karacabey": {
@@ -10388,7 +10403,9 @@
      "sarisogut": "Sarısöğüt",
      "belen": "Belen",
      "yaylacik": "Yaylacık",
-     "koseler": "Köseler"
+     "koseler": "Köseler",
+     "akkoy": "Akköy",
+     "koruktasi": "Körüktaşı"
     }
    },
    "merkez": {
@@ -10516,7 +10533,8 @@
      "doga": "Doğa",
      "damlar": "Damlar",
      "burhanli": "Burhanlı",
-     "sutluce": "Sütlüce"
+     "sutluce": "Sütlüce",
+     "cevizli": "Cevizli"
     }
    },
    "eceabat": {
@@ -21302,7 +21320,8 @@
    "cicekdagi": {
     "ad": "Çiçekdağı",
     "mahalleler": {
-     "fevzi-cakmak": "Fevzi Çakmak"
+     "fevzi-cakmak": "Fevzi Çakmak",
+     "yeni": "Yeni"
     }
    },
    "mucur": {
