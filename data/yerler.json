@@ -7748,7 +7748,8 @@
      "eski": "Eski",
      "yeni": "Yeni",
      "ortahisar": "Ortahisar",
-     "kavaklionu": "Kavaklıönü"
+     "kavaklionu": "Kavaklıönü",
+     "aksalur-agcasar": "Aksalur Ağcaşar"
     }
    }
   }
@@ -18025,7 +18026,8 @@
      "sultan-orhan": "Sultan Orhan",
      "baglarbasi": "Bağlarbaşı",
      "guzeller": "Güzeller",
-     "bayramoglu": "Bayramoğlu"
+     "bayramoglu": "Bayramoğlu",
+     "sirasogutler": "Sırasöğütler"
     }
    },
    "golcuk": {
@@ -18715,7 +18717,10 @@
      "akcaova": "Akçaova",
      "akinci": "Akıncı",
      "avdan": "Avdan",
-     "yagcilar": "Yağcılar"
+     "yagcilar": "Yağcılar",
+     "balaban": "Balaban",
+     "hediyeli": "Hediyeli",
+     "merkez-erikli": "Merkez Erikli"
     }
    },
    "karamursel": {
@@ -18747,7 +18752,8 @@
      "kadriye": "Kadriye",
      "tahtali": "Tahtalı",
      "dogantepe": "Dogantepe",
-     "karatepe": "Karatepe"
+     "karatepe": "Karatepe",
+     "camcukur": "Çamçukur"
     }
    },
    "darica": {
@@ -18798,7 +18804,9 @@
      "kaynarca": "Kaynarca",
      "suverler": "Süverler",
      "ibnisina": "İbnisina",
-     "sirripasa": "Sırrıpaşa"
+     "sirripasa": "Sırrıpaşa",
+     "dumlupinar": "Dumlupınar",
+     "yavuz-sultan": "Yavuz Sultan"
     }
    },
    "korfez": {
@@ -18890,7 +18898,9 @@
      "haciyeri": "Hacıyeri",
      "kirseyani": "Kırseyanı",
      "saban": "Saban",
-     "hocatman": "Hocatman"
+     "hocatman": "Hocatman",
+     "cirnik": "Çırnık",
+     "mehmetkoy": "Mehmetköy"
     }
    },
    "merkez": {
@@ -19052,7 +19062,12 @@
      "saziye": "Şaziye",
      "topcular": "Topçular",
      "ucyol": "Üçyol",
-     "yamali": "Yamalı"
+     "yamali": "Yamalı",
+     "istilli": "İstilli",
+     "mamure": "Mamure",
+     "golormani": "Gölormanı",
+     "nusret-yilmaz": "Nusret Yılmaz",
+     "depo": "Depo"
     }
    },
    "golyaka": {
@@ -19742,7 +19757,10 @@
      "kahyalar": "Kâhyalar",
      "tatlar": "Tatlar",
      "sandallar": "Sandallar",
-     "seyit": "Seyit"
+     "seyit": "Seyit",
+     "comlekciler": "Çömlekçiler",
+     "hallar": "Hallar",
+     "yayla": "Yayla"
     }
    },
    "mudurnu": {
@@ -20138,7 +20156,8 @@
      "ahmediye": "Ahmediye",
      "karacam": "Karaçam",
      "ilica": "Ilıca",
-     "ilimbey": "Ilımbey"
+     "ilimbey": "Ilımbey",
+     "kamisli": "Kamışlı"
     }
    },
    "sapanca": {

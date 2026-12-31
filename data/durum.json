@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T22:26",
+ "guncelleme": "2027-01-01T01:26",
  "kaynaklar": {
   "uludag": {
    "ad": "Uludağ EDAŞ",
@@ -12,8 +12,8 @@
    ],
    "basarili": true,
    "sayi": 271,
-   "zaman": "2026-12-31T22:25",
-   "sonBasari": "2026-12-31T22:25",
+   "zaman": "2027-01-01T01:25",
+   "sonBasari": "2027-01-01T01:25",
    "yerel": true
   },
   "meram": {
@@ -29,9 +29,9 @@
    ],
    "yalnizSuren": true,
    "basarili": true,
-   "sayi": 8,
-   "zaman": "2026-12-31T22:25",
-   "sonBasari": "2026-12-31T22:25",
+   "sayi": 3,
+   "zaman": "2027-01-01T01:25",
+   "sonBasari": "2027-01-01T01:25",
    "yerel": true
   },
   "yedas": {
@@ -46,8 +46,8 @@
    ],
    "basarili": true,
    "sayi": 378,
-   "zaman": "2026-12-31T22:25",
-   "sonBasari": "2026-12-31T22:25",
+   "zaman": "2027-01-01T01:25",
+   "sonBasari": "2027-01-01T01:25",
    "yerel": true
   },
   "coruh": {
@@ -62,8 +62,8 @@
    ],
    "basarili": true,
    "sayi": 1306,
-   "zaman": "2026-12-31T22:27",
-   "sonBasari": "2026-12-31T22:27"
+   "zaman": "2027-01-01T01:27",
+   "sonBasari": "2027-01-01T01:27"
   },
   "aras": {
    "ad": "Aras EDAŞ",
@@ -79,8 +79,8 @@
    ],
    "basarili": true,
    "sayi": 200,
-   "zaman": "2026-12-31T22:25",
-   "sonBasari": "2026-12-31T22:25",
+   "zaman": "2027-01-01T01:26",
+   "sonBasari": "2027-01-01T01:26",
    "yerel": true
   },
   "firat": {
@@ -94,8 +94,8 @@
    ],
    "basarili": true,
    "sayi": 1066,
-   "zaman": "2026-12-31T22:27",
-   "sonBasari": "2026-12-31T22:27"
+   "zaman": "2027-01-01T01:27",
+   "sonBasari": "2027-01-01T01:27"
   },
   "kayseri": {
    "ad": "Kayseri ve Civarı Elektrik (KCETAŞ)",
@@ -104,9 +104,9 @@
     "Kayseri"
    ],
    "basarili": true,
-   "sayi": 11,
-   "zaman": "2026-12-31T22:27",
-   "sonBasari": "2026-12-31T22:27"
+   "sayi": 0,
+   "zaman": "2027-01-01T01:27",
+   "sonBasari": "2027-01-01T01:27"
   },
   "sedas": {
    "ad": "SEDAŞ",
@@ -118,9 +118,9 @@
     "Sakarya"
    ],
    "basarili": true,
-   "sayi": 80,
-   "zaman": "2026-12-31T22:27",
-   "sonBasari": "2026-12-31T22:27"
+   "sayi": 117,
+   "zaman": "2027-01-01T01:27",
+   "sonBasari": "2027-01-01T01:27"
   },
   "dicle": {
    "ad": "Dicle EDAŞ",
@@ -135,8 +135,8 @@
    ],
    "basarili": true,
    "sayi": 926,
-   "zaman": "2026-12-31T22:25",
-   "sonBasari": "2026-12-31T22:25",
+   "zaman": "2027-01-01T01:26",
+   "sonBasari": "2027-01-01T01:26",
    "yerel": true
   },
   "akedas": {
@@ -148,8 +148,8 @@
    ],
    "basarili": true,
    "sayi": 2,
-   "zaman": "2026-12-31T22:26",
-   "sonBasari": "2026-12-31T22:26",
+   "zaman": "2027-01-01T01:26",
+   "sonBasari": "2027-01-01T01:26",
    "yerel": true
   }
  }
