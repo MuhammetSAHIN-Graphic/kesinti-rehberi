@@ -7962,7 +7962,9 @@
    "kadinhani": {
     "ad": "Kadınhanı",
     "mahalleler": {
-     "kolukisa-beratli": "Kolukısa Beratlı"
+     "kolukisa-beratli": "Kolukısa Beratlı",
+     "kolukisa-mescit": "Kolukısa Mescit",
+     "kurthasanli": "Kurthasanlı"
     }
    },
    "sarayonu": {
@@ -21508,7 +21510,8 @@
      "yavuz-selim": "Yavuz Selim",
      "yavuz-sultan-selim": "Yavuz Sultan Selim",
      "yeni-cami": "Yeni Cami",
-     "taspinar": "Taşpınar"
+     "taspinar": "Taşpınar",
+     "tacin": "Tacin"
     }
    },
    "guzelyurt": {
@@ -21638,7 +21641,9 @@
    },
    "basyayla": {
     "ad": "Başyayla",
-    "mahalleler": {}
+    "mahalleler": {
+     "baskoy": "Başköy"
+    }
    },
    "hadim": {
     "ad": "Hadim",
@@ -21672,7 +21677,10 @@
      "saray": "Saray",
      "bahceli": "Bahçeli",
      "kemerhisar": "Kemerhisar",
-     "ahmet-kuddusi": "Ahmet Kuddusi"
+     "ahmet-kuddusi": "Ahmet Kuddusi",
+     "seker": "Şeker",
+     "tepe": "Tepe",
+     "seslikaya": "Seslikaya"
     }
    },
    "merkez": {
