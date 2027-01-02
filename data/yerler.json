@@ -4908,7 +4908,8 @@
      "gulpinar": "Gülpınar",
      "bezirhane-cilli": "Bezirhane Çilli",
      "koprukoy": "Köprüköy",
-     "karaagac-mahllesi": "Karaağaç Mahllesi"
+     "karaagac-mahllesi": "Karaağaç Mahllesi",
+     "calpala-osb": "Çalpala Osb"
     }
    },
    "karakoyunlu": {
@@ -5505,7 +5506,8 @@
      "cay": "Çay",
      "hurriyet": "Hürriyet",
      "kurtulus": "Kurtuluş",
-     "pinar": "Pınar"
+     "pinar": "Pınar",
+     "cayleyik": "Çayleyik"
     }
    },
    "vezirkopru": {
@@ -5808,7 +5810,9 @@
      "asagiavdan": "Aşağıavdan",
      "candir": "Çandır",
      "ilyaskoy": "İlyasköy",
-     "rasathane": "Rasathane"
+     "rasathane": "Rasathane",
+     "yenidogan": "Yenidoğan",
+     "hurriyet": "Hürriyet"
     }
    },
    "kavak": {
@@ -7662,7 +7666,9 @@
      "baglarbasi": "Bağlarbaşı",
      "orta": "Orta",
      "mahmat": "Mahmat",
-     "alaaddin": "Alaaddin"
+     "alaaddin": "Alaaddin",
+     "bahcelievler": "Bahçelievler",
+     "karaseki": "Karaseki"
     }
    },
    "merkez": {
@@ -7781,7 +7787,8 @@
      "hotamis": "Hotamış",
      "akcayazi": "Akçayazı",
      "ortaoba": "Ortaoba",
-     "sazlipinar": "Sazlıpınar"
+     "sazlipinar": "Sazlıpınar",
+     "kesmez": "Kesmez"
     }
    },
    "ilgin": {
@@ -7986,7 +7993,8 @@
      "karkin": "Karkın",
      "okcu": "Okçu",
      "izzetbey": "İzzetbey",
-     "alibeyhuyugu": "Alibeyhüyüğü"
+     "alibeyhuyugu": "Alibeyhüyüğü",
+     "gokhuyuk": "Gökhüyük"
     }
    },
    "meram": {
@@ -8059,7 +8067,8 @@
      "selcuk": "Selçuk",
      "yarenler": "Yarenler",
      "istasyon": "İstasyon",
-     "gazi": "Gazi"
+     "gazi": "Gazi",
+     "sogutlu": "Söğütlü"
     }
    },
    "halkapinar": {
@@ -12932,7 +12941,10 @@
      "erikyazi": "Erikyazı",
      "karacalar": "Karacalar",
      "asagiveysi": "Aşağıveysi",
-     "beypinar": "Beypınar"
+     "beypinar": "Beypınar",
+     "cigdemli": "Çiğdemli",
+     "taspinar": "Taşpınar",
+     "unal": "Ünal"
     }
    },
    "cungus": {
@@ -21700,7 +21712,8 @@
      "yesilova": "Yeşilova",
      "kumluca": "Kumluca",
      "fevzipasa": "Fevzipaşa",
-     "edikli": "Edikli"
+     "edikli": "Edikli",
+     "selcuk": "Selçuk"
     }
    },
    "camardi": {
