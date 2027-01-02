@@ -1,21 +1,6 @@
 [
  {
   "kaynak": "coruh",
-  "il": "Artvin",
-  "ilce": "Murgul",
-  "mahalleler": [
-   "Damar",
-   "Petek"
-  ],
-  "detay": "DAMAR KÖYÜ DAMAR ÇARŞI MEVKİİ / PETEK KÖYÜ",
-  "baslangic": "2026-11-18T08:45",
-  "bitis": "2026-11-18T09:00",
-  "neden": "Yatırım Çalışması",
-  "tur": "planli",
-  "id": "coruh-murgul-2026-11-18T08:45-damar-petek"
- },
- {
-  "kaynak": "coruh",
   "il": "Rize",
   "ilce": "Ardesen",
   "mahalleler": [
@@ -157,25 +142,6 @@
   "il": "Giresun",
   "ilce": "Eynesıl",
   "mahalleler": [
-   "Adaköy",
-   "Balcılı",
-   "Kemaliye",
-   "Kemerli",
-   "Kösemen",
-   "Yarımca"
-  ],
-  "detay": "ADAKÖY KÖYÜ / BALCILI KÖYÜ ÇOLAKLI MEVKİİ / BALCILI KÖYÜ TİRYAKİLER MEVKİİ / KEMALİYE KÖYÜ ÜST MEVKİİ / KEMALİYE KÖYÜ ORTA MEVKİİ / KEMERLİ KÖYÜ MERKEZ MEVKİİ / KEMERLİ KÖYÜ GENÇALİGİL KAYALI MEVKİİ / KEMERLİ KÖYÜ EMANETLİ GÜNEY MEVKİİ / KÖSEMEN KÖYÜ / YARIMCA KÖYÜ ÜST MEVKİİ / YARIMCA KÖYÜ ORTA MEVKİİ",
-  "baslangic": "2026-11-18T09:00",
-  "bitis": "2026-11-18T09:15",
-  "neden": "İşletme Bakım Çalışması",
-  "tur": "planli",
-  "id": "coruh-eynesil-2026-11-18T09:00-adakoy-balcili-kemaliye-kemerli-kosemen-yarimca"
- },
- {
-  "kaynak": "coruh",
-  "il": "Giresun",
-  "ilce": "Eynesıl",
-  "mahalleler": [
    "Yakuplu",
    "Camidüzü",
    "Kıran",
@@ -223,42 +189,6 @@
   "il": "Giresun",
   "ilce": "Görele",
   "mahalleler": [
-   "Bahçelievler",
-   "Şahali",
-   "Kırıklı",
-   "Aralıkoz",
-   "Bayazıt",
-   "Beşirli",
-   "Çatakkırı",
-   "Esenli",
-   "Eserli",
-   "Güvendik",
-   "Koyunhamza",
-   "Köprübaşı",
-   "Ortaköy",
-   "Seferli",
-   "Beşir",
-   "Tekgöz",
-   "Türkelli",
-   "Yalıköy",
-   "Yeğenli",
-   "Yeşildere",
-   "Çalış",
-   "Sofulu",
-   "Hamzalı"
-  ],
-  "detay": "BAHÇELİEVLER MAH. / ŞAHALİ MAH. / KIRIKLI KÖYÜ MERKEZ MEVKİİ / ARALIKOZ KÖYÜ / BAYAZIT KÖYÜ ÇÖLEN MEVKİİ / BAYAZIT KÖYÜ DERE MEVKİİ / BAYAZIT KÖYÜ BÜYÜK BEYAZIT MEVKİİ / BEŞİRLİ KÖYÜ ORTA MEVKİİ / BEŞİRLİ KÖYÜ ÇAĞMAN MEVKİİ / ÇATAKKIRI KÖYÜ / ESENLİ KÖYÜ TENKOĞLU MEVKİİ / ESENLİ KÖYÜ DEREGÖZÜ MEVKİİ / ESERLİ KÖYÜ MERKEZ MEVKİİ / GÜVENDİK KÖYÜ ÖZDEMİR MEVKİİ / KOYUNHAMZA KÖYÜ PAZARYERİ MEVKİİ / KÖPRÜBAŞI KÖYÜ KÖYÜ MERKEZ MEVKİİ / ORTAKÖY KÖYÜ / SEFERLİ KÖYÜ CAMİYANI MEVKİİ / SEFERLİ KÖYÜ BOZBAŞI MEVKİİ / BEŞİR KÖYÜ ALT MEVKİİ / TEKGÖZ KÖYÜ / TÜRKELLİ KÖYÜ KIRAN MEVKİİ / TÜRKELLİ KÖYÜ ORTA MEVKİİ / YALIKÖY KÖYÜ / YEĞENLİ KÖYÜ MERKEZ / YEĞENLİ KÖYÜ TAVACIOĞLU MEVKİİ / YEŞİLDERE KÖYÜ / ÇALIŞ KÖYÜ / SOFULU KÖYÜ / HAMZALI KÖYÜ",
-  "baslangic": "2026-11-18T09:00",
-  "bitis": "2026-11-18T09:15",
-  "neden": "İşletme Bakım Çalışması",
-  "tur": "planli",
-  "id": "coruh-gorele-2026-11-18T09:00-bahcelievler-sahali-kirikli-aralikoz-bayazit-besirli-catakki"
- },
- {
-  "kaynak": "coruh",
-  "il": "Giresun",
-  "ilce": "Görele",
-  "mahalleler": [
    "Kırıklı",
    "Beşirli",
    "Esenli",
@@ -278,27 +208,6 @@
   "neden": "İşletme Bakım Çalışması",
   "tur": "planli",
   "id": "coruh-gorele-2026-11-18T09:00-kirikli-besirli-esenli-guvendik-ortakoy-tekgoz-yesildere-cal"
- },
- {
-  "kaynak": "coruh",
-  "il": "Giresun",
-  "ilce": "Görele",
-  "mahalleler": [
-   "Kırıklı",
-   "Beşirli",
-   "Esenli",
-   "Güvendik",
-   "Yeşildere",
-   "Çalış",
-   "Sofulu",
-   "Hamzalı"
-  ],
-  "detay": "KIRIKLI KÖYÜ MERKEZ MEVKİİ / BEŞİRLİ KÖYÜ ORTA MEVKİİ / BEŞİRLİ KÖYÜ ÇAĞMAN MEVKİİ / ESENLİ KÖYÜ TENKOĞLU MEVKİİ / ESENLİ KÖYÜ DEREGÖZÜ MEVKİİ / GÜVENDİK KÖYÜ ÖZDEMİR MEVKİİ / YEŞİLDERE KÖYÜ / ÇALIŞ KÖYÜ / SOFULU KÖYÜ / HAMZALI KÖYÜ",
-  "baslangic": "2026-11-18T09:00",
-  "bitis": "2026-11-18T09:30",
-  "neden": "Yatırım Çalışması",
-  "tur": "planli",
-  "id": "coruh-gorele-2026-11-18T09:00-kirikli-besirli-esenli-guvendik-yesildere-calis-sofulu-hamza"
  },
  {
   "kaynak": "coruh",
@@ -405,20 +314,6 @@
  },
  {
   "kaynak": "coruh",
-  "il": "Rize",
-  "ilce": "Merkez",
-  "mahalleler": [
-   "Piriçelebi"
-  ],
-  "detay": "PİRİÇELEBİ MAH.",
-  "baslangic": "2026-11-18T09:00",
-  "bitis": "2026-11-18T10:30",
-  "neden": "İşletme Bakım Çalışması (Ekip)",
-  "tur": "planli",
-  "id": "coruh-merkez-2026-11-18T09:00-piricelebi"
- },
- {
-  "kaynak": "coruh",
   "il": "Giresun",
   "ilce": "Merkez",
   "mahalleler": [
@@ -495,21 +390,6 @@
   "ilce": "Sürmene",
   "mahalleler": [
    "Çarşı",
-   "Muratlı"
-  ],
-  "detay": "ÇARŞI MAH. / MURATLI MAH.",
-  "baslangic": "2026-11-18T09:00",
-  "bitis": "2026-11-18T11:00",
-  "neden": "İşletme Bakım Çalışması",
-  "tur": "planli",
-  "id": "coruh-surmene-2026-11-18T09:00-carsi-muratli"
- },
- {
-  "kaynak": "coruh",
-  "il": "Trabzon",
-  "ilce": "Sürmene",
-  "mahalleler": [
-   "Çarşı",
    "Üstündal",
    "Ormanseven",
    "Aksu",
@@ -527,28 +407,6 @@
   "neden": "İşletme Bakım Çalışması",
   "tur": "planli",
   "id": "coruh-surmene-2026-11-18T09:00-carsi-ustundal-ormanseven-aksu-ciftesu-dirlik-karacakaya-koy"
- },
- {
-  "kaynak": "coruh",
-  "il": "Giresun",
-  "ilce": "Tırebolu",
-  "mahalleler": [
-   "Demirci",
-   "Akıncılar",
-   "Avcılı",
-   "Civil",
-   "Ede",
-   "Karademir",
-   "Özlü",
-   "Yalıköy",
-   "Yukarıboğalı"
-  ],
-  "detay": "DEMİRCİ MAH. / AKINCILAR KÖYÜ PALOĞLU MEVKİİ / AVCILI KÖYÜ NAİBOĞLU MEVKİİ / CİVİL KÖYÜ MERKEZ MEVKİİ / CİVİL KÖYÜ GERDEN MEVKİİ / CİVİL KÖYÜ MİRASEKE MEVKİİ / EDE KÖYÜ MERKEZ MEVKİİ / EDE KÖYÜ ORTA MEVKİİ / KARADEMİR KÖYÜ KARASAKAL MEVKİİ / KARADEMİR KÖYÜ MEHDİLİ MEVKİİ / KARADEMİR KÖYÜ SOĞUKSU MEVKİİ / KARADEMİR KÖYÜ YALAK MEVKİİ / KARADEMİR KÖYÜ ÇEKİÇLİ MEVKİİ / ÖZLÜ KÖYÜ NAİPLİ MEVKİİ / YALIKÖY KÖYÜ KABACALI MEVKİİ / YUKARIBOĞALI KÖYÜ MERKEZ MEVKİİ / YUKARIBOĞALI KÖYÜ ALTIPARMAK MEVKİİ / YUKARIBOĞALI KÖYÜ ALÇAKKIRAN MEVKİİ",
-  "baslangic": "2026-11-18T09:00",
-  "bitis": "2026-11-18T09:15",
-  "neden": "Yatırım Çalışması",
-  "tur": "planli",
-  "id": "coruh-tirebolu-2026-11-18T09:00-demirci-akincilar-avcili-civil-ede-karademir-ozlu-yalikoy-yu"
  },
  {
   "kaynak": "coruh",
@@ -1238,20 +1096,6 @@
   "neden": "İşletme Bakım Çalışması (Ekip)",
   "tur": "planli",
   "id": "firat-yayladere-2026-11-18T10:00-merkez-haktanir-kalkanli-haskoy-akcadamlar"
- },
- {
-  "kaynak": "coruh",
-  "il": "Rize",
-  "ilce": "Merkez",
-  "mahalleler": [
-   "Piriçelebi"
-  ],
-  "detay": "PİRİÇELEBİ MAH.",
-  "baslangic": "2026-11-18T10:30",
-  "bitis": "2026-11-18T12:00",
-  "neden": "İşletme Bakım Çalışması (Ekip)",
-  "tur": "planli",
-  "id": "coruh-merkez-2026-11-18T10:30-piricelebi"
  },
  {
   "kaynak": "firat",
@@ -234530,96 +234374,96 @@
   "il": "Malatya",
   "ilce": "Akçadağ",
   "mahalleler": [
-   "Taşolar",
-   "Esenbey",
    "Kozluca",
    "Taşevler",
    "Çatalbahçe",
-   "Doğantepe"
+   "Doğantepe",
+   "Esenbey",
+   "Taşolar"
   ],
-  "detay": "TAŞOLAR MAH. / ESENBEY MAH. / KOZLUCA MAH. / TAŞEVLER MAH. / ÇATALBAHÇE MAH. / DOĞANTEPE MAH.",
+  "detay": "KOZLUCA MAH. / TAŞEVLER MAH. / ÇATALBAHÇE MAH. / DOĞANTEPE MAH. / ESENBEY MAH. / TAŞOLAR MAH.",
   "baslangic": "2027-01-01T10:00",
   "bitis": "2027-01-01T13:00",
   "neden": "Teiaş Çalışması",
   "tur": "planli",
-  "id": "firat-akcadag-2027-01-01T10:00-tasolar-esenbey-kozluca-tasevler-catalbahce-dogantepe"
+  "id": "firat-akcadag-2027-01-01T10:00-kozluca-tasevler-catalbahce-dogantepe-esenbey-tasolar"
  },
  {
   "kaynak": "firat",
   "il": "Malatya",
   "ilce": "Darende",
   "mahalleler": [
-   "Irmaklı",
-   "Günpınar",
-   "Günerli",
-   "Güdül",
-   "Ilıca",
-   "Başdirek",
-   "Gaziköy",
-   "Yavuzlar",
    "Akova",
    "Kölükler",
    "Kuzpınar",
    "Karaoğuz",
-   "Başkaya",
-   "Sakarya",
    "Akçatoprak",
    "Barındır",
-   "Yarımca",
+   "Sakarya",
    "Yeniköy",
+   "Yarımca",
    "Şuğul",
-   "Yukarıulupınar",
+   "Günerli",
+   "Güdül",
+   "Günpınar",
+   "Irmaklı",
+   "Başdirek",
+   "Ilıca",
+   "Gaziköy",
+   "Yavuzlar",
    "Yeşiltaş",
    "Üçpınar",
-   "Ozan",
-   "Şendere",
+   "Kerimli",
    "Uzunhasan",
-   "Hacılar Sıragöz",
    "Yenipınar",
+   "Hacılar Sıragöz",
    "Zaviye",
    "Hacılar Şeyhli",
+   "Çukurkaya",
    "Yazıköy",
-   "Hisarkale",
-   "Hisarcık",
-   "Çınar",
-   "Gökçeören",
-   "Çaybaşı",
-   "Karabayır",
    "Medişeyh",
+   "Karabayır",
+   "Hisarkale",
    "Kaynak",
    "Mollauşağı",
-   "Kerimli",
-   "Akbaba",
-   "Göllüce",
+   "Ozan",
+   "Şendere",
+   "Çaybaşı",
+   "Başkaya",
+   "Çınar",
+   "Gökçeören",
+   "Hisarcık",
+   "Balaban",
+   "Yukarıulupınar",
    "Ayvalı",
    "Ağılyazı",
-   "Çukurkaya",
-   "Karabacak",
+   "Akbaba",
+   "Göllüce",
    "Hacolar",
-   "Nurkuyusu",
-   "Yenice",
+   "Karabacak",
    "Kavak",
-   "Balaban",
-   "Ağılbaşı",
-   "Aşağıulupınar",
+   "Nurkuyusu",
+   "Beybağı",
+   "Gökyar",
+   "Hacıderviş",
+   "Heyiketeği",
+   "İbrahimpaşa",
    "Kaldırım",
    "Kılıçbağı",
    "Mehmet Paşa",
    "Nadir",
    "Sandıkkaya",
    "Sayfiye",
-   "Beybağı",
-   "Gökyar",
-   "Heyiketeği",
-   "İbrahimpaşa",
-   "Hacıderviş"
+   "Ağılbaşı",
+   "Aşağıulupınar",
+   "Yenice"
   ],
-  "detay": "IRMAKLI MAH. / GÜNPINAR MAH. / GÜNERLİ MAH. / GÜDÜL MAH. / ILICA MAH. / BAŞDİREK MAH. / GAZİKÖY MAH. / YAVUZLAR MAH. / AKOVA MAH. / KÖLÜKLER MAH. / KUZPINAR MAH. / KARAOĞUZ MAH. / BAŞKAYA MAH. / SAKARYA MAH. / AKÇATOPRAK MAH. / BARINDIR MAH. / YARIMCA MAH. / YENİKÖY MAH. / ŞUĞUL MAH. / YUKARIULUPINAR MAH. / YEŞİLTAŞ MAH. / ÜÇPINAR MAH. / OZAN MAH. / ŞENDERE MAH. / UZUNHASAN MAH. / HACILAR SIRAGÖZ MAH. / YENİPINAR MAH. / ZAVİYE MAH. / HACILAR ŞEYHLİ MAH. / YAZIKÖY MAH. / HİSARKALE MAH. / HİSARCIK MAH. / ÇINAR MAH. / GÖKÇEÖREN MAH. / ÇAYBAŞI MAH. / KARABAYIR MAH. / MEDİŞEYH MAH. / KAYNAK MAH. / MOLLAUŞAĞI MAH. / KERİMLİ MAH. / AKBABA MAH. / GÖLLÜCE MAH. / AYVALI MAH. / AĞILYAZI MAH. / ÇUKURKAYA MAH. / KARABACAK MAH. / HACOLAR MAH. / NURKUYUSU MAH. / YENİCE MAH. / KAVAK MAH. / BALABAN MAH. / AĞILBAŞI MAH. / AŞAĞIULUPINAR MAH. / KALDIRIM MAH. / KILIÇBAĞI MAH. / MEHMET PAŞA MAH. / NADİR MAH. / SANDIKKAYA MAH. / SAYFİYE MAH. / BEYBAĞI MAH. / GÖKYAR MAH. / HEYİKETEĞİ MAH. / İBRAHİMPAŞA MAH. / HACIDERVİŞ MAH.",
+  "detay": "AKOVA MAH. / KÖLÜKLER MAH. / KUZPINAR MAH. / KARAOĞUZ MAH. / AKÇATOPRAK MAH. / BARINDIR MAH. / SAKARYA MAH. / YENİKÖY MAH. / YARIMCA MAH. / ŞUĞUL MAH. / GÜNERLİ MAH. / GÜDÜL MAH. / GÜNPINAR MAH. / IRMAKLI MAH. / BAŞDİREK MAH. / ILICA MAH. / GAZİKÖY MAH. / YAVUZLAR MAH. / YEŞİLTAŞ MAH. / ÜÇPINAR MAH. / KERİMLİ MAH. / UZUNHASAN MAH. / YENİPINAR MAH. / HACILAR SIRAGÖZ MAH. / ZAVİYE MAH. / HACILAR ŞEYHLİ MAH. / ÇUKURKAYA MAH. / YAZIKÖY MAH. / MEDİŞEYH MAH. / KARABAYIR MAH. / HİSARKALE MAH. / KAYNAK MAH. / MOLLAUŞAĞI MAH. / OZAN MAH. / ŞENDERE MAH. / ÇAYBAŞI MAH. / BAŞKAYA MAH. / ÇINAR MAH. / GÖKÇEÖREN MAH. / HİSARCIK MAH. / BALABAN MAH. / YUKARIULUPINAR MAH. / AYVALI MAH. / AĞILYAZI MAH. / AKBABA MAH. / GÖLLÜCE MAH. / HACOLAR MAH. / KARABACAK MAH. / KAVAK MAH. / NURKUYUSU MAH. / BEYBAĞI MAH. / GÖKYAR MAH. / HACIDERVİŞ MAH. / HEYİKETEĞİ MAH. / İBRAHİMPAŞA MAH. / KALDIRIM MAH. / KILIÇBAĞI MAH. / MEHMET PAŞA MAH. / NADİR MAH. / SANDIKKAYA MAH. / SAYFİYE MAH. / AĞILBAŞI MAH. / AŞAĞIULUPINAR MAH. / YENİCE MAH.",
   "baslangic": "2027-01-01T10:00",
   "bitis": "2027-01-01T13:00",
   "neden": "Teiaş Çalışması",
   "tur": "planli",
-  "id": "firat-darende-2027-01-01T10:00-irmakli-gunpinar-gunerli-gudul-ilica-basdirek-gazikoy-yavuzl"
+  "id": "firat-darende-2027-01-01T10:00-akova-kolukler-kuzpinar-karaoguz-akcatoprak-barindir-sakarya"
  },
  {
   "kaynak": "firat",
@@ -234641,39 +234485,39 @@
   "il": "Malatya",
   "ilce": "Kuluncak",
   "mahalleler": [
-   "Bicir",
-   "Başören",
-   "Aşağıselimli",
-   "Alvar",
-   "Ciritbelen",
-   "Bıyıkboğazı",
-   "Çayköy",
-   "Göğebakan",
-   "Bahçelievler",
-   "Boğaziçi",
-   "İstiklal",
-   "İsmetpaşa",
-   "Ortapınar",
-   "Sofular",
-   "Yeni",
-   "Karıncalık",
-   "Karlık",
-   "İlisuluk",
-   "Çörmü",
-   "Konaktepe",
-   "Kızılhisar",
-   "Kaynarca",
    "Temüklü",
    "Sultanlı",
-   "Karabük",
-   "Karaçayır"
+   "Kaynarca",
+   "Konaktepe",
+   "Karaçayır",
+   "İlisuluk",
+   "Göğebakan",
+   "Çörmü",
+   "Karlık",
+   "Karıncalık",
+   "Kızılhisar",
+   "Bicir",
+   "Başören",
+   "Bıyıkboğazı",
+   "Çayköy",
+   "Ciritbelen",
+   "Boğaziçi",
+   "Bahçelievler",
+   "İstiklal",
+   "İsmetpaşa",
+   "Yeni",
+   "Sofular",
+   "Ortapınar",
+   "Alvar",
+   "Aşağıselimli",
+   "Karabük"
   ],
-  "detay": "BİCİR MAH. / BAŞÖREN MAH. / AŞAĞISELİMLİ MAH. / ALVAR MAH. / CİRİTBELEN MAH. / BIYIKBOĞAZI MAH. / ÇAYKÖY MAH. / GÖĞEBAKAN MAH. / BAHÇELİEVLER MAH. / BOĞAZİÇİ MAH. / İSTİKLAL MAH. / İSMETPAŞA MAH. / ORTAPINAR MAH. / SOFULAR MAH. / YENİ MAH. / KARINCALIK MAH. / KARLIK MAH. / İLİSULUK MAH. / ÇÖRMÜ MAH. / KONAKTEPE MAH. / KIZILHİSAR MAH. / KAYNARCA MAH. / TEMÜKLÜ MAH. / SULTANLI MAH. / KARABÜK MAH. / KARAÇAYIR MAH.",
+  "detay": "TEMÜKLÜ MAH. / SULTANLI MAH. / KAYNARCA MAH. / KONAKTEPE MAH. / KARAÇAYIR MAH. / İLİSULUK MAH. / GÖĞEBAKAN MAH. / ÇÖRMÜ MAH. / KARLIK MAH. / KARINCALIK MAH. / KIZILHİSAR MAH. / BİCİR MAH. / BAŞÖREN MAH. / BIYIKBOĞAZI MAH. / ÇAYKÖY MAH. / CİRİTBELEN MAH. / BOĞAZİÇİ MAH. / BAHÇELİEVLER MAH. / İSTİKLAL MAH. / İSMETPAŞA MAH. / YENİ MAH. / SOFULAR MAH. / ORTAPINAR MAH. / ALVAR MAH. / AŞAĞISELİMLİ MAH. / KARABÜK MAH.",
   "baslangic": "2027-01-01T10:00",
   "bitis": "2027-01-01T13:00",
   "neden": "Teiaş Çalışması",
   "tur": "planli",
-  "id": "firat-kuluncak-2027-01-01T10:00-bicir-basoren-asagiselimli-alvar-ciritbelen-biyikbogazi-cayk"
+  "id": "firat-kuluncak-2027-01-01T10:00-temuklu-sultanli-kaynarca-konaktepe-karacayir-ilisuluk-gogeb"
  },
  {
   "id": "dicle-527798",
@@ -237801,35 +237645,52 @@
   "il": "Malatya",
   "ilce": "Akçadağ",
   "mahalleler": [
-   "Aktepe",
-   "Hançerli",
-   "Keller",
-   "Büyükçimiş",
-   "İkinciler",
-   "Yaylımlı"
+   "Gölpınar",
+   "Karapınar",
+   "Sahilköy"
   ],
-  "detay": "AKTEPE MAH. / HANÇERLİ MAH. / KELLER MAH. / BÜYÜKÇİMİŞ MAH. / İKİNCİLER MAH. / YAYLIMLI MAH.",
+  "detay": "GÖLPINAR MAH. / KARAPINAR MAH. / SAHİLKÖY MAH.",
   "baslangic": "2027-01-02T09:00",
   "bitis": "2027-01-02T17:00",
-  "neden": "İşletme Bakım Çalışması (Müteahhit)",
+  "neden": "İşletme Çalışması",
   "tur": "planli",
-  "id": "firat-akcadag-2027-01-02T09:00-aktepe-hancerli-keller-buyukcimis-ikinciler-yaylimli"
+  "id": "firat-akcadag-2027-01-02T09:00-golpinar-karapinar-sahilkoy"
  },
  {
   "kaynak": "firat",
   "il": "Malatya",
   "ilce": "Akçadağ",
   "mahalleler": [
-   "Sahilköy",
-   "Karapınar",
-   "Gölpınar"
+   "Yaylımlı",
+   "Aktepe",
+   "Büyükçimiş",
+   "Hançerli",
+   "İkinciler",
+   "Keller"
   ],
-  "detay": "SAHİLKÖY MAH. / KARAPINAR MAH. / GÖLPINAR MAH.",
+  "detay": "YAYLIMLI MAH. / AKTEPE MAH. / BÜYÜKÇİMİŞ MAH. / HANÇERLİ MAH. / İKİNCİLER MAH. / KELLER MAH.",
   "baslangic": "2027-01-02T09:00",
   "bitis": "2027-01-02T17:00",
-  "neden": "İşletme Çalışması",
+  "neden": "İşletme Bakım Çalışması (Müteahhit)",
   "tur": "planli",
-  "id": "firat-akcadag-2027-01-02T09:00-sahilkoy-karapinar-golpinar"
+  "id": "firat-akcadag-2027-01-02T09:00-yaylimli-aktepe-buyukcimis-hancerli-ikinciler-keller"
+ },
+ {
+  "kaynak": "firat",
+  "il": "Malatya",
+  "ilce": "Arapgir",
+  "mahalleler": [
+   "Çaybaşı",
+   "Koru",
+   "Çimen",
+   "Ormansırtı"
+  ],
+  "detay": "ÇAYBAŞI MAH. / KORU MAH. / ÇİMEN MAH. / ORMANSIRTI MAH.",
+  "baslangic": "2027-01-02T09:00",
+  "bitis": "2027-01-02T17:00",
+  "neden": "İşletme Bakım Çalışması (Müteahhit)",
+  "tur": "planli",
+  "id": "firat-arapgir-2027-01-02T09:00-caybasi-koru-cimen-ormansirti"
  },
  {
   "kaynak": "firat",
@@ -237844,23 +237705,6 @@
   "neden": "İşletme Bakım Çalışması (Ekip)",
   "tur": "planli",
   "id": "firat-arapgir-2027-01-02T09:00-hocaali"
- },
- {
-  "kaynak": "firat",
-  "il": "Malatya",
-  "ilce": "Arapgir",
-  "mahalleler": [
-   "Ormansırtı",
-   "Koru",
-   "Çaybaşı",
-   "Çimen"
-  ],
-  "detay": "ORMANSIRTI MAH. / KORU MAH. / ÇAYBAŞI MAH. / ÇİMEN MAH.",
-  "baslangic": "2027-01-02T09:00",
-  "bitis": "2027-01-02T17:00",
-  "neden": "İşletme Bakım Çalışması (Müteahhit)",
-  "tur": "planli",
-  "id": "firat-arapgir-2027-01-02T09:00-ormansirti-koru-caybasi-cimen"
  },
  {
   "kaynak": "firat",
@@ -237917,17 +237761,17 @@
   "il": "Elazığ",
   "ilce": "Karakoçan",
   "mahalleler": [
-   "Cumhuriyet",
    "Başyurt",
    "Akyokuş",
+   "Cumhuriyet",
    "Yüzev"
   ],
-  "detay": "CUMHURİYET KÖYÜ / BAŞYURT KÖYÜ / AKYOKUŞ KÖYÜ / YÜZEV KÖYÜ",
+  "detay": "BAŞYURT KÖYÜ / AKYOKUŞ KÖYÜ / CUMHURİYET KÖYÜ / YÜZEV KÖYÜ",
   "baslangic": "2027-01-02T09:00",
   "bitis": "2027-01-02T16:00",
   "neden": "Altyapı Çalışması",
   "tur": "planli",
-  "id": "firat-karakocan-2027-01-02T09:00-cumhuriyet-basyurt-akyokus-yuzev"
+  "id": "firat-karakocan-2027-01-02T09:00-basyurt-akyokus-cumhuriyet-yuzev"
  },
  {
   "kaynak": "firat",
@@ -237948,22 +237792,22 @@
   "il": "Elazığ",
   "ilce": "Kovancılar",
   "mahalleler": [
-   "Bağlar",
-   "Çakırkaş",
-   "Demirci",
-   "Aşağımirahmet",
-   "Yukarımirahmet",
-   "Sarıbuğday",
    "Şenova",
+   "Yukarımirahmet",
+   "Aşağımirahmet",
+   "Demirci",
+   "Karaman",
    "Karasungur",
-   "Karaman"
+   "Sarıbuğday",
+   "Bağlar",
+   "Çakırkaş"
   ],
-  "detay": "BAĞLAR MAH. / ÇAKIRKAŞ KÖYÜ YOL BÜKÜ MEVKİİ / ÇAKIRKAŞ KÖYÜ HOŞMAT MEVKİİ / ÇAKIRKAŞ KÖYÜ CUMHURİYET MEVKİİ / DEMİRCİ KÖYÜ / İSAAĞAMEZRASI KÖYÜ / AŞAĞIMİRAHMET KÖYÜ / YUKARIMİRAHMET KÖYÜ / SARIBUĞDAY KÖYÜ / ŞENOVA KÖYÜ / KARASUNGUR KÖYÜ KEMAŞLI MEZRA / KARAMAN KÖYÜ / KARASUNGUR KÖYÜ",
+  "detay": "ŞENOVA KÖYÜ / YUKARIMİRAHMET KÖYÜ / AŞAĞIMİRAHMET KÖYÜ / DEMİRCİ KÖYÜ / İSAAĞAMEZRASI KÖYÜ / KARAMAN KÖYÜ / KARASUNGUR KÖYÜ / KARASUNGUR KÖYÜ KEMAŞLI MEZRA / SARIBUĞDAY KÖYÜ / BAĞLAR MAH. / ÇAKIRKAŞ KÖYÜ HOŞMAT MEVKİİ / ÇAKIRKAŞ KÖYÜ CUMHURİYET MEVKİİ / ÇAKIRKAŞ KÖYÜ YOL BÜKÜ MEVKİİ",
   "baslangic": "2027-01-02T09:00",
   "bitis": "2027-01-02T16:30",
   "neden": "İşletme Bakım Çalışması (Müteahhit)",
   "tur": "planli",
-  "id": "firat-kovancilar-2027-01-02T09:00-baglar-cakirkas-demirci-asagimirahmet-yukarimirahmet-saribug"
+  "id": "firat-kovancilar-2027-01-02T09:00-senova-yukarimirahmet-asagimirahmet-demirci-karaman-karasung"
  },
  {
   "kaynak": "firat",
@@ -238029,15 +237873,15 @@
   "il": "Elazığ",
   "ilce": "Merkez",
   "mahalleler": [
-   "Şahinkaya",
-   "Uzuntarla"
+   "Uzuntarla",
+   "Şahinkaya"
   ],
-  "detay": "ŞAHİNKAYA KÖYÜ ÇELLİK MEZRA / UZUNTARLA KÖYÜ UZUNTARLA(MERKEZ) MEVKİİ",
+  "detay": "UZUNTARLA KÖYÜ UZUNTARLA(MERKEZ) MEVKİİ / ŞAHİNKAYA KÖYÜ ÇELLİK MEZRA",
   "baslangic": "2027-01-02T09:00",
   "bitis": "2027-01-02T16:00",
   "neden": "Yatırım Çalışması",
   "tur": "planli",
-  "id": "firat-merkez-2027-01-02T09:00-sahinkaya-uzuntarla"
+  "id": "firat-merkez-2027-01-02T09:00-uzuntarla-sahinkaya"
  },
  {
   "kaynak": "firat",
@@ -238104,36 +237948,36 @@
   "id": "firat-yesilyurt-malatya-2027-01-02T09:00-yeni-seyh-bayram-zaviye"
  },
  {
-  "id": "kayseri-felahiye-2027-01-02T09:00-1t6hgdh",
+  "id": "kayseri-felahiye-2027-01-02T09:00-1kk5ln6",
   "kaynak": "kayseri",
   "il": "Kayseri",
   "ilce": "Felahiye",
   "mahalleler": [],
-  "detay": "Kayapınar Cumhuriyet Özvatan, 383., Kuzuluk, Safrantılar, 375., 390., Burgaz, Şht. Bekir Erciyes, 386., Karaşahinler, Kemaldar, Boylas, 394., 393., Karapınar, Demirci, Şahinler, Gazi Ali Seme, Tekin, Delice, 479., 395., 391. / Beyler Atatürk / Kayapınar Fatih Sultan Mehmet Özvatan, Küçük Toraman, Lale, Yılmaz, 510., 506., 513., 555., Fatih, Yunus Emre 1., 544., Kurtuluş, Halil İbrahim Karaşahin, 600., Mimar Sinan 1., Nar, Şirinler, Sorgun, Kayalıpınar, Canlı, Şimşek, Hançer, Elmalı, Semeler, Hasret, 559., 558., Çevlik, İhsan Burakçin, Beyazıt, Gülpınar, Ata, 560., Çiftçi, Selatlar, 553., 548., 532., 528., Zümrüt, 530., Seher, 554., Aslan, 556., 557., 529., 550., Karakuş",
+  "detay": "Kayapınar Cumhuriyet Felahiye Kayseri",
   "baslangic": "2027-01-02T09:00",
   "bitis": "2027-01-02T17:00",
   "neden": "Planlı (bildirimli) çalışma",
   "tur": "planli"
  },
  {
-  "id": "kayseri-kocasinan-2027-01-02T09:00-1og90k6",
+  "id": "kayseri-kocasinan-2027-01-02T09:00-bh6vce",
   "kaynak": "kayseri",
   "il": "Kayseri",
   "ilce": "Kocasinan",
   "mahalleler": [],
-  "detay": "Bağpınar 2532., Sivas, 2531., 2536., 2535., 2528., 2534., 2526., 2524., 2525., 2533., 2527. / Gömeç Sivas, 2537.",
+  "detay": "Gömeç Kocasinan Kayseri",
   "baslangic": "2027-01-02T09:00",
   "bitis": "2027-01-02T16:00",
   "neden": "Planlı (bildirimli) çalışma",
   "tur": "planli"
  },
  {
-  "id": "kayseri-sarioglan-2027-01-02T09:00-gz640x",
+  "id": "kayseri-sarioglan-2027-01-02T09:00-qzcrde",
   "kaynak": "kayseri",
   "il": "Kayseri",
   "ilce": "Sarıoğlan",
   "mahalleler": [],
-  "detay": "Tatılı Tatılı",
+  "detay": "Tatılı Sarıoğlan Kayseri",
   "baslangic": "2027-01-02T09:00",
   "bitis": "2027-01-02T17:00",
   "neden": "Planlı (bildirimli) çalışma",
@@ -240067,12 +239911,12 @@
   "tur": "planli"
  },
  {
-  "id": "kayseri-pinarbasi-2027-01-02T09:30-1wiq4qf",
+  "id": "kayseri-pinarbasi-2027-01-02T09:30-17opiqf",
   "kaynak": "kayseri",
   "il": "Kayseri",
   "ilce": "Pınarbaşı",
   "mahalleler": [],
-  "detay": "Gümüşgün Dadaloğlu Bul.",
+  "detay": "Solaklar Kümeevler Solaklar Pınarbaşı Kayseri",
   "baslangic": "2027-01-02T09:30",
   "bitis": "2027-01-02T11:30",
   "neden": "Planlı (bildirimli) çalışma",
@@ -241909,41 +241753,41 @@
   "il": "Malatya",
   "ilce": "Battalgazi",
   "mahalleler": [
-   "Cirikpınar",
-   "Niyazi",
    "Halfettin",
-   "Sarıcıoğlu"
+   "Cirikpınar",
+   "Sarıcıoğlu",
+   "Niyazi"
   ],
-  "detay": "CİRİKPINAR MAH. / NİYAZİ MAH. / HALFETTİN MAH. / SARICIOĞLU MAH.",
+  "detay": "HALFETTİN MAH. / CİRİKPINAR MAH. / SARICIOĞLU MAH. / NİYAZİ MAH.",
   "baslangic": "2027-01-03T00:01",
   "bitis": "2027-01-03T06:00",
   "neden": "Altyapı Çalışması",
   "tur": "planli",
-  "id": "firat-battalgazi-2027-01-03T00:01-cirikpinar-niyazi-halfettin-saricioglu"
+  "id": "firat-battalgazi-2027-01-03T00:01-halfettin-cirikpinar-saricioglu-niyazi"
  },
  {
   "kaynak": "firat",
   "il": "Malatya",
   "ilce": "Yeşilyurt (Malatya)",
   "mahalleler": [
-   "Bentbaşı",
-   "Çukurdere",
    "Çavuşoğlu",
+   "Çukurdere",
+   "Bentbaşı",
    "Çarmuzu",
-   "İlyas",
+   "Salköprü",
    "İnönü",
    "Kiltepe",
-   "Koyunoğlu",
    "Koşu",
-   "Salköprü",
+   "İlyas",
+   "Koyunoğlu",
    "Yeşilkaynak"
   ],
-  "detay": "BENTBAŞI MAH. / ÇUKURDERE MAH. / ÇAVUŞOĞLU MAH. / ÇARMUZU MAH. / İLYAS MAH. / İNÖNÜ MAH. / KİLTEPE MAH. / KOYUNOĞLU MAH. / KOŞU MAH. / SALKÖPRÜ MAH. / YEŞİLKAYNAK MAH.",
+  "detay": "ÇAVUŞOĞLU MAH. / ÇUKURDERE MAH. / BENTBAŞI MAH. / ÇARMUZU MAH. / SALKÖPRÜ MAH. / İNÖNÜ MAH. / KİLTEPE MAH. / KOŞU MAH. / İLYAS MAH. / KOYUNOĞLU MAH. / YEŞİLKAYNAK MAH.",
   "baslangic": "2027-01-03T00:01",
   "bitis": "2027-01-03T06:00",
   "neden": "Altyapı Çalışması",
   "tur": "planli",
-  "id": "firat-yesilyurt-malatya-2027-01-03T00:01-bentbasi-cukurdere-cavusoglu-carmuzu-ilyas-inonu-kiltepe-koy"
+  "id": "firat-yesilyurt-malatya-2027-01-03T00:01-cavusoglu-cukurdere-bentbasi-carmuzu-salkopru-inonu-kiltepe-"
  },
  {
   "id": "yedas-6b35ff0a8b4fa800092bbddb-unye-2027-01-03T00:30",
@@ -244384,20 +244228,20 @@
   "il": "Malatya",
   "ilce": "Arapgir",
   "mahalleler": [
-   "Sinikli",
    "Pirali",
+   "Sinikli",
+   "Kaynak",
    "Kılıçlı",
    "Kazanç",
-   "Deregezen",
    "Esikli",
-   "Kaynak"
+   "Deregezen"
   ],
-  "detay": "SİNİKLİ MAH. / PİRALİ MAH. / KILIÇLI MAH. / KAZANÇ MAH. / DEREGEZEN MAH. / ESİKLİ MAH. / KAYNAK MAH.",
+  "detay": "PİRALİ MAH. / SİNİKLİ MAH. / KAYNAK MAH. / KILIÇLI MAH. / KAZANÇ MAH. / ESİKLİ MAH. / DEREGEZEN MAH.",
   "baslangic": "2027-01-03T09:00",
   "bitis": "2027-01-03T17:00",
   "neden": "İşletme Bakım Çalışması (Müteahhit)",
   "tur": "planli",
-  "id": "firat-arapgir-2027-01-03T09:00-sinikli-pirali-kilicli-kazanc-deregezen-esikli-kaynak"
+  "id": "firat-arapgir-2027-01-03T09:00-pirali-sinikli-kaynak-kilicli-kazanc-esikli-deregezen"
  },
  {
   "kaynak": "firat",
@@ -244475,21 +244319,21 @@
   "il": "Elazığ",
   "ilce": "Karakoçan",
   "mahalleler": [
-   "Sarihan",
-   "Yeniköy",
-   "Altınoluk",
-   "Bulgurcuk",
    "Yenice",
+   "Bulgurcuk",
    "Bahçecik",
    "Subaşı",
-   "Gölyaylası"
+   "Gölyaylası",
+   "Altınoluk",
+   "Yeniköy",
+   "Sarihan"
   ],
-  "detay": "SARİHAN KÖYÜ / YENİKÖY KÖYÜ / ALTINOLUK KÖYÜ / BULGURCUK KÖYÜ / YENİCE KÖYÜ / BAHÇECİK KÖYÜ / SUBAŞI MAH. / GÖLYAYLASI MAH.",
+  "detay": "YENİCE KÖYÜ / BULGURCUK KÖYÜ / BAHÇECİK KÖYÜ / SUBAŞI MAH. / GÖLYAYLASI MAH. / ALTINOLUK KÖYÜ / YENİKÖY KÖYÜ / SARİHAN KÖYÜ",
   "baslangic": "2027-01-03T09:00",
   "bitis": "2027-01-03T16:00",
   "neden": "Yatırım Çalışması",
   "tur": "planli",
-  "id": "firat-karakocan-2027-01-03T09:00-sarihan-yenikoy-altinoluk-bulgurcuk-yenice-bahcecik-subasi-g"
+  "id": "firat-karakocan-2027-01-03T09:00-yenice-bulgurcuk-bahcecik-subasi-golyaylasi-altinoluk-yeniko"
  },
  {
   "kaynak": "firat",
@@ -244510,23 +244354,23 @@
   "il": "Elazığ",
   "ilce": "Kovancılar",
   "mahalleler": [
-   "Çakırkaş",
    "Bağlar",
-   "Demirci",
+   "Çakırkaş",
    "Aşağımirahmet",
+   "Demirci",
+   "Karaman",
+   "Karasungur",
+   "Sarıbuğday",
    "Karıncaköy",
    "Şenova",
-   "Yukarımirahmet",
-   "Sarıbuğday",
-   "Karasungur",
-   "Karaman"
+   "Yukarımirahmet"
   ],
-  "detay": "ÇAKIRKAŞ KÖYÜ CUMHURİYET MEVKİİ / ÇAKIRKAŞ KÖYÜ HOŞMAT MEVKİİ / BAĞLAR MAH. / DEMİRCİ KÖYÜ / İSAAĞAMEZRASI KÖYÜ / AŞAĞIMİRAHMET KÖYÜ / ÇAKIRKAŞ KÖYÜ YOL BÜKÜ MEVKİİ / KARINCAKÖY KÖYÜ PİYAZGÜL MEZRA / ŞENOVA KÖYÜ / YUKARIMİRAHMET KÖYÜ / SARIBUĞDAY KÖYÜ / KARASUNGUR KÖYÜ KEMAŞLI MEZRA / KARASUNGUR KÖYÜ / KARAMAN KÖYÜ",
+  "detay": "BAĞLAR MAH. / ÇAKIRKAŞ KÖYÜ HOŞMAT MEVKİİ / ÇAKIRKAŞ KÖYÜ YOL BÜKÜ MEVKİİ / ÇAKIRKAŞ KÖYÜ CUMHURİYET MEVKİİ / AŞAĞIMİRAHMET KÖYÜ / İSAAĞAMEZRASI KÖYÜ / DEMİRCİ KÖYÜ / KARAMAN KÖYÜ / KARASUNGUR KÖYÜ / SARIBUĞDAY KÖYÜ / KARASUNGUR KÖYÜ KEMAŞLI MEZRA / KARINCAKÖY KÖYÜ PİYAZGÜL MEZRA / ŞENOVA KÖYÜ / YUKARIMİRAHMET KÖYÜ",
   "baslangic": "2027-01-03T09:00",
   "bitis": "2027-01-03T16:30",
   "neden": "İşletme Bakım Çalışması (Müteahhit)",
   "tur": "planli",
-  "id": "firat-kovancilar-2027-01-03T09:00-cakirkas-baglar-demirci-asagimirahmet-karincakoy-senova-yuka"
+  "id": "firat-kovancilar-2027-01-03T09:00-baglar-cakirkas-asagimirahmet-demirci-karaman-karasungur-sar"
  },
  {
   "kaynak": "firat",
@@ -245662,16 +245506,16 @@
   "il": "Elazığ",
   "ilce": "Merkez",
   "mahalleler": [
+   "Aşağıdemirtaş",
    "Tohumlu",
-   "Hankendi",
-   "Aşağıdemirtaş"
+   "Hankendi"
   ],
-  "detay": "TOHUMLU KÖYÜ TOHUMLU / HANKENDİ KÖYÜ YEŞİLKENT MEVKİİ / AŞAĞIDEMİRTAŞ KÖYÜ KESİKKÖPRÜ MEZRA",
+  "detay": "AŞAĞIDEMİRTAŞ KÖYÜ KESİKKÖPRÜ MEZRA / TOHUMLU KÖYÜ TOHUMLU / HANKENDİ KÖYÜ YEŞİLKENT MEVKİİ",
   "baslangic": "2027-01-03T09:30",
   "bitis": "2027-01-03T16:00",
   "neden": "Yatırım Çalışması",
   "tur": "planli",
-  "id": "firat-merkez-2027-01-03T09:30-tohumlu-hankendi-asagidemirtas"
+  "id": "firat-merkez-2027-01-03T09:30-asagidemirtas-tohumlu-hankendi"
  },
  {
   "id": "sedas-107882-mengen-2027-01-03T09:30",
@@ -249394,7 +249238,7 @@
   "detay": "ORDUZU MAH.",
   "baslangic": "2027-01-04T09:00",
   "bitis": "2027-01-04T17:00",
-  "neden": "İşletme Bakım Çalışması (Müteahhit)",
+  "neden": "İşletme Bakım Çalışması (Ekip)",
   "tur": "planli",
   "id": "firat-battalgazi-2027-01-04T09:00-orduzu"
  },
@@ -249419,82 +249263,82 @@
   "il": "Malatya",
   "ilce": "Darende",
   "mahalleler": [
-   "Sakarya",
-   "Barındır",
-   "Kölükler",
-   "Başkaya",
-   "Kuzpınar",
-   "Hisarcık",
-   "Hisarkale",
+   "Ağılbaşı",
    "Ilıca",
    "Günerli",
-   "Ağılbaşı",
+   "Yeşiltaş",
+   "Başkaya",
+   "Hisarcık",
+   "Hisarkale",
    "Kerimli",
    "Mollauşağı",
-   "Üçpınar",
-   "Uzunhasan",
    "Ozan",
-   "Yeşiltaş"
+   "Uzunhasan",
+   "Üçpınar",
+   "Kölükler",
+   "Kuzpınar",
+   "Barındır",
+   "Sakarya"
   ],
-  "detay": "SAKARYA MAH. / BARINDIR MAH. / KÖLÜKLER MAH. / BAŞKAYA MAH. / KUZPINAR MAH. / HİSARCIK MAH. / HİSARKALE MAH. / ILICA MAH. / GÜNERLİ MAH. / AĞILBAŞI MAH. / KERİMLİ MAH. / MOLLAUŞAĞI MAH. / ÜÇPINAR MAH. / UZUNHASAN MAH. / OZAN MAH. / YEŞİLTAŞ MAH.",
+  "detay": "AĞILBAŞI MAH. / ILICA MAH. / GÜNERLİ MAH. / YEŞİLTAŞ MAH. / BAŞKAYA MAH. / HİSARCIK MAH. / HİSARKALE MAH. / KERİMLİ MAH. / MOLLAUŞAĞI MAH. / OZAN MAH. / UZUNHASAN MAH. / ÜÇPINAR MAH. / KÖLÜKLER MAH. / KUZPINAR MAH. / BARINDIR MAH. / SAKARYA MAH.",
   "baslangic": "2027-01-04T09:00",
   "bitis": "2027-01-04T14:00",
   "neden": "İşletme Bakım Çalışması (Müteahhit)",
   "tur": "planli",
-  "id": "firat-darende-2027-01-04T09:00-sakarya-barindir-kolukler-baskaya-kuzpinar-hisarcik-hisarkal"
+  "id": "firat-darende-2027-01-04T09:00-agilbasi-ilica-gunerli-yesiltas-baskaya-hisarcik-hisarkale-k"
  },
  {
   "kaynak": "firat",
   "il": "Bingöl",
   "ilce": "Genç",
   "mahalleler": [
-   "Gerçekli",
-   "Döşekkaya",
-   "Gönülaçan",
-   "Gözertepe",
-   "Kavaklı"
-  ],
-  "detay": "GERÇEKLİ KÖYÜ BAYRAMLI MEZRA / DÖŞEKKAYA KÖYÜ MERKEZ MEVKİİ / GERÇEKLİ KÖYÜ MERKEZ MEVKİİ / GÖNÜLAÇAN KÖYÜ MERKEZ MEVKİİ / GÖZERTEPE KÖYÜ MERKEZ MEVKİİ / KAVAKLI KÖYÜ MERKEZ MEVKİİ",
-  "baslangic": "2027-01-04T09:00",
-  "bitis": "2027-01-04T17:00",
-  "neden": "Yatırım Çalışması",
-  "tur": "planli",
-  "id": "firat-genc-2027-01-04T09:00-gercekli-dosekkaya-gonulacan-gozertepe-kavakli"
- },
- {
-  "kaynak": "firat",
-  "il": "Bingöl",
-  "ilce": "Genç",
-  "mahalleler": [
+   "Bahçebaşı",
    "Servi",
    "Çaybaşı",
-   "Bahçebaşı",
    "Çobançeşmesi",
    "Sarıbudak"
   ],
-  "detay": "SERVİ KÖYÜ YENİŞEHİR MEVKİİ / ÇAYBAŞI KÖYÜ / BAHÇEBAŞI KÖYÜ BAHÇEBAŞI MEVKİİ / ÇOBANÇEŞMESİ KÖYÜ / SARIBUDAK KÖYÜ MERKEZ MEVKİİ",
+  "detay": "BAHÇEBAŞI KÖYÜ BAHÇEBAŞI MEVKİİ / SERVİ KÖYÜ YENİŞEHİR MEVKİİ / ÇAYBAŞI KÖYÜ / ÇOBANÇEŞMESİ KÖYÜ / SARIBUDAK KÖYÜ MERKEZ MEVKİİ",
   "baslangic": "2027-01-04T09:00",
   "bitis": "2027-01-04T16:00",
   "neden": "İşletme Bakım Çalışması (Ekip)",
   "tur": "planli",
-  "id": "firat-genc-2027-01-04T09:00-servi-caybasi-bahcebasi-cobancesmesi-saribudak"
+  "id": "firat-genc-2027-01-04T09:00-bahcebasi-servi-caybasi-cobancesmesi-saribudak"
+ },
+ {
+  "kaynak": "firat",
+  "il": "Bingöl",
+  "ilce": "Genç",
+  "mahalleler": [
+   "Döşekkaya",
+   "Gerçekli",
+   "Gönülaçan",
+   "Gözertepe",
+   "Kavaklı"
+  ],
+  "detay": "DÖŞEKKAYA KÖYÜ MERKEZ MEVKİİ / GERÇEKLİ KÖYÜ MERKEZ MEVKİİ / GÖNÜLAÇAN KÖYÜ MERKEZ MEVKİİ / GÖZERTEPE KÖYÜ MERKEZ MEVKİİ / KAVAKLI KÖYÜ MERKEZ MEVKİİ / GERÇEKLİ KÖYÜ BAYRAMLI MEZRA",
+  "baslangic": "2027-01-04T09:00",
+  "bitis": "2027-01-04T17:00",
+  "neden": "Yatırım Çalışması",
+  "tur": "planli",
+  "id": "firat-genc-2027-01-04T09:00-dosekkaya-gercekli-gonulacan-gozertepe-kavakli"
  },
  {
   "kaynak": "firat",
   "il": "Malatya",
   "ilce": "Hekimhan",
   "mahalleler": [
-   "Yeşilköy",
-   "Söğüt",
+   "Kurşunlu",
    "Delihasanyurdu",
-   "Kurşunlu"
+   "Söğüt",
+   "Yeşilköy"
   ],
-  "detay": "YEŞİLKÖY MAH. / SÖĞÜT MAH. / DELİHASANYURDU MAH. / KURŞUNLU MAH.",
+  "detay": "KURŞUNLU MAH. / DELİHASANYURDU MAH. / SÖĞÜT MAH. / YEŞİLKÖY MAH.",
   "baslangic": "2027-01-04T09:00",
   "bitis": "2027-01-04T17:00",
   "neden": "İşletme Bakım Çalışması (Ekip)",
   "tur": "planli",
-  "id": "firat-hekimhan-2027-01-04T09:00-yesilkoy-sogut-delihasanyurdu-kursunlu"
+  "id": "firat-hekimhan-2027-01-04T09:00-kursunlu-delihasanyurdu-sogut-yesilkoy"
  },
  {
   "kaynak": "firat",
@@ -249558,16 +249402,16 @@
   "ilce": "Merkez",
   "mahalleler": [
    "Beşoluk",
-   "Obuz",
    "Beydalı",
-   "Erbildi"
+   "Erbildi",
+   "Obuz"
   ],
-  "detay": "BEŞOLUK KÖYÜ BEŞOLUK / OBUZ KÖYÜ OBUZ / BEYDALI KÖYÜ BEYDALI / ERBİLDİ KÖYÜ ERBİLDİ",
+  "detay": "BEŞOLUK KÖYÜ BEŞOLUK / BEYDALI KÖYÜ BEYDALI / ERBİLDİ KÖYÜ ERBİLDİ / OBUZ KÖYÜ OBUZ",
   "baslangic": "2027-01-04T09:00",
   "bitis": "2027-01-04T16:30",
   "neden": "İşletme Bakım Çalışması (Müteahhit)",
   "tur": "planli",
-  "id": "firat-merkez-2027-01-04T09:00-besoluk-obuz-beydali-erbildi"
+  "id": "firat-merkez-2027-01-04T09:00-besoluk-beydali-erbildi-obuz"
  },
  {
   "kaynak": "firat",
@@ -251663,29 +251507,32 @@
   "il": "Bingöl",
   "ilce": "Adaklı",
   "mahalleler": [
-   "Gökçeli",
-   "Erbaşlar",
-   "Erler",
+   "Çamlıca",
+   "Çatma",
+   "Boyalı",
+   "Ayvadüzü",
+   "Bağlarpınarı",
+   "Yeşiltepe",
+   "Döşlüce",
+   "Arıca",
+   "Akbinek",
+   "Aktaş",
+   "Altınevler",
+   "Merkez",
+   "Sevkar",
+   "Çevreli",
    "Doğankaya",
    "Doluçay",
    "Dolutekne",
    "Elmaağaç",
    "Elmadüzü",
-   "Merkez",
-   "Güngörsün",
-   "Döşlüce",
-   "Yeşiltepe",
-   "Arıca",
-   "Akbinek",
-   "Aktaş",
-   "Altınevler",
-   "Ayvadüzü",
-   "Bağlarpınarı",
-   "Boyalı",
-   "Çamlıca",
-   "Çatma",
-   "Sevkar",
-   "Çevreli",
+   "Erbaşlar",
+   "Erler",
+   "Gökçeli",
+   "Hasbağlar",
+   "Kabaçalı",
+   "Kamışgölü",
+   "Karaçubuk",
    "Kaynakdüzü",
    "Kozlu",
    "Mercan",
@@ -251694,17 +251541,14 @@
    "Topağaçlar",
    "Yeldeğirmeni",
    "Afet Konutları",
-   "Hasbağlar",
-   "Kabaçalı",
-   "Kamışgölü",
-   "Karaçubuk"
+   "Güngörsün"
   ],
-  "detay": "GÖKÇELİ KÖYÜ / ERBAŞLAR KÖYÜ / ERLER KÖYÜ / DOĞANKAYA KÖYÜ / DOLUÇAY KÖYÜ / DOLUTEKNE KÖYÜ / ELMAAĞAÇ KÖYÜ / ELMADÜZÜ KÖYÜ / MERKEZ MAH. / GÜNGÖRSÜN MAH. / DÖŞLÜCE MAH. / YEŞİLTEPE MAH. / ARICA MAH. / AKBİNEK KÖYÜ / AKTAŞ KÖYÜ / ALTINEVLER KÖYÜ / AYVADÜZÜ KÖYÜ / BAĞLARPINARI KÖYÜ / BOYALI KÖYÜ / ÇAMLICA KÖYÜ / ÇATMA KÖYÜ / SEVKAR KÖYÜ / ÇEVRELİ KÖYÜ / KAYNAKDÜZÜ KÖYÜ / KOZLU KÖYÜ / MERCAN KÖYÜ / SARIDİBEK KÖYÜ / SÜTLÜCE KÖYÜ / TOPAĞAÇLAR KÖYÜ / YELDEĞİRMENİ KÖYÜ / AFET KONUTLARI MAH. / HASBAĞLAR KÖYÜ / KABAÇALI KÖYÜ / KAMIŞGÖLÜ KÖYÜ / KARAÇUBUK KÖYÜ",
+  "detay": "ÇAMLICA KÖYÜ / ÇATMA KÖYÜ / BOYALI KÖYÜ / AYVADÜZÜ KÖYÜ / BAĞLARPINARI KÖYÜ / YEŞİLTEPE MAH. / DÖŞLÜCE MAH. / ARICA MAH. / AKBİNEK KÖYÜ / AKTAŞ KÖYÜ / ALTINEVLER KÖYÜ / MERKEZ MAH. / SEVKAR KÖYÜ / ÇEVRELİ KÖYÜ / DOĞANKAYA KÖYÜ / DOLUÇAY KÖYÜ / DOLUTEKNE KÖYÜ / ELMAAĞAÇ KÖYÜ / ELMADÜZÜ KÖYÜ / ERBAŞLAR KÖYÜ / ERLER KÖYÜ / GÖKÇELİ KÖYÜ / HASBAĞLAR KÖYÜ / KABAÇALI KÖYÜ / KAMIŞGÖLÜ KÖYÜ / KARAÇUBUK KÖYÜ / KAYNAKDÜZÜ KÖYÜ / KOZLU KÖYÜ / MERCAN KÖYÜ / SARIDİBEK KÖYÜ / SÜTLÜCE KÖYÜ / TOPAĞAÇLAR KÖYÜ / YELDEĞİRMENİ KÖYÜ / AFET KONUTLARI MAH. / GÜNGÖRSÜN MAH.",
   "baslangic": "2027-01-04T09:30",
   "bitis": "2027-01-04T15:30",
   "neden": "İşletme Bakım Çalışması",
   "tur": "planli",
-  "id": "firat-adakli-2027-01-04T09:30-gokceli-erbaslar-erler-dogankaya-dolucay-dolutekne-elmaagac-"
+  "id": "firat-adakli-2027-01-04T09:30-camlica-catma-boyali-ayvaduzu-baglarpinari-yesiltepe-dosluce"
  },
  {
   "kaynak": "firat",
@@ -251726,36 +251570,36 @@
   "il": "Elazığ",
   "ilce": "Karakoçan",
   "mahalleler": [
-   "Yalıntaş",
-   "Yenikaya",
-   "Yücekonak",
-   "Akpınar",
-   "Okçular",
-   "Kavalcık",
-   "Özlüce",
-   "Alabal",
-   "Bazlama",
-   "Yeşilbelen",
-   "Sarıbaşak",
-   "Hamurkesen",
-   "Kızılpınar",
-   "Koçyiğitler",
-   "Kavakdere",
+   "Çalıkaya",
+   "Beydere",
    "Akarbaşı",
+   "Kızılpınar",
+   "Kavakdere",
    "Karakoçan",
    "Gündeğdi",
    "Doğanoğlu",
    "Çavuşyolu",
-   "Beydere",
-   "Çalıkaya",
-   "Çatalyol"
+   "Çatalyol",
+   "Yenikaya",
+   "Yücekonak",
+   "Akpınar",
+   "Alabal",
+   "Bazlama",
+   "Hamurkesen",
+   "Kavalcık",
+   "Özlüce",
+   "Sarıbaşak",
+   "Yeşilbelen",
+   "Okçular",
+   "Yalıntaş",
+   "Koçyiğitler"
   ],
-  "detay": "YALINTAŞ KÖYÜ / YENİKAYA KÖYÜ / YÜCEKONAK KÖYÜ / AKPINAR KÖYÜ / OKÇULAR KÖYÜ GÜLHÜSEYİN MEZRA / OKÇULAR KÖYÜ / KAVALCIK KÖYÜ / ÖZLÜCE KÖYÜ / ALABAL KÖYÜ / ALABAL KÖYÜ DEĞİRMENDERE MEZRA / BAZLAMA KÖYÜ / YEŞİLBELEN KÖYÜ / SARIBAŞAK KÖYÜ / HAMURKESEN KÖYÜ / KIZILPINAR KÖYÜ İNCELER MEZRA / KIZILPINAR KÖYÜ TATLICA MEZRA / KOÇYİĞİTLER KÖYÜ / OKÇULAR KÖYÜ ABDALAN MEZRA / KAVAKDERE KÖYÜ DÜĞÜNLÜ MEZRA / KIZILPINAR KÖYÜ / AKARBAŞI KÖYÜ / KAVAKDERE KÖYÜ / KARAKOÇAN KÖYÜ / GÜNDEĞDİ KÖYÜ / DOĞANOĞLU KÖYÜ / ÇAVUŞYOLU KÖYÜ / BEYDERE KÖYÜ / ÇALIKAYA KÖYÜ / ÇATALYOL KÖYÜ",
+  "detay": "ÇALIKAYA KÖYÜ / BEYDERE KÖYÜ / AKARBAŞI KÖYÜ / KIZILPINAR KÖYÜ TATLICA MEZRA / KIZILPINAR KÖYÜ İNCELER MEZRA / KIZILPINAR KÖYÜ / KAVAKDERE KÖYÜ / KARAKOÇAN KÖYÜ / GÜNDEĞDİ KÖYÜ / DOĞANOĞLU KÖYÜ / ÇAVUŞYOLU KÖYÜ / ÇATALYOL KÖYÜ / YENİKAYA KÖYÜ / YÜCEKONAK KÖYÜ / AKPINAR KÖYÜ / ALABAL KÖYÜ / ALABAL KÖYÜ DEĞİRMENDERE MEZRA / BAZLAMA KÖYÜ / HAMURKESEN KÖYÜ / KAVALCIK KÖYÜ / ÖZLÜCE KÖYÜ / SARIBAŞAK KÖYÜ / YEŞİLBELEN KÖYÜ / OKÇULAR KÖYÜ GÜLHÜSEYİN MEZRA / YALINTAŞ KÖYÜ / OKÇULAR KÖYÜ ABDALAN MEZRA / OKÇULAR KÖYÜ / KAVAKDERE KÖYÜ DÜĞÜNLÜ MEZRA / KOÇYİĞİTLER KÖYÜ",
   "baslangic": "2027-01-04T09:30",
   "bitis": "2027-01-04T15:30",
   "neden": "İşletme Bakım Çalışması",
   "tur": "planli",
-  "id": "firat-karakocan-2027-01-04T09:30-yalintas-yenikaya-yucekonak-akpinar-okcular-kavalcik-ozluce-"
+  "id": "firat-karakocan-2027-01-04T09:30-calikaya-beydere-akarbasi-kizilpinar-kavakdere-karakocan-gun"
  },
  {
   "kaynak": "firat",
@@ -251799,27 +251643,27 @@
   "il": "Elazığ",
   "ilce": "Merkez",
   "mahalleler": [
-   "Hankendi",
+   "Aşağıdemirtaş",
    "Tohumlu",
-   "Aşağıdemirtaş"
+   "Hankendi"
   ],
-  "detay": "HANKENDİ KÖYÜ YEŞİLKENT MEVKİİ / TOHUMLU KÖYÜ TOHUMLU / AŞAĞIDEMİRTAŞ KÖYÜ KESİKKÖPRÜ MEZRA",
+  "detay": "AŞAĞIDEMİRTAŞ KÖYÜ KESİKKÖPRÜ MEZRA / TOHUMLU KÖYÜ TOHUMLU / HANKENDİ KÖYÜ YEŞİLKENT MEVKİİ",
   "baslangic": "2027-01-04T09:30",
   "bitis": "2027-01-04T16:00",
   "neden": "Yatırım Çalışması",
   "tur": "planli",
-  "id": "firat-merkez-2027-01-04T09:30-hankendi-tohumlu-asagidemirtas"
+  "id": "firat-merkez-2027-01-04T09:30-asagidemirtas-tohumlu-hankendi"
  },
  {
   "kaynak": "firat",
   "il": "Bingöl",
   "ilce": "Merkez",
   "mahalleler": [
-   "Yeşilova",
-   "Sarıgümüş",
    "Küçükbaşköy",
    "Büyükbaşköy",
    "Hoşkar",
+   "Sarıgümüş",
+   "Yeşilova",
    "Akbudak",
    "Dügernan",
    "Alibir",
@@ -251847,28 +251691,28 @@
    "Tepebaşı",
    "Uzunsavat"
   ],
-  "detay": "YEŞİLOVA MAH. / SARIGÜMÜŞ MAH. / KÜÇÜKBAŞKÖY MAH. / BÜYÜKBAŞKÖY MAH. / HOŞKAR MAH. / AKBUDAK MAH. / DÜGERNAN KÖYÜ / ALİBİR KÖYÜ / AŞAĞIKÖY KÖYÜ / BİLALOĞLU KÖYÜ YUKARI MEVKİİ / ÇEVRİMPINAR KÖYÜ MERKEZ MEVKİİ / ÇEVRİMPINAR KÖYÜ ALATAŞ MEZRA / ÇİÇEKDERE KÖYÜ / ÇİÇEKDERE KÖYÜ ESKİKÖY MEZRA / ÇİÇEKDERE KÖYÜ KUŞLUCA MEZRA / ÇİRİŞ KÖYÜ / DİKME KÖYÜ MERKEZ MEVKİİ / DİKME KÖYÜ OVACIK MEZRA / DİREKLİ KÖYÜ / GÖKÇEKANAT KÖYÜ / KARTAL KÖYÜ MERKEZ MEVKİİ / EMTAĞ KÖYÜ MERKEZ MEVKİİ / KURUCA KÖYÜ / KURUDERE KÖYÜ / ORTAKÖY KÖYÜ / ŞABANKÖY KÖYÜ / TOPALAN KÖYÜ / YELESEN KÖYÜ / YOLÇATI KÖYÜ / BALIKLIÇAY KÖYÜ MERKEZ MEVKİİ / BALIKLIÇAY KÖYÜ ÜNLÜCE MEZRA / KURTULUŞ KÖYÜ / OĞULDERE KÖYÜ / SUDÜĞÜNÜ KÖYÜ ELMAÇAYIR MEZRA / SUDÜĞÜNÜ KÖYÜ ESENLER MEZRA / SUDÜĞÜNÜ KÖYÜ HAROÇAYIRI MEZRA / SUDÜĞÜNÜ KÖYÜ CAMİ MEVKİİ / SUDÜĞÜNÜ KÖYÜ ORTAOKUL MEVKİİ / TEPEBAŞI KÖYÜ / UZUNSAVAT KÖYÜ MERKEZ MEVKİİ",
+  "detay": "KÜÇÜKBAŞKÖY MAH. / BÜYÜKBAŞKÖY MAH. / HOŞKAR MAH. / SARIGÜMÜŞ MAH. / YEŞİLOVA MAH. / AKBUDAK MAH. / DÜGERNAN KÖYÜ / ALİBİR KÖYÜ / AŞAĞIKÖY KÖYÜ / BİLALOĞLU KÖYÜ YUKARI MEVKİİ / ÇEVRİMPINAR KÖYÜ MERKEZ MEVKİİ / ÇEVRİMPINAR KÖYÜ ALATAŞ MEZRA / ÇİÇEKDERE KÖYÜ / ÇİÇEKDERE KÖYÜ ESKİKÖY MEZRA / ÇİÇEKDERE KÖYÜ KUŞLUCA MEZRA / ÇİRİŞ KÖYÜ / DİKME KÖYÜ MERKEZ MEVKİİ / DİKME KÖYÜ OVACIK MEZRA / DİREKLİ KÖYÜ / GÖKÇEKANAT KÖYÜ / KARTAL KÖYÜ MERKEZ MEVKİİ / EMTAĞ KÖYÜ MERKEZ MEVKİİ / KURUCA KÖYÜ / KURUDERE KÖYÜ / ORTAKÖY KÖYÜ / ŞABANKÖY KÖYÜ / TOPALAN KÖYÜ / YELESEN KÖYÜ / YOLÇATI KÖYÜ / BALIKLIÇAY KÖYÜ MERKEZ MEVKİİ / BALIKLIÇAY KÖYÜ ÜNLÜCE MEZRA / KURTULUŞ KÖYÜ / OĞULDERE KÖYÜ / SUDÜĞÜNÜ KÖYÜ ELMAÇAYIR MEZRA / SUDÜĞÜNÜ KÖYÜ ESENLER MEZRA / SUDÜĞÜNÜ KÖYÜ HAROÇAYIRI MEZRA / SUDÜĞÜNÜ KÖYÜ CAMİ MEVKİİ / SUDÜĞÜNÜ KÖYÜ ORTAOKUL MEVKİİ / TEPEBAŞI KÖYÜ / UZUNSAVAT KÖYÜ MERKEZ MEVKİİ",
   "baslangic": "2027-01-04T09:30",
   "bitis": "2027-01-04T15:30",
   "neden": "İşletme Bakım Çalışması",
   "tur": "planli",
-  "id": "firat-merkez-2027-01-04T09:30-yesilova-sarigumus-kucukbaskoy-buyukbaskoy-hoskar-akbudak-du"
+  "id": "firat-merkez-2027-01-04T09:30-kucukbaskoy-buyukbaskoy-hoskar-sarigumus-yesilova-akbudak-du"
  },
  {
   "kaynak": "firat",
   "il": "Bingöl",
   "ilce": "Yayladere",
   "mahalleler": [
-   "Sürmelikoç",
    "Çikan",
-   "Kalkanlı"
+   "Kalkanlı",
+   "Sürmelikoç"
   ],
-  "detay": "SÜRMELİKOÇ KÖYÜ MERKEZ MEVKİİ / ÇİKAN KÖYÜ / KALKANLI KÖYÜ MERKEZ MEVKİİ",
+  "detay": "ÇİKAN KÖYÜ / KALKANLI KÖYÜ MERKEZ MEVKİİ / SÜRMELİKOÇ KÖYÜ MERKEZ MEVKİİ",
   "baslangic": "2027-01-04T09:30",
   "bitis": "2027-01-04T15:30",
   "neden": "İşletme Bakım Çalışması",
   "tur": "planli",
-  "id": "firat-yayladere-2027-01-04T09:30-surmelikoc-cikan-kalkanli"
+  "id": "firat-yayladere-2027-01-04T09:30-cikan-kalkanli-surmelikoc"
  },
  {
   "id": "sedas-107859-yigilca-2027-01-04T09:30",
@@ -252939,24 +252783,24 @@
   "il": "Elazığ",
   "ilce": "Maden",
   "mahalleler": [
-   "Koçkonağı",
-   "Topaluşağı",
-   "Yenibahçe",
-   "Naldöken",
    "Çalkaya",
    "Çayırköy",
    "Dutpınar",
    "Hanevleri",
+   "Naldöken",
    "Akboğa",
    "Eğrikavak",
-   "Işıktepe"
+   "Işıktepe",
+   "Koçkonağı",
+   "Topaluşağı",
+   "Yenibahçe"
   ],
-  "detay": "KOÇKONAĞI KÖYÜ / TOPALUŞAĞI KÖYÜ / YENİBAHÇE KÖYÜ / NALDÖKEN KÖYÜ KUTUŞAĞI MEZRA / ÇALKAYA KÖYÜ ZUĞUR EVLERİ MEZRA / ÇAYIRKÖY KÖYÜ AŞAĞI MEYDANCIK MEZRA / DUTPINAR KÖYÜ / DUTPINAR KÖYÜ BAKAÇAK MEZRA / DUTPINAR KÖYÜ BAĞARASI MEZRA / HANEVLERİ KÖYÜ / NALDÖKEN KÖYÜ / NALDÖKEN KÖYÜ BAHÇE MEZRA / NALDÖKEN KÖYÜ AKBURÇ MEZRA / AKBOĞA KÖYÜ / EĞRİKAVAK KÖYÜ / IŞIKTEPE KÖYÜ / IŞIKTEPE KÖYÜ KARATAŞ MEZRA / NALDÖKEN KÖYÜ YENİ MEZRA / NALDÖKEN KÖYÜ SARIYER MEZRA / ÇALKAYA KÖYÜ / ÇALKAYA KÖYÜ OSMAN ÇAYIR MEZRA",
+  "detay": "ÇALKAYA KÖYÜ / ÇALKAYA KÖYÜ OSMAN ÇAYIR MEZRA / ÇALKAYA KÖYÜ ZUĞUR EVLERİ MEZRA / ÇAYIRKÖY KÖYÜ AŞAĞI MEYDANCIK MEZRA / DUTPINAR KÖYÜ / DUTPINAR KÖYÜ BAKAÇAK MEZRA / DUTPINAR KÖYÜ BAĞARASI MEZRA / HANEVLERİ KÖYÜ / NALDÖKEN KÖYÜ / NALDÖKEN KÖYÜ BAHÇE MEZRA / NALDÖKEN KÖYÜ AKBURÇ MEZRA / NALDÖKEN KÖYÜ YENİ MEZRA / NALDÖKEN KÖYÜ SARIYER MEZRA / NALDÖKEN KÖYÜ KUTUŞAĞI MEZRA / AKBOĞA KÖYÜ / EĞRİKAVAK KÖYÜ / IŞIKTEPE KÖYÜ / IŞIKTEPE KÖYÜ KARATAŞ MEZRA / KOÇKONAĞI KÖYÜ / TOPALUŞAĞI KÖYÜ / YENİBAHÇE KÖYÜ",
   "baslangic": "2027-01-04T10:00",
   "bitis": "2027-01-04T16:30",
   "neden": "İşletme Bakım Çalışması (Ekip)",
   "tur": "planli",
-  "id": "firat-maden-2027-01-04T10:00-kockonagi-topalusagi-yenibahce-naldoken-calkaya-cayirkoy-dut"
+  "id": "firat-maden-2027-01-04T10:00-calkaya-cayirkoy-dutpinar-hanevleri-naldoken-akboga-egrikava"
  },
  {
   "kaynak": "firat",
@@ -254042,13 +253886,6 @@
   "il": "Malatya",
   "ilce": "Doğanyol",
   "mahalleler": [
-   "Konurtay",
-   "Mezraa",
-   "Poyraz",
-   "Ulutaş",
-   "Koldere",
-   "Yalınca",
-   "Yeşilköy",
    "Çolak",
    "İsak",
    "Gökçe",
@@ -254057,14 +253894,21 @@
    "Burçköy",
    "Damlı",
    "Gevheruşağı",
-   "Gümüşsu"
+   "Gümüşsu",
+   "Koldere",
+   "Konurtay",
+   "Mezraa",
+   "Poyraz",
+   "Ulutaş",
+   "Yalınca",
+   "Yeşilköy"
   ],
-  "detay": "KONURTAY MAH. / MEZRAA MAH. / POYRAZ MAH. / ULUTAŞ MAH. / KOLDERE MAH. / YALINCA MAH. / YEŞİLKÖY MAH. / ÇOLAK MAH. / İSAK MAH. / GÖKÇE MAH. / AKKENT MAH. / BEHRAMLI MAH. / BURÇKÖY MAH. / DAMLI MAH. / GEVHERUŞAĞI MAH. / GÜMÜŞSU MAH.",
+  "detay": "ÇOLAK MAH. / İSAK MAH. / GÖKÇE MAH. / AKKENT MAH. / BEHRAMLI MAH. / BURÇKÖY MAH. / DAMLI MAH. / GEVHERUŞAĞI MAH. / GÜMÜŞSU MAH. / KOLDERE MAH. / KONURTAY MAH. / MEZRAA MAH. / POYRAZ MAH. / ULUTAŞ MAH. / YALINCA MAH. / YEŞİLKÖY MAH.",
   "baslangic": "2027-01-04T14:30",
   "bitis": "2027-01-04T16:30",
   "neden": "Teiaş Çalışması",
   "tur": "planli",
-  "id": "firat-doganyol-2027-01-04T14:30-konurtay-mezraa-poyraz-ulutas-koldere-yalinca-yesilkoy-colak"
+  "id": "firat-doganyol-2027-01-04T14:30-colak-isak-gokce-akkent-behramli-burckoy-damli-gevherusagi-g"
  },
  {
   "kaynak": "firat",
@@ -254085,92 +253929,44 @@
   "il": "Malatya",
   "ilce": "Kale (Malatya)",
   "mahalleler": [
+   "Karaağaç",
+   "Gülenköy",
+   "Karahüseyin",
+   "Salkımlı",
+   "Kıyıcak",
+   "Kozluk",
    "Yenidamlar",
    "Darıpınar",
-   "Kıyıcak",
-   "Uzunhüseyin",
-   "Salkımlı",
    "Uyanık",
-   "Kozluk",
+   "Uzunhüseyin",
+   "Akça",
    "Akuşağı",
-   "Karahüseyin",
-   "Gülenköy",
-   "Karaağaç",
    "Soğukpınar",
    "Üçdeğirmen",
-   "Akça",
+   "Güneyce",
+   "Kumluyazı",
+   "Mahmut Dursun",
    "Abuşoğlu",
    "Bağlıca",
    "Dedeköy",
-   "Düztarla",
-   "Güneyce",
-   "Kumluyazı",
-   "Mahmut Dursun"
+   "Düztarla"
   ],
-  "detay": "YENİDAMLAR MAH. / DARIPINAR MAH. / KIYICAK MAH. / UZUNHÜSEYİN MAH. / SALKIMLI MAH. / UYANIK MAH. / KOZLUK MAH. / AKUŞAĞI MAH. / KARAHÜSEYİN MAH. / GÜLENKÖY MAH. / KARAAĞAÇ MAH. / SOĞUKPINAR MAH. / ÜÇDEĞİRMEN MAH. / AKÇA MAH. / ABUŞOĞLU MAH. / BAĞLICA MAH. / DEDEKÖY MAH. / DÜZTARLA MAH. / GÜNEYCE MAH. / KUMLUYAZI MAH. / MAHMUT DURSUN MAH.",
+  "detay": "KARAAĞAÇ MAH. / GÜLENKÖY MAH. / KARAHÜSEYİN MAH. / SALKIMLI MAH. / KIYICAK MAH. / KOZLUK MAH. / YENİDAMLAR MAH. / DARIPINAR MAH. / UYANIK MAH. / UZUNHÜSEYİN MAH. / AKÇA MAH. / AKUŞAĞI MAH. / SOĞUKPINAR MAH. / ÜÇDEĞİRMEN MAH. / GÜNEYCE MAH. / KUMLUYAZI MAH. / MAHMUT DURSUN MAH. / ABUŞOĞLU MAH. / BAĞLICA MAH. / DEDEKÖY MAH. / DÜZTARLA MAH.",
   "baslangic": "2027-01-04T14:30",
   "bitis": "2027-01-04T16:30",
   "neden": "Teiaş Çalışması",
   "tur": "planli",
-  "id": "firat-kale-malatya-2027-01-04T14:30-yenidamlar-daripinar-kiyicak-uzunhuseyin-salkimli-uyanik-koz"
+  "id": "firat-kale-malatya-2027-01-04T14:30-karaagac-gulenkoy-karahuseyin-salkimli-kiyicak-kozluk-yenida"
  },
  {
   "kaynak": "firat",
   "il": "Malatya",
   "ilce": "Pütürge",
   "mahalleler": [
-   "Örnekköy",
-   "Pazarcık",
-   "Örencik",
-   "Poskıran",
-   "Meşedibi",
-   "Ormaniçi",
-   "Koçköy",
-   "Köklükaya",
-   "Çukuroymağı",
-   "Karşıyaka",
-   "Esencik",
-   "Ersele",
-   "Alihan",
-   "Tatlıcak",
-   "Arıtoprak",
-   "Başmezra",
-   "Taşmış",
-   "Teluşağı",
-   "Şiro Taraksu",
-   "Uzunkoru",
-   "Yamaç",
-   "Yediyol",
-   "Büyüköz",
-   "Çamlıdere",
-   "Esenlik",
-   "Gertan",
-   "Kayadere",
-   "Korucak",
-   "Kozluk",
-   "Körme",
-   "Sahilköy",
-   "Şükan",
-   "Söğütlü",
-   "Taştepe",
-   "Tekederesi",
-   "Ulutaş",
-   "Uzuntaş",
-   "Gündüz",
    "Deredüzü",
-   "Gündeğer",
-   "Karakaya",
-   "Erdemler",
-   "Kavaklıdere",
-   "Gözlüce",
-   "Yazıca",
-   "Yeşildere",
-   "Üçyaka",
-   "Yandere",
-   "Aliçeri",
+   "Çukuroymağı",
    "Ağalar",
    "Hatip",
-   "Örmeli",
    "Köylü",
    "Taşbaşı",
    "Tepehan",
@@ -254186,32 +253982,80 @@
    "Bölünmez",
    "Çayköy",
    "Çengelli",
-   "Çığırlı"
+   "Çığırlı",
+   "Ersele",
+   "Erdemler",
+   "Esencik",
+   "Kavaklıdere",
+   "Gözlüce",
+   "Gündeğer",
+   "Gündüz",
+   "Karakaya",
+   "Karşıyaka",
+   "Koçköy",
+   "Köklükaya",
+   "Poskıran",
+   "Meşedibi",
+   "Ormaniçi",
+   "Örencik",
+   "Örmeli",
+   "Örnekköy",
+   "Pazarcık",
+   "Taşmış",
+   "Tatlıcak",
+   "Teluşağı",
+   "Şiro Taraksu",
+   "Uzunkoru",
+   "Yamaç",
+   "Yediyol",
+   "Alihan",
+   "Arıtoprak",
+   "Başmezra",
+   "Büyüköz",
+   "Çamlıdere",
+   "Esenlik",
+   "Gertan",
+   "Kayadere",
+   "Korucak",
+   "Kozluk",
+   "Körme",
+   "Sahilköy",
+   "Şükan",
+   "Söğütlü",
+   "Taştepe",
+   "Tekederesi",
+   "Ulutaş",
+   "Uzuntaş",
+   "Üçyaka",
+   "Yandere",
+   "Yazıca",
+   "Yeşildere",
+   "Aliçeri"
   ],
-  "detay": "ÖRNEKKÖY MAH. / PAZARCIK MAH. / ÖRENCİK MAH. / POSKIRAN MAH. / MEŞEDİBİ MAH. / ORMANİÇİ MAH. / KOÇKÖY MAH. / KÖKLÜKAYA MAH. / ÇUKUROYMAĞI MAH. / KARŞIYAKA MAH. / ESENCİK MAH. / ERSELE MAH. / ALİHAN MAH. / TATLICAK MAH. / ARITOPRAK MAH. / BAŞMEZRA MAH. / TAŞMIŞ MAH. / TELUŞAĞI MAH. / ŞİRO TARAKSU MAH. / UZUNKORU MAH. / YAMAÇ MAH. / YEDİYOL MAH. / BÜYÜKÖZ MAH. / ÇAMLIDERE MAH. / ESENLİK MAH. / GERTAN MAH. / KAYADERE MAH. / KORUCAK MAH. / KOZLUK MAH. / KÖRME MAH. / SAHİLKÖY MAH. / ŞÜKAN MAH. / SÖĞÜTLÜ MAH. / TAŞTEPE MAH. / TEKEDERESİ MAH. / ULUTAŞ MAH. / UZUNTAŞ MAH. / GÜNDÜZ MAH. / DEREDÜZÜ MAH. / GÜNDEĞER MAH. / KARAKAYA MAH. / ERDEMLER MAH. / KAVAKLIDERE MAH. / GÖZLÜCE MAH. / YAZICA MAH. / YEŞİLDERE MAH. / ÜÇYAKA MAH. / YANDERE MAH. / ALİÇERİ MAH. / AĞALAR MAH. / HATİP MAH. / ÖRMELİ MAH. / KÖYLÜ MAH. / TAŞBAŞI MAH. / TEPEHAN MAH. / NOHUTLU MAH. / AKTARLA MAH. / ARINLI MAH. / ARSLANKENT MAH. / BAKIMLI MAH. / BALPINARI MAH. / BAYIRKÖY MAH. / BELENKÖY MAH. / BÖLÜKKAYA MAH. / BÖLÜNMEZ MAH. / ÇAYKÖY MAH. / ÇENGELLİ MAH. / ÇIĞIRLI MAH.",
+  "detay": "DEREDÜZÜ MAH. / ÇUKUROYMAĞI MAH. / AĞALAR MAH. / HATİP MAH. / KÖYLÜ MAH. / TAŞBAŞI MAH. / TEPEHAN MAH. / NOHUTLU MAH. / AKTARLA MAH. / ARINLI MAH. / ARSLANKENT MAH. / BAKIMLI MAH. / BALPINARI MAH. / BAYIRKÖY MAH. / BELENKÖY MAH. / BÖLÜKKAYA MAH. / BÖLÜNMEZ MAH. / ÇAYKÖY MAH. / ÇENGELLİ MAH. / ÇIĞIRLI MAH. / ERSELE MAH. / ERDEMLER MAH. / ESENCİK MAH. / KAVAKLIDERE MAH. / GÖZLÜCE MAH. / GÜNDEĞER MAH. / GÜNDÜZ MAH. / KARAKAYA MAH. / KARŞIYAKA MAH. / KOÇKÖY MAH. / KÖKLÜKAYA MAH. / POSKIRAN MAH. / MEŞEDİBİ MAH. / ORMANİÇİ MAH. / ÖRENCİK MAH. / ÖRMELİ MAH. / ÖRNEKKÖY MAH. / PAZARCIK MAH. / TAŞMIŞ MAH. / TATLICAK MAH. / TELUŞAĞI MAH. / ŞİRO TARAKSU MAH. / UZUNKORU MAH. / YAMAÇ MAH. / YEDİYOL MAH. / ALİHAN MAH. / ARITOPRAK MAH. / BAŞMEZRA MAH. / BÜYÜKÖZ MAH. / ÇAMLIDERE MAH. / ESENLİK MAH. / GERTAN MAH. / KAYADERE MAH. / KORUCAK MAH. / KOZLUK MAH. / KÖRME MAH. / SAHİLKÖY MAH. / ŞÜKAN MAH. / SÖĞÜTLÜ MAH. / TAŞTEPE MAH. / TEKEDERESİ MAH. / ULUTAŞ MAH. / UZUNTAŞ MAH. / ÜÇYAKA MAH. / YANDERE MAH. / YAZICA MAH. / YEŞİLDERE MAH. / ALİÇERİ MAH.",
   "baslangic": "2027-01-04T14:30",
   "bitis": "2027-01-04T16:30",
   "neden": "Teiaş Çalışması",
   "tur": "planli",
-  "id": "firat-puturge-2027-01-04T14:30-ornekkoy-pazarcik-orencik-poskiran-mesedibi-ormanici-kockoy-"
+  "id": "firat-puturge-2027-01-04T14:30-dereduzu-cukuroymagi-agalar-hatip-koylu-tasbasi-tepehan-nohu"
  },
  {
   "kaynak": "firat",
   "il": "Malatya",
   "ilce": "Yeşilyurt (Malatya)",
   "mahalleler": [
+   "Üçgöze",
    "Salkonak",
    "Gündüzbey",
-   "Üçgöze",
    "Zaviye",
    "Çukurdere"
   ],
-  "detay": "SALKONAK MAH. / GÜNDÜZBEY MAH. / ÜÇGÖZE MAH. / ZAVİYE MAH. / ÇUKURDERE MAH.",
+  "detay": "ÜÇGÖZE MAH. / SALKONAK MAH. / GÜNDÜZBEY MAH. / ZAVİYE MAH. / ÇUKURDERE MAH.",
   "baslangic": "2027-01-04T14:30",
   "bitis": "2027-01-04T16:30",
   "neden": "Teiaş Çalışması",
   "tur": "planli",
-  "id": "firat-yesilyurt-malatya-2027-01-04T14:30-salkonak-gunduzbey-ucgoze-zaviye-cukurdere"
+  "id": "firat-yesilyurt-malatya-2027-01-04T14:30-ucgoze-salkonak-gunduzbey-zaviye-cukurdere"
  },
  {
   "kaynak": "uludag",
@@ -256463,22 +256307,6 @@
  },
  {
   "kaynak": "firat",
-  "il": "Elazığ",
-  "ilce": "Merkez",
-  "mahalleler": [
-   "Ataşehir",
-   "Safran",
-   "Gümüşbağlar"
-  ],
-  "detay": "ATAŞEHİR MAH. / SAFRAN MAH. / GÜMÜŞBAĞLAR KÖYÜ DÜZLER-GÜLMEZ",
-  "baslangic": "2027-01-05T09:00",
-  "bitis": "2027-01-05T16:00",
-  "neden": "Yatırım Çalışması",
-  "tur": "planli",
-  "id": "firat-merkez-2027-01-05T09:00-atasehir-safran-gumusbaglar"
- },
- {
-  "kaynak": "firat",
   "il": "Tunceli",
   "ilce": "Merkez",
   "mahalleler": [
@@ -256505,6 +256333,22 @@
   "neden": "İşletme Bakım Çalışması (Müteahhit)",
   "tur": "planli",
   "id": "firat-merkez-2027-01-05T09:00-aydincik-salkaya"
+ },
+ {
+  "kaynak": "firat",
+  "il": "Elazığ",
+  "ilce": "Merkez",
+  "mahalleler": [
+   "Safran",
+   "Gümüşbağlar",
+   "Ataşehir"
+  ],
+  "detay": "SAFRAN MAH. / GÜMÜŞBAĞLAR KÖYÜ DÜZLER-GÜLMEZ / ATAŞEHİR MAH.",
+  "baslangic": "2027-01-05T09:00",
+  "bitis": "2027-01-05T16:00",
+  "neden": "Yatırım Çalışması",
+  "tur": "planli",
+  "id": "firat-merkez-2027-01-05T09:00-safran-gumusbaglar-atasehir"
  },
  {
   "kaynak": "firat",
@@ -256556,6 +256400,23 @@
   "il": "Malatya",
   "ilce": "Yeşilyurt (Malatya)",
   "mahalleler": [
+   "Melekbaba",
+   "Çarmuzu",
+   "Kaynarca",
+   "Yeni"
+  ],
+  "detay": "MELEKBABA MAH. / ÇARMUZU MAH. / KAYNARCA MAH. / YENİ MAH.",
+  "baslangic": "2027-01-05T09:00",
+  "bitis": "2027-01-05T17:00",
+  "neden": "İşletme Bakım Çalışması (Müteahhit)",
+  "tur": "planli",
+  "id": "firat-yesilyurt-malatya-2027-01-05T09:00-melekbaba-carmuzu-kaynarca-yeni"
+ },
+ {
+  "kaynak": "firat",
+  "il": "Malatya",
+  "ilce": "Yeşilyurt (Malatya)",
+  "mahalleler": [
    "Şeyh Bayram"
   ],
   "detay": "ŞEYH BAYRAM MAH.",
@@ -256564,23 +256425,6 @@
   "neden": "İşletme Bakım Çalışması (Müteahhit)",
   "tur": "planli",
   "id": "firat-yesilyurt-malatya-2027-01-05T09:00-seyh-bayram"
- },
- {
-  "kaynak": "firat",
-  "il": "Malatya",
-  "ilce": "Yeşilyurt (Malatya)",
-  "mahalleler": [
-   "Yeni",
-   "Kaynarca",
-   "Melekbaba",
-   "Çarmuzu"
-  ],
-  "detay": "YENİ MAH. / KAYNARCA MAH. / MELEKBABA MAH. / ÇARMUZU MAH.",
-  "baslangic": "2027-01-05T09:00",
-  "bitis": "2027-01-05T17:00",
-  "neden": "İşletme Bakım Çalışması (Müteahhit)",
-  "tur": "planli",
-  "id": "firat-yesilyurt-malatya-2027-01-05T09:00-yeni-kaynarca-melekbaba-carmuzu"
  },
  {
   "id": "sedas-107734-karamursel-2027-01-05T09:00",
@@ -258248,18 +258092,18 @@
   "il": "Elazığ",
   "ilce": "Sivrice",
   "mahalleler": [
-   "Akbuğday",
    "Alaattinköy",
    "Başkaynak",
    "Elmasuyu",
-   "Üçlerce"
+   "Üçlerce",
+   "Akbuğday"
   ],
-  "detay": "AKBUĞDAY KÖYÜ / AKBUĞDAY KÖYÜ ELBİSTAN MEZRA / ALAATTİNKÖY KÖYÜ / BAŞKAYNAK KÖYÜ / ELMASUYU KÖYÜ / ÜÇLERCE KÖYÜ",
+  "detay": "ALAATTİNKÖY KÖYÜ / BAŞKAYNAK KÖYÜ / ELMASUYU KÖYÜ / ÜÇLERCE KÖYÜ / AKBUĞDAY KÖYÜ / AKBUĞDAY KÖYÜ ELBİSTAN MEZRA",
   "baslangic": "2027-01-05T09:30",
   "bitis": "2027-01-05T16:30",
   "neden": "Yatırım Çalışması",
   "tur": "planli",
-  "id": "firat-sivrice-2027-01-05T09:30-akbugday-alaattinkoy-baskaynak-elmasuyu-uclerce"
+  "id": "firat-sivrice-2027-01-05T09:30-alaattinkoy-baskaynak-elmasuyu-uclerce-akbugday"
  },
  {
   "id": "sedas-107923-merkez-2027-01-05T09:30",
@@ -258812,40 +258656,42 @@
   "il": "Elazığ",
   "ilce": "Alacakaya",
   "mahalleler": [
-   "Çataklı",
    "Gülaman",
    "Bakladamlar",
    "Çakmakkaya",
-   "Gündoğdu",
-   "Sularbaşı",
+   "Çataklı",
    "Esenlik",
-   "Merkez",
-   "Kayranlı",
-   "Yalnızdamlar",
-   "Altınçanak",
    "Gürçubuk",
    "Halkalı",
    "İncebayır",
+   "Kayranlı",
+   "Yalnızdamlar",
+   "Altınçanak",
+   "Merkez",
+   "Gündoğdu",
+   "Sularbaşı",
    "Altıoluk"
   ],
-  "detay": "ÇATAKLI KÖYÜ ÇALLICA MEZRA / ÇATAKLI KÖYÜ / GÜLAMAN MAH. / BAKLADAMLAR KÖYÜ / ÇAKMAKKAYA KÖYÜ / GÜNDOĞDU MAH. / SULARBAŞI MAH. / ESENLİK KÖYÜ / MERKEZ MAH. / KAYRANLI KÖYÜ / YALNIZDAMLAR KÖYÜ / ALTINÇANAK MAH. / GÜRÇUBUK KÖYÜ / HALKALI KÖYÜ / İNCEBAYIR KÖYÜ / İNCEBAYIR KÖYÜ YILMAZ MEZRA / ALTIOLUK MAH.",
+  "detay": "GÜLAMAN MAH. / BAKLADAMLAR KÖYÜ / ÇAKMAKKAYA KÖYÜ / ÇATAKLI KÖYÜ / ÇATAKLI KÖYÜ ÇALLICA MEZRA / ESENLİK KÖYÜ / GÜRÇUBUK KÖYÜ / HALKALI KÖYÜ / İNCEBAYIR KÖYÜ / İNCEBAYIR KÖYÜ YILMAZ MEZRA / KAYRANLI KÖYÜ / YALNIZDAMLAR KÖYÜ / ALTINÇANAK MAH. / MERKEZ MAH. / GÜNDOĞDU MAH. / SULARBAŞI MAH. / ALTIOLUK MAH.",
   "baslangic": "2027-01-05T10:00",
   "bitis": "2027-01-05T14:00",
   "neden": "İşletme Bakım Çalışması",
   "tur": "planli",
-  "id": "firat-alacakaya-2027-01-05T10:00-catakli-gulaman-bakladamlar-cakmakkaya-gundogdu-sularbasi-es"
+  "id": "firat-alacakaya-2027-01-05T10:00-gulaman-bakladamlar-cakmakkaya-catakli-esenlik-gurcubuk-halk"
  },
  {
   "kaynak": "firat",
   "il": "Elazığ",
   "ilce": "Arıcak",
   "mahalleler": [
-   "Küplüce",
-   "Kayahisar",
-   "Yoğunbilek",
    "Mustafa Çelebi",
-   "Ormanpınar",
-   "Haberci",
+   "Yoğunbilek",
+   "Saman",
+   "Halil Yavuz",
+   "Hürriyet",
+   "Gümüşyaka",
+   "Serinevler",
+   "Zeynet",
    "Yaylabaşı",
    "Kaplanbağ",
    "Cami",
@@ -258853,28 +258699,26 @@
    "Güleç",
    "Güvenevler",
    "Kışla",
-   "Saman",
-   "Halil Yavuz",
-   "Hürriyet",
-   "Gümüşyaka",
-   "Serinevler",
-   "Zeynet",
+   "Haberci",
+   "Kutlu Düğün",
    "Merkez",
    "Ziyaret",
    "Bozçavuş",
    "Çevrecik",
-   "Erbağı",
    "Göründü",
    "Kambertepe",
    "Karakaş",
-   "Kutlu Düğün"
+   "Erbağı",
+   "Kayahisar",
+   "Küplüce",
+   "Ormanpınar"
   ],
-  "detay": "KÜPLÜCE KÖYÜ ILICAK MEZRA / KÜPLÜCE KÖYÜ AKYILDIZ MEZRA / KAYAHİSAR KÖYÜ BOĞAZLI MEZRA / KAYAHİSAR KÖYÜ / KÜPLÜCE KÖYÜ / KÜPLÜCE KÖYÜ ALBAYRAK MEZRA / YOĞUNBİLEK KÖYÜ / YOĞUNBİLEK KÖYÜ UZUN SÖĞÜT MEZRA / YOĞUNBİLEK KÖYÜ GÖZTEPE MEZRA / MUSTAFA ÇELEBİ MAH. / ORMANPINAR KÖYÜ / HABERCİ MAH. / YAYLABAŞI MAH. / KAPLANBAĞ MAH. / CAMİ MAH. / CUMHURİYET MAH. / GÜLEÇ MAH. / GÜVENEVLER MAH. / KIŞLA MAH. / SAMAN MAH. / HALİL YAVUZ MAH. / HÜRRİYET MAH. / GÜMÜŞYAKA MAH. / SERİNEVLER MAH. / ZEYNET MAH. / MERKEZ MAH. / ZİYARET MAH. / BOZÇAVUŞ KÖYÜ / ÇEVRECİK KÖYÜ / ERBAĞI KÖYÜ / GÖRÜNDÜ KÖYÜ / KAMBERTEPE KÖYÜ / KARAKAŞ KÖYÜ TİL MEZRA / KUTLU DÜĞÜN MAH. / KARAKAŞ KÖYÜ",
+  "detay": "MUSTAFA ÇELEBİ MAH. / YOĞUNBİLEK KÖYÜ GÖZTEPE MEZRA / YOĞUNBİLEK KÖYÜ / YOĞUNBİLEK KÖYÜ UZUN SÖĞÜT MEZRA / SAMAN MAH. / HALİL YAVUZ MAH. / HÜRRİYET MAH. / GÜMÜŞYAKA MAH. / SERİNEVLER MAH. / ZEYNET MAH. / YAYLABAŞI MAH. / KAPLANBAĞ MAH. / CAMİ MAH. / CUMHURİYET MAH. / GÜLEÇ MAH. / GÜVENEVLER MAH. / KIŞLA MAH. / HABERCİ MAH. / KUTLU DÜĞÜN MAH. / MERKEZ MAH. / ZİYARET MAH. / BOZÇAVUŞ KÖYÜ / ÇEVRECİK KÖYÜ / GÖRÜNDÜ KÖYÜ / KAMBERTEPE KÖYÜ / KARAKAŞ KÖYÜ TİL MEZRA / ERBAĞI KÖYÜ / KARAKAŞ KÖYÜ / KAYAHİSAR KÖYÜ BOĞAZLI MEZRA / KAYAHİSAR KÖYÜ / KÜPLÜCE KÖYÜ / KÜPLÜCE KÖYÜ ALBAYRAK MEZRA / KÜPLÜCE KÖYÜ AKYILDIZ MEZRA / KÜPLÜCE KÖYÜ ILICAK MEZRA / ORMANPINAR KÖYÜ",
   "baslangic": "2027-01-05T10:00",
   "bitis": "2027-01-05T14:00",
   "neden": "İşletme Bakım Çalışması",
   "tur": "planli",
-  "id": "firat-aricak-2027-01-05T10:00-kupluce-kayahisar-yogunbilek-mustafa-celebi-ormanpinar-haber"
+  "id": "firat-aricak-2027-01-05T10:00-mustafa-celebi-yogunbilek-saman-halil-yavuz-hurriyet-gumusya"
  },
  {
   "kaynak": "firat",
@@ -258896,25 +258740,25 @@
   "il": "Bingöl",
   "ilce": "Yayladere",
   "mahalleler": [
-   "Çayağzı",
-   "Çikan",
-   "Kalkanlı",
-   "Yaylabağ",
    "Yavuztaş",
    "Akçadamlar",
    "Hasköy",
-   "Merkez",
-   "Yolgüden",
    "Haktanır",
    "Aydınlar",
-   "Çalıkağıl"
+   "Çalıkağıl",
+   "Merkez",
+   "Yolgüden",
+   "Çayağzı",
+   "Kalkanlı",
+   "Yaylabağ",
+   "Çikan"
   ],
-  "detay": "ÇAYAĞZI KÖYÜ ELMACIK MEZRA / ÇİKAN KÖYÜ / KALKANLI KÖYÜ MERKEZ MEVKİİ / YAYLABAĞ KÖYÜ MERKEZ MEVKİİ / YAVUZTAŞ KÖYÜ YAVUZTAŞ MEVKİİ / AKÇADAMLAR MAH. / HASKÖY MAH. / MERKEZ MAH. / YOLGÜDEN MAH. / HAKTANIR MAH. / AYDINLAR KÖYÜ BÖLÜKÖREN MEZRA / ÇALIKAĞIL KÖYÜ MERKEZ MEVKİİ / ÇAYAĞZI KÖYÜ MERKEZ MEVKİİ",
+  "detay": "YAVUZTAŞ KÖYÜ YAVUZTAŞ MEVKİİ / AKÇADAMLAR MAH. / HASKÖY MAH. / HAKTANIR MAH. / AYDINLAR KÖYÜ BÖLÜKÖREN MEZRA / ÇALIKAĞIL KÖYÜ MERKEZ MEVKİİ / MERKEZ MAH. / YOLGÜDEN MAH. / ÇAYAĞZI KÖYÜ MERKEZ MEVKİİ / ÇAYAĞZI KÖYÜ ELMACIK MEZRA / KALKANLI KÖYÜ MERKEZ MEVKİİ / YAYLABAĞ KÖYÜ MERKEZ MEVKİİ / ÇİKAN KÖYÜ",
   "baslangic": "2027-01-05T10:00",
   "bitis": "2027-01-05T18:00",
   "neden": "İşletme Bakım Çalışması",
   "tur": "planli",
-  "id": "firat-yayladere-2027-01-05T10:00-cayagzi-cikan-kalkanli-yaylabag-yavuztas-akcadamlar-haskoy-m"
+  "id": "firat-yayladere-2027-01-05T10:00-yavuztas-akcadamlar-haskoy-haktanir-aydinlar-calikagil-merke"
  },
  {
   "id": "sedas-107862-yigilca-2027-01-05T10:00",
@@ -261564,10 +261408,9 @@
   "il": "Malatya",
   "ilce": "Akçadağ",
   "mahalleler": [
-   "Küçükkürne",
+   "Çakıllıpınar",
    "Eğin",
    "Aksüt",
-   "Çakıllıpınar",
    "Demirciler",
    "Güneşli",
    "Kasımuşağı",
@@ -261577,14 +261420,15 @@
    "Çobanuşağı",
    "Kayadibi",
    "Kolköy",
-   "Kurtuşağı"
+   "Kurtuşağı",
+   "Küçükkürne"
   ],
-  "detay": "KÜÇÜKKÜRNE MAH. / EĞİN MAH. / AKSÜT MAH. / ÇAKILLIPINAR MAH. / DEMİRCİLER MAH. / GÜNEŞLİ MAH. / KASIMUŞAĞI MAH. / LEVENT MAH. / BÜYÜKKÖY MAH. / ÇATALBAHÇE MAH. / ÇOBANUŞAĞI MAH. / KAYADİBİ MAH. / KOLKÖY MAH. / KURTUŞAĞI MAH.",
+  "detay": "ÇAKILLIPINAR MAH. / EĞİN MAH. / AKSÜT MAH. / DEMİRCİLER MAH. / GÜNEŞLİ MAH. / KASIMUŞAĞI MAH. / LEVENT MAH. / BÜYÜKKÖY MAH. / ÇATALBAHÇE MAH. / ÇOBANUŞAĞI MAH. / KAYADİBİ MAH. / KOLKÖY MAH. / KURTUŞAĞI MAH. / KÜÇÜKKÜRNE MAH.",
   "baslangic": "2027-01-06T09:00",
   "bitis": "2027-01-06T17:00",
   "neden": "İşletme Bakım Çalışması (Ekip)",
   "tur": "planli",
-  "id": "firat-akcadag-2027-01-06T09:00-kucukkurne-egin-aksut-cakillipinar-demirciler-gunesli-kasimu"
+  "id": "firat-akcadag-2027-01-06T09:00-cakillipinar-egin-aksut-demirciler-gunesli-kasimusagi-levent"
  },
  {
   "kaynak": "firat",
@@ -262739,7 +262583,7 @@
    "Polatköy",
    "Yıldızhan"
   ],
-  "detay": "KAVAK KÖYÜ KAVAK KARA ALİ MEZRA / KAVAK KÖYÜ KAVAK KÜÇÜK BİLAL MEZRA / ALTINTARLA KÖYÜ / BAHÇEDERE KÖYÜ / ÇAKIROĞLU KÖYÜ MOLLALAR MEZRA / ÇAKIROĞLU KÖYÜ TELLOLAR MEZRA / KAVAK KÖYÜ / ÇAKIROĞLU KÖYÜ / DURMUŞTEPE KÖYÜ KARAGÜLLE MEZRA / HATUNKÖY KÖYÜ / IŞIKTEPE KÖYÜ / DURMUŞTEPE KÖYÜ GÜVENDİK MEZRA / DURMUŞTEPE KÖYÜ SİNAN MEZRA / POLATKÖY KÖYÜ TEPE MEZRA / YILDIZHAN KÖYÜ",
+  "detay": "KAVAK KÖYÜ / KAVAK KÖYÜ KAVAK KARA ALİ MEZRA / KAVAK KÖYÜ KAVAK KÜÇÜK BİLAL MEZRA / ALTINTARLA KÖYÜ / BAHÇEDERE KÖYÜ / ÇAKIROĞLU KÖYÜ MOLLALAR MEZRA / ÇAKIROĞLU KÖYÜ TELLOLAR MEZRA / ÇAKIROĞLU KÖYÜ / DURMUŞTEPE KÖYÜ GÜVENDİK MEZRA / DURMUŞTEPE KÖYÜ SİNAN MEZRA / DURMUŞTEPE KÖYÜ KARAGÜLLE MEZRA / HATUNKÖY KÖYÜ / IŞIKTEPE KÖYÜ / POLATKÖY KÖYÜ TEPE MEZRA / YILDIZHAN KÖYÜ",
   "baslangic": "2027-01-06T09:30",
   "bitis": "2027-01-06T16:30",
   "neden": "Yatırım Çalışması",
@@ -263438,30 +263282,30 @@
   "il": "Malatya",
   "ilce": "Battalgazi",
   "mahalleler": [
-   "Merkez Beydağı",
-   "Paşaköşkü"
+   "Paşaköşkü",
+   "Merkez Beydağı"
   ],
-  "detay": "MERKEZ BEYDAĞI MAH. / PAŞAKÖŞKÜ MAH.",
+  "detay": "PAŞAKÖŞKÜ MAH. / MERKEZ BEYDAĞI MAH.",
   "baslangic": "2027-01-06T12:00",
   "bitis": "2027-01-06T14:30",
   "neden": "Teiaş Çalışması",
   "tur": "planli",
-  "id": "firat-battalgazi-2027-01-06T12:00-merkez-beydagi-pasakosku"
+  "id": "firat-battalgazi-2027-01-06T12:00-pasakosku-merkez-beydagi"
  },
  {
   "kaynak": "firat",
   "il": "Malatya",
   "ilce": "Yeşilyurt (Malatya)",
   "mahalleler": [
-   "Cemalgürsel",
-   "Yavuz Selim"
+   "Yavuz Selim",
+   "Cemalgürsel"
   ],
-  "detay": "CEMALGÜRSEL MAH. / YAVUZ SELİM MAH.",
+  "detay": "YAVUZ SELİM MAH. / CEMALGÜRSEL MAH.",
   "baslangic": "2027-01-06T12:00",
   "bitis": "2027-01-06T14:30",
   "neden": "Teiaş Çalışması",
   "tur": "planli",
-  "id": "firat-yesilyurt-malatya-2027-01-06T12:00-cemalgursel-yavuz-selim"
+  "id": "firat-yesilyurt-malatya-2027-01-06T12:00-yavuz-selim-cemalgursel"
  },
  {
   "id": "dicle-528070",
@@ -264720,26 +264564,26 @@
   "il": "Malatya",
   "ilce": "Battalgazi",
   "mahalleler": [
+   "Hacıhaliloğluçiftliği",
+   "Fırıncı",
+   "Göller",
+   "Hacıyusuflar",
    "Yaygın",
    "Bağtepe",
    "Bulgurlu",
    "Bulutlu",
    "Çolaklı",
-   "Hacıyusuflar",
    "Kapıkaya",
-   "Hacıhaliloğluçiftliği",
-   "Fırıncı",
-   "Göller",
    "Sevildağ",
    "Yenice",
    "Yeniköy"
   ],
-  "detay": "YAYGIN MAH. / BAĞTEPE MAH. / BULGURLU MAH. / BULUTLU MAH. / ÇOLAKLI MAH. / HACIYUSUFLAR MAH. / KAPIKAYA MAH. / HACIHALİLOĞLUÇİFTLİĞİ MAH. / FIRINCI MAH. / GÖLLER MAH. / SEVİLDAĞ MAH. / YENİCE MAH. / YENİKÖY MAH.",
+  "detay": "HACIHALİLOĞLUÇİFTLİĞİ MAH. / FIRINCI MAH. / GÖLLER MAH. / HACIYUSUFLAR MAH. / YAYGIN MAH. / BAĞTEPE MAH. / BULGURLU MAH. / BULUTLU MAH. / ÇOLAKLI MAH. / KAPIKAYA MAH. / SEVİLDAĞ MAH. / YENİCE MAH. / YENİKÖY MAH.",
   "baslangic": "2027-01-07T09:00",
   "bitis": "2027-01-07T13:00",
   "neden": "İşletme Bakım Çalışması (Müteahhit)",
   "tur": "planli",
-  "id": "firat-battalgazi-2027-01-07T09:00-yaygin-bagtepe-bulgurlu-bulutlu-colakli-haciyusuflar-kapikay"
+  "id": "firat-battalgazi-2027-01-07T09:00-hacihalilogluciftligi-firinci-goller-haciyusuflar-yaygin-bag"
  },
  {
   "kaynak": "firat",
@@ -265833,18 +265677,18 @@
   "ilce": "Merkez",
   "mahalleler": [
    "Acıpayam",
+   "Gözebaşı",
    "Yedigöze",
    "Bahçekapı",
-   "Gözebaşı",
    "Cevizdere",
    "Gölardı"
   ],
-  "detay": "ACIPAYAM KÖYÜ ACIPAYAM / YEDİGÖZE KÖYÜ YEDİGÖZE / BAHÇEKAPI KÖYÜ BAHÇEKAPI / GÖZEBAŞI KÖYÜ GÖZEBAŞI / GÖZEBAŞI KÖYÜ YEŞİLYURT MEZRA / CEVİZDERE KÖYÜ GÖLKENARI MEZRA / GÖLARDI KÖYÜ HACIALİ MEZRA",
+  "detay": "ACIPAYAM KÖYÜ ACIPAYAM / GÖZEBAŞI KÖYÜ GÖZEBAŞI / GÖZEBAŞI KÖYÜ YEŞİLYURT MEZRA / YEDİGÖZE KÖYÜ YEDİGÖZE / BAHÇEKAPI KÖYÜ BAHÇEKAPI / CEVİZDERE KÖYÜ GÖLKENARI MEZRA / GÖLARDI KÖYÜ HACIALİ MEZRA",
   "baslangic": "2027-01-07T13:00",
   "bitis": "2027-01-07T16:00",
   "neden": "Yatırım Çalışması",
   "tur": "planli",
-  "id": "firat-merkez-2027-01-07T13:00-acipayam-yedigoze-bahcekapi-gozebasi-cevizdere-golardi"
+  "id": "firat-merkez-2027-01-07T13:00-acipayam-gozebasi-yedigoze-bahcekapi-cevizdere-golardi"
  },
  {
   "kaynak": "firat",
@@ -265991,15 +265835,15 @@
   "il": "Malatya",
   "ilce": "Yeşilyurt (Malatya)",
   "mahalleler": [
-   "Yavuz Selim",
-   "Cemalgürsel"
+   "Cemalgürsel",
+   "Yavuz Selim"
   ],
-  "detay": "YAVUZ SELİM MAH. / CEMALGÜRSEL MAH.",
+  "detay": "CEMALGÜRSEL MAH. / YAVUZ SELİM MAH.",
   "baslangic": "2027-01-07T14:30",
   "bitis": "2027-01-07T16:30",
   "neden": "Teiaş Çalışması",
   "tur": "planli",
-  "id": "firat-yesilyurt-malatya-2027-01-07T14:30-yavuz-selim-cemalgursel"
+  "id": "firat-yesilyurt-malatya-2027-01-07T14:30-cemalgursel-yavuz-selim"
  },
  {
   "id": "yedas-6b362e244fb8470009960880-altinordu-2027-01-07T15:00",
@@ -267180,15 +267024,15 @@
   "il": "Elazığ",
   "ilce": "Merkez",
   "mahalleler": [
-   "Ulu Kent",
-   "Sugözü"
+   "Sugözü",
+   "Ulu Kent"
   ],
-  "detay": "ULU KENT MAH. / SUGÖZÜ MAH.",
+  "detay": "SUGÖZÜ MAH. / ULU KENT MAH.",
   "baslangic": "2027-01-09T09:00",
   "bitis": "2027-01-09T13:00",
   "neden": "Altyapı Çalışması",
   "tur": "planli",
-  "id": "firat-merkez-2027-01-09T09:00-ulu-kent-sugozu"
+  "id": "firat-merkez-2027-01-09T09:00-sugozu-ulu-kent"
  },
  {
   "id": "yedas-6b354f108b4fa800092b96f6-merkez-2027-01-09T09:00",
